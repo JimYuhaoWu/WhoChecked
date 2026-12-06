@@ -155,3 +155,39 @@ What they show, beside C (`scripts/case_study_compare.py`):
 - **A agrees with C on 30 of 360 items**, about what chance gives from their
   counts, which bears out that A was labelled without recalling the first
   run's votes.
+
+## Further readers, 2026-12-06
+
+Fixed before any further reader has labelled. Co-authors label part of the
+sample, as readers 2 to 5; more may join, as readers 6 on.
+
+**What each reads.** About 30 items from the title and abstract, as set A,
+and about 30 from the full text, as set C, never the same item both ways.
+The title-and-abstract sheet comes first and is not changed once the
+full-text one is begun. Within each way, a reader has 20 items no one before
+them had and 10 from the reader before them; reader 2 has 30 new ones. So
+every reader's labels can be set beside another person's on the same text.
+
+**Which items.** `scripts/case_study_assign.py`, seed 20261206, writes
+`labels/case_study_readers.tsv`. New items are dealt in turn from one queue
+per way. The first 90 places of the full-text queue hold all 30 items set C
+labels *evaluates* from the full text, and R19-10, which the vote split on;
+the first 90 of the title-and-abstract queue hold the seven the vote split on
+from the abstract. The rest of each queue is random. *Evaluates* is about one
+item in eleven, so a plain random draw would check it on three items per
+reader; this checks every one. Results from these items are reported knowing
+how they were chosen, never as a random sample. A reader added later is dealt
+from where the queues stopped, and changes no earlier reader's items.
+
+**What each sees.** The definitions above, without these amendments, and
+instructions to read "the abstract" as the whole text on the full-text sheet.
+The full text is the one the models read, with the publisher's PDF where one
+was saved. Each sheet now shows the resource's own name beside its paper's
+title, which set A's sheet did not. No reader sees another's labels, the
+votes, or the key.
+
+**The split items.** The eight items the vote split on are labelled by the
+reader they are dealt to as new, and that label fills B or C. A second
+reader's label on the same item counts only toward agreement. The first
+reader's set A labels do not fill B: they come from the same text, and would
+make A and B agree on those items by construction.

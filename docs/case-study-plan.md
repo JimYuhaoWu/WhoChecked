@@ -171,7 +171,9 @@ time agreed.
 - **Label definitions are written first**, with examples, and frozen before
   labelling. Frozen 2026-11-17 in `docs/case-study-labels.md`.
 - **A second reader labels a fifth of them** without seeing the first reader's
-  labels, and agreement is reported. **Open 3:** who.
+  labels, and agreement is reported. **Open 3:** who. Settled 2026-12-06:
+  co-authors, from both texts; see `docs/case-study-labels.md`, "Further
+  readers".
 - Labels are of public papers and go into `labels/` like the name sample. No
   query from the live site is involved.
 - **Run 2026-11-17** by `scripts/case_study_run.py`, 229 OpenAlex requests;
