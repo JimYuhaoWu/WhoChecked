@@ -1,0 +1,361 @@
+item	work	A	B	B_votes	B_agree	C	C_votes	C_agree	C_by	C_text	C_text_from
+R01-01	W3185237477	mentions	unclear	unclear/unclear/mentions	2/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	browser pdf
+R01-02	W7203650487	evaluates	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R01-03	W4415796203	evaluates	mentions	mentions/mentions/mentions	3/3	mentions	mentions/mentions/mentions	3/3		full text	pdf from arxiv.org
+R01-04	W4409697774	unclear	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	pdf from www.biorxiv.org
+R01-05	W4412750612	uses	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R01-06	W3202330825	unclear	unclear	unclear/unclear/unclear	3/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R01-07	W4407553679	evaluates	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R01-08	W7133190675	evaluates	unclear	unclear/unclear/unclear	3/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	pdf from arxiv.org
+R01-09	W4225993814	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	browser pdf
+R01-10	W7223227346	unclear	mentions	unclear/mentions/mentions	2/3	uses	mentions/uses/uses	2/3		full text	pdf from www.biorxiv.org
+R01-11	W2893286041	unclear	unclear	unclear/unclear/unclear	3/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	browser txt
+R01-12	W7160450467	unclear	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R01-13	W2978971938	unclear	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	browser pdf
+R01-14	W4389174423	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R01-15	W2902320679	unclear	mentions	mentions/mentions/mentions	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R02-01	W7134067956	evaluates	unclear	unclear/unclear/unclear	3/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R02-02	W7158480549	unclear	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R02-03	W4412650205	evaluates	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R02-04	W7164320552	unclear	mentions	mentions/mentions/mentions	3/3	mentions	mentions/mentions/mentions	3/3		full text	browser pdf
+R02-05	W4410899875	unclear	mentions	mentions/mentions/mentions	3/3	unclear	unclear/mentions/unclear	2/3		abstract only	
+R02-06	W7155564574	unclear		unclear/mentions/evaluates	to judge	mentions	mentions/mentions/mentions	3/3		full text	pdf from arxiv.org
+R02-07	W7164888375	unclear	evaluates	evaluates/evaluates/evaluates	3/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	browser pdf
+R02-08	W4416112342	evaluates	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	pdf from arxiv.org
+R02-09	W7150864517	evaluates	unclear	unclear/evaluates/unclear	2/3	mentions	mentions/evaluates/evaluates	2/3	first reader, overriding the vote	full text	xml from eutils.ncbi.nlm.nih.gov
+R02-10	W7168187489	unclear	mentions	mentions/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	publisher PDF, direct download
+R02-11	W7203650487	evaluates	evaluates	evaluates/evaluates/evaluates	3/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R02-12	W4382490702	uses	mentions	mentions/mentions/mentions	3/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	pdf from arxiv.org
+R02-13	W4408168790	evaluates	unclear	unclear/evaluates/unclear	2/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R02-14	W7172333991	unclear	unclear	unclear/unclear/unclear	3/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	browser pdf
+R02-15	W4409307954	unclear		mentions/evaluates/unclear	to judge	evaluates	evaluates/evaluates/evaluates	3/3		full text	pdf from www.researchsquare.com
+R03-01	W4389174423	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R03-02	W7219869598	unclear	mentions	mentions/mentions/mentions	3/3	mentions	mentions/mentions/mentions	3/3		full text	pdf from jcphs.com
+R03-03	W4393092093	unclear	mentions	mentions/mentions/mentions	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from www.biorxiv.org
+R03-04	W7155608044	uses	mentions	mentions/mentions/mentions	3/3	unclear	unclear/unclear/mentions	2/3		abstract only	
+R03-05	W4388962805	uses	unclear	unclear/unclear/unclear	3/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	pdf from arxiv.org
+R03-06	W3034160782	unclear	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R03-07	W4200413006	uses	unclear	mentions/unclear/unclear	2/3	uses	uses/uses/uses	3/3		full text	xml from www.biorxiv.org
+R03-08	W3203588026	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from www.ebi.ac.uk
+R03-09	W7204180228	unclear	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R03-10	W3202330825	unclear	unclear	unclear/unclear/unclear	3/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R03-11	W7166702166	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	pdf from arxiv.org
+R03-12	W4412650205	evaluates	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R03-13	W7156351359	unclear	mentions	mentions/mentions/mentions	3/3	mentions	mentions/mentions/mentions	3/3		full text	pdf from fsrma.org
+R03-14	W4408086838	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from www.biorxiv.org
+R03-15	W3172269795	unclear	mentions	mentions/mentions/mentions	3/3	mentions	mentions/mentions/mentions	3/3		full text	browser txt
+R04-01	W4417520771	unclear	unclear	mentions/unclear/unclear	2/3	uses	mentions/uses/uses	2/3		full text	pdf from www.biorxiv.org
+R04-02	W7202244768	uses	mentions	mentions/unclear/mentions	2/3	mentions	mentions/uses/mentions	2/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R04-03	W3187543370	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R04-04	W4404404019	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	pdf from arxiv.org
+R04-05	W4366283167	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R04-06	W7152411707	unclear	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	pdf from arxiv.org
+R04-07	W4389174423	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R04-08	W4408233960	unclear	mentions	mentions/mentions/mentions	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from www.biorxiv.org
+R04-09	W4200413006	uses	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from www.biorxiv.org
+R04-10	W4410130292	unclear	unclear	unclear/unclear/unclear	3/3	unclear	unclear/unclear/mentions	2/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R04-11	W4412400843	unclear	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from www.biorxiv.org
+R04-12	W4390663488	unclear	mentions	mentions/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R04-13	W4408086838	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from www.biorxiv.org
+R04-14	W4405899019	evaluates	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	pdf from arxiv.org
+R04-15	W4405673459	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from www.biorxiv.org
+R05-01	W4411805238	evaluates	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	xml from www.biorxiv.org
+R05-02	W4282939981	unclear	mentions	unclear/mentions/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R05-03	W7160217592	evaluates	mentions	mentions/mentions/mentions	3/3	unclear	unclear/unclear/mentions	2/3		abstract only	
+R05-04	W4389174423	unclear	unclear	unclear/unclear/unclear	3/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R05-05	W7224900366	uses	unclear	unclear/unclear/unclear	3/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R05-06	W4410249363	unclear	mentions	mentions/mentions/mentions	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R05-07	W4291652457	unclear	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R05-08	W4399691497	unclear	mentions	mentions/mentions/mentions	3/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R05-09	W7132883985	unclear	mentions	mentions/mentions/mentions	3/3	mentions	unclear/mentions/mentions	2/3		abstract only	
+R05-10	W7123417188	unclear	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R05-11	W4412820556	unclear	mentions	mentions/mentions/mentions	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R05-12	W4406014032	uses	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	pdf from www.biorxiv.org
+R05-13	W4294631170	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	pdf from www.researchsquare.com
+R05-14	W7171404273	evaluates	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R05-15	W7164047164	unclear	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	pdf from arxiv.org
+R06-01	W4382343955	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R06-02	W4403514466	unclear	mentions	mentions/unclear/mentions	2/3	mentions	mentions/mentions/evaluates	2/3		full text	xml from www.ebi.ac.uk
+R06-03	W4289527383	unclear	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R06-04	W3087304318	unclear	evaluates	evaluates/evaluates/evaluates	3/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R06-05	W7221603311	unclear	unclear	unclear/mentions/unclear	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R06-06	W2972439184	unclear	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R06-07	W4410130292	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R06-08	W4406123215	evaluates	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from www.biorxiv.org
+R06-09	W4408086838	unclear	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/evaluates	2/3		full text	xml from www.biorxiv.org
+R06-10	W3206497272	unclear	mentions	unclear/mentions/mentions	2/3	unclear	unclear/unclear/unclear	3/3		abstract only	
+R06-11	W4389174423	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R06-12	W7204156285	evaluates	unclear	mentions/unclear/unclear	2/3	mentions	mentions/mentions/mentions	3/3		full text	pdf from www.jait.us
+R06-13	W7132883985	unclear		mentions/unclear/evaluates	to judge	evaluates	evaluates/unclear/evaluates	2/3		abstract only	
+R06-14	W7224900366	uses	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R06-15	W4388962805	uses	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	pdf from arxiv.org
+R07-01	W7204155525	unclear	uses	uses/unclear/uses	2/3	mentions	mentions/mentions/mentions	3/3		full text	pdf from arxiv.org
+R07-02	W4412105042	evaluates	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R07-03	W7134067956	evaluates	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R07-04	W4408662223	unclear	unclear	unclear/mentions/unclear	2/3	unclear	unclear/unclear/mentions	2/3		eLife assessment text	
+R07-05	W4362639600	unclear	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	browser txt
+R07-06	W4411805238	evaluates	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	xml from www.biorxiv.org
+R07-07	W4399794157	uses	unclear	unclear/unclear/unclear	3/3	uses	evaluates/uses/uses	2/3		full text	pdf from arxiv.org
+R07-08	W7225315512	unclear	mentions	unclear/mentions/mentions	2/3	unclear	unclear/unclear/mentions	2/3		abstract only	
+R07-09	W4417088573	uses	unclear	unclear/unclear/unclear	3/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R07-10	W4390636923	unclear	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R07-11	W4414849596	evaluates	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	pdf from arxiv.org
+R07-12	W4400105358	uses	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	xml from www.biorxiv.org
+R07-13	W4407695496	unclear	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		eLife assessment text	
+R07-14	W4392224860	unclear	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	HAL thesis tel-04158243 via theses.fr
+R07-15	W4405414321	unclear	mentions	mentions/mentions/mentions	3/3	mentions	mentions/mentions/mentions	3/3		full text	browser txt
+R08-01	W4389174423	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R08-02	W4225641618	unclear	mentions	mentions/unclear/mentions	2/3	mentions	mentions/uses/mentions	2/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R08-03	W4415703184	unclear	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		eLife assessment text	
+R08-04	W4416334793	uses	unclear	unclear/unclear/unclear	3/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R08-05	W4283645363	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R08-06	W4405895688	unclear	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R08-07	W4391692753	unclear	mentions	mentions/mentions/mentions	3/3	mentions	mentions/unclear/mentions	2/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R08-08	W4403320307	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R08-09	W7154228621	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R08-10	W4406123215	evaluates	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from www.biorxiv.org
+R08-11	W7133192092	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from www.biorxiv.org
+R08-12	W4408564976	unclear	mentions	mentions/mentions/mentions	3/3	mentions	mentions/mentions/mentions	3/3		full text	browser pdf
+R08-13	W4416285287	unclear	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	browser pdf
+R08-14	W4393355268	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	browser pdf
+R08-15	W4414183750	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	xml from www.biorxiv.org
+R09-01	W4392746709	unclear	mentions	mentions/mentions/mentions	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R09-02	W4395689708	unclear	uses	uses/evaluates/uses	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R09-03	W7117001308	unclear	evaluates	mentions/evaluates/evaluates	2/3	uses	uses/evaluates/uses	2/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R09-04	W7151754935	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	HAL thesis tel-04345852 via theses.fr
+R09-05	W7140212765	unclear	mentions	mentions/mentions/mentions	3/3	uses	uses/uses/uses	3/3		full text	browser txt
+R09-06	W4285392187	uses	evaluates	unclear/evaluates/evaluates	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R09-07	W7204033714	evaluates	mentions	mentions/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	pdf from www.biorxiv.org
+R09-08	W7163892963	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	pdf from www.biorxiv.org
+R09-09	W4406151775	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R09-10	W4413300418	unclear	unclear	unclear/mentions/unclear	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R09-11	W4410862279	unclear	mentions	mentions/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	browser pdf
+R09-12	W4414295621	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	browser pdf
+R09-13	W4378906074	unclear	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R09-14	W4414162338	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	browser pdf
+R09-15	W7225742815	unclear	evaluates	evaluates/evaluates/evaluates	3/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	pdf from www.biorxiv.org
+R10-01	W4200154593	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R10-02	W4287377383	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	pdf from www.researchsquare.com
+R10-03	W3155415555	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R10-04	W7140600717	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R10-05	W4283010701	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R10-06	W4391986739	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R10-07	W4200553506	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R10-08	W4409869313	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R10-09	W4409735964	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R10-10	W4207052781	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R10-11	W4312129827	unclear	unclear	mentions/unclear/unclear	2/3	mentions	mentions/uses/mentions	2/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R10-12	W3036761957	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		abstract only	
+R10-13	W4288040732	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R10-14	W7225826828	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R10-15	W4200270004	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R11-01	W7168271399	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R11-02	W4386499112	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	browser pdf
+R11-03	W4413959864	unclear	unclear	unclear/unclear/mentions	2/3	unclear	unclear/unclear/mentions	2/3		abstract only	
+R11-04	W4317033182	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R11-05	W7168770364	evaluates	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	browser pdf
+R11-06	W4234124208	unclear	mentions	unclear/mentions/mentions	2/3	uses	uses/uses/uses	3/3		full text	pdf from www.researchsquare.com
+R11-07	W4213054390	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R11-08	W7129072801	unclear	unclear	mentions/unclear/unclear	2/3	uses	uses/uses/uses	3/3		full text	browser pdf
+R11-09	W4362525506	unclear	mentions	mentions/unclear/mentions	2/3	mentions	mentions/unclear/mentions	2/3		data record description	
+R11-10	W4280504434	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R11-11	W4318196217	unclear	mentions	mentions/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R11-12	W3004572234	unclear	mentions	mentions/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R11-13	W4409423840	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	browser txt
+R11-14	W4386470877	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R11-15	W4416717890	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R12-01	W7131817846	uses	uses	unclear/uses/uses	2/3	uses	uses/uses/uses	3/3		full text	pdf from arxiv.org
+R12-02	W2971653850	unclear	mentions	mentions/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R12-03	W7212163362	uses	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R12-04	W4409564453	unclear	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	browser pdf
+R12-05	W4311508870	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R12-06	W4386704494	unclear	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R12-07	W4387639330	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R12-08	W4313908307	unclear	mentions	unclear/mentions/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R12-09	W4293079674	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from www.biorxiv.org
+R12-10	W4412197465	unclear	mentions	unclear/mentions/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R12-11	W4290005312	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	browser txt
+R12-12	W4313537072	unclear	mentions	mentions/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R12-13	W4401794144	unclear	mentions	mentions/mentions/mentions	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R12-14	W7118878188	mentions	unclear	unclear/unclear/unclear	3/3	evaluates	mentions/evaluates/evaluates	2/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R12-15	W4392731004	evaluates	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R13-01	W4360846253	unclear	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	pdf from www.researchsquare.com
+R13-02	W4387472958	unclear	mentions	mentions/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R13-03	W4285521470	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R13-04	W7225465447	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R13-05	W3190682639	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R13-06	W4319959416	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R13-07	W4223912833	unclear	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R13-08	W4411892897	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	pdf from www.researchsquare.com
+R13-09	W4393971945	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	pdf from www.researchsquare.com
+R13-10	W7143400638	evaluates	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R13-11	W4386568311	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R13-12	W7123577344	unclear	mentions	unclear/mentions/mentions	2/3	uses	uses/uses/uses	3/3		full text	browser pdf
+R13-13	W4362523043	unclear	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R13-14	W4377103367	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R13-15	W7165793474	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R14-01	W4212869955	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from www.biorxiv.org
+R14-02	W3093713985	unclear	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R14-03	W3094586730	unclear	uses	uses/uses/evaluates	2/3	uses	evaluates/uses/uses	2/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R14-04	W4408667168	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R14-05	W4411969742	unclear	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R14-06	W3119428931	unclear	mentions	mentions/mentions/mentions	3/3	uses	uses/uses/uses	3/3		full text	pdf from lup.lub.lu.se
+R14-07	W4300689744	unclear	mentions	mentions/mentions/mentions	3/3	uses	uses/uses/uses	3/3		full text	pdf from www.biorxiv.org
+R14-08	W3165558952	unclear	mentions	mentions/mentions/mentions	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R14-09	W4404707462	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R14-10	W4382752293	unclear	mentions	unclear/mentions/mentions	2/3	mentions	uses/mentions/mentions	2/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R14-11	W7126036452	unclear	unclear	unclear/uses/unclear	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R14-12	W3087698864	unclear	mentions	mentions/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R14-13	W4396975937	unclear	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R14-14	W2912413195	unclear	mentions	unclear/mentions/mentions	2/3	unclear	unclear/unclear/mentions	2/3		abstract only	
+R14-15	W4388871132	unclear	mentions	unclear/mentions/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R15-01	W3110744205	unclear	unclear	mentions/unclear/unclear	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R15-02	W2937018698	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R15-03	W2916575444	unclear	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	browser pdf
+R15-04	W3216065158	unclear	uses	uses/uses/uses	3/3	evaluates	evaluates/uses/evaluates	2/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R15-05	W2971531865	unclear	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R15-06	W2765358304	unclear	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R15-07	W4313706461	evaluates	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	browser pdf
+R15-08	W2981438385	unclear	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	browser pdf
+R15-09	W2799314745	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	pdf from www.spandidos-publications.com
+R15-10	W3095674921	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	pdf from www.researchsquare.com
+R15-11	W2792965709	unclear	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R15-12	W3093425314	unclear	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	browser pdf
+R15-13	W2890870776	unclear	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	pdf from harvest.usask.ca
+R15-14	W3028920500	unclear	mentions	mentions/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R15-15	W3024901034	unclear	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R16-01	W4362621616	unclear	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R16-02	W4280627983	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		abstract only	
+R16-03	W4311508947	unclear	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R16-04	W4404509767	unclear	mentions	unclear/mentions/mentions	2/3	unclear	unclear/unclear/mentions	2/3		abstract only	
+R16-05	W3039700603	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R16-06	W3162329380	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R16-07	W7165021028	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R16-08	W7223221438	unclear	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	pdf from pharmedicopublishers.com
+R16-09	W4400218537	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R16-10	W4376224592	unclear	mentions	mentions/mentions/mentions	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R16-11	W4385225935	unclear	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R16-12	W4411599392	unclear	mentions	mentions/mentions/mentions	3/3	mentions	unclear/mentions/mentions	2/3		abstract only	
+R16-13	W4411498030	unclear		unclear/uses/mentions	to judge	mentions	mentions/mentions/mentions	3/3		full text	pdf from www.frontiersin.org
+R16-14	W4387082744	unclear	unclear	unclear/uses/unclear	2/3	uses	uses/uses/uses	3/3		full text	pdf from file.techscience.com
+R16-15	W7159800749	unclear	mentions	mentions/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from www.ebi.ac.uk
+R17-01	W4417184056	unclear	mentions	mentions/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R17-02	W4413963377	mentions	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R17-03	W4394963672	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R17-04	W4304893440	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R17-05	W4408151213	evaluates	mentions	mentions/mentions/mentions	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R17-06	W4416385083	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from www.biorxiv.org
+R17-07	W4307350853	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	xml from www.biorxiv.org
+R17-08	W4415678031	evaluates	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R17-09	W4387570050	unclear	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R17-10	W4405640830	unclear	mentions	mentions/mentions/unclear	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R17-11	W7155392601	unclear	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from www.biorxiv.org
+R17-12	W4283324185	mentions	evaluates	evaluates/evaluates/evaluates	3/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R17-13	W4210840193	mentions	mentions	mentions/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R17-14	W7161588528	uses	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	pdf from arxiv.org
+R17-15	W4205780821	mentions	unclear	unclear/unclear/unclear	3/3	mentions	mentions/unclear/mentions	2/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R18-01	W4378345336	unclear	unclear	unclear/unclear/mentions	2/3	unclear	unclear/unclear/unclear	3/3		abstract only	
+R18-02	W7225128393	unclear	mentions	mentions/mentions/mentions	3/3	mentions	mentions/unclear/mentions	2/3		eLife assessment text	
+R18-03	W7202072346	unclear	uses	unclear/uses/uses	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R18-04	W4401117440	unclear	mentions	mentions/mentions/mentions	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R18-05	W3216046719	unclear	mentions	mentions/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	pdf from edoc.mdc-berlin.de
+R18-06	W4226229645	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R18-07	W4362663646	unclear	mentions	mentions/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R18-08	W4284667793	mentions	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R18-09	W3125065035	unclear	uses	unclear/uses/uses	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R18-10	W4303615183	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R18-11	W3168085472	unclear	mentions	unclear/mentions/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from www.biorxiv.org
+R18-12	W4395083259	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	pdf from www.researchsquare.com
+R18-13	W4413883894	unclear	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R18-14	W4409581519	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R18-15	W4414000156	unclear	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	pdf from www.researchsquare.com
+R19-01	W7160980407	evaluates	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/uses	2/3		full text	xml from www.biorxiv.org
+R19-02	W4385429267	evaluates	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	pdf from github.com
+R19-03	W3080162757	unclear	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R19-04	W4306406844	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/uses	2/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R19-05	W7156422007	evaluates	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R19-06	W4416872696	mentions	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from www.biorxiv.org
+R19-07	W7167468400	evaluates	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R19-08	W4285732633	unclear	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R19-09	W4381466504	unclear	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	browser txt
+R19-10	W4328048773	mentions	unclear	unclear/unclear/unclear	3/3		mentions/evaluates/uses	to judge	to be labelled by a person	full text	xml from eutils.ncbi.nlm.nih.gov
+R19-11	W3035149062	unclear	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R19-12	W3185300724	unclear	mentions	mentions/mentions/mentions	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R19-13	W7162627714	uses	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	pdf from arxiv.org
+R19-14	W4414333372	evaluates	unclear	unclear/unclear/unclear	3/3	uses	mentions/uses/uses	2/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R19-15	W4409658329	unclear	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R20-01	W4416179677	mentions	evaluates	evaluates/evaluates/evaluates	3/3	evaluates	evaluates/mentions/evaluates	2/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R20-02	W7213498264	evaluates	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R20-03	W7140595448	unclear	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	pdf from www.researchsquare.com
+R20-04	W4295508821	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R20-05	W7172309896	evaluates	uses	uses/uses/uses	3/3	mentions	mentions/mentions/mentions	3/3		full text	pdf from www.researchsquare.com
+R20-06	W7225202321	evaluates	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	pdf from www.researchsquare.com
+R20-07	W7155076258	unclear	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	pdf from arxiv.org
+R20-08	W4406860729	unclear	mentions	mentions/mentions/uses	2/3	uses	uses/uses/uses	3/3		full text	xml from www.biorxiv.org
+R20-09	W7159620933	evaluates	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	pdf from arxiv.org
+R20-10	W4315474390	unclear	mentions	mentions/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from www.biorxiv.org
+R20-11	W7167434716	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	pdf from www.biorxiv.org
+R20-12	W4403007117	uses	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	pdf from arxiv.org
+R20-13	W2770558722	unclear	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R20-14	W7172401456	unclear	unclear	unclear/mentions/unclear	2/3	uses	uses/uses/uses	3/3		full text	pdf from arxiv.org
+R20-15	W4409705874	uses	evaluates	evaluates/evaluates/evaluates	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R21-01	W7129032271	unclear	unclear	unclear/unclear/unclear	3/3	unclear	unclear/unclear/unclear	3/3		abstract only	
+R21-02	W7160955160	unclear	evaluates	evaluates/evaluates/evaluates	3/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	pdf from researchonline.jcu.edu.au
+R21-03	W4413307801	unclear	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	browser pdf
+R21-04	W4385495310	unclear	evaluates	evaluates/evaluates/evaluates	3/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	browser pdf
+R21-05	W7116887445	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	browser txt
+R21-06	W4296195423	unclear	mentions	mentions/mentions/mentions	3/3	mentions	mentions/mentions/mentions	3/3		full text	browser pdf
+R21-07	W4414406457	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/uses	3/3		full text	browser pdf
+R21-08	W4399490327	unclear	uses	uses/uses/uses	3/3	evaluates	evaluates/uses/evaluates	2/3		full text	browser txt
+R21-09	W2941568282	unclear	mentions	mentions/mentions/mentions	3/3	mentions	mentions/mentions/mentions	3/3		full text	pdf from mbmg.pensoft.net
+R21-10	W4412892957	unclear	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	browser txt
+R21-11	W3016426612	unclear	mentions	unclear/mentions/mentions	2/3	uses	uses/uses/uses	3/3		full text	browser txt
+R21-12	W4416723624	unclear	uses	uses/uses/evaluates	2/3	uses	evaluates/uses/evaluates	2/3	first reader, overriding the vote	full text	pdf from public-pages-files-2025.frontiersin.org
+R21-13	W4297990678	unclear	unclear	unclear/unclear/uses	2/3	uses	uses/uses/evaluates	2/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R21-14	W7131906336	unclear	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R21-15	W4387707021	unclear	uses	uses/uses/uses	3/3	uses	uses/uses/evaluates	2/3		full text	browser pdf
+R22-01	W7169779836	evaluates	unclear	unclear/unclear/unclear	3/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	pdf from www.researchsquare.com
+R22-02	W2995700709	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R22-03	W3001040093	evaluates	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R22-04	W4414640181	unclear	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R22-05	W4411009845	evaluates	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R22-06	W7224080516	unclear		unclear/uses/mentions	to judge	uses	uses/uses/uses	3/3		full text	browser txt
+R22-07	W2789901584	mentions	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R22-08	W4414685858	unclear	mentions	mentions/mentions/mentions	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R22-09	W4417469724	mentions	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R22-10	W2956060842	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from www.biorxiv.org
+R22-11	W7159953382	unclear	unclear	unclear/uses/unclear	2/3	uses	uses/uses/uses	3/3		full text	browser txt
+R22-12	W4200624484	mentions	evaluates	evaluates/evaluates/uses	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R22-13	W3110131951	evaluates	unclear	unclear/unclear/unclear	3/3	unclear	unclear/unclear/unclear	3/3		abstract only	
+R22-14	W2895662121	evaluates	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	xml from www.biorxiv.org
+R22-15	W4412032976	unclear	mentions	mentions/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R23-01	W4388901958	unclear	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R23-02	W7202213818	unclear	unclear	unclear/unclear/unclear	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R23-03	W3003421376	unclear	evaluates	evaluates/evaluates/evaluates	3/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R23-04	W4403322896	mentions	mentions	mentions/mentions/mentions	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R23-05	W4414103889	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from www.biorxiv.org
+R23-06	W4389981515	unclear	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	browser txt
+R23-07	W2767900509	unclear	mentions	unclear/mentions/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	browser txt
+R23-08	W3023614141	unclear	unclear	unclear/unclear/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R23-09	W3015967457	unclear	unclear	unclear/evaluates/unclear	2/3	uses	uses/uses/evaluates	2/3		full text	pdf from www.biorxiv.org
+R23-10	W3047696176	unclear	unclear	unclear/unclear/uses	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R23-11	W7169779836	evaluates	unclear	unclear/unclear/unclear	3/3	evaluates	evaluates/evaluates/evaluates	3/3		full text	pdf from www.researchsquare.com
+R23-12	W4220661922	unclear	unclear	unclear/mentions/unclear	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from www.ebi.ac.uk
+R23-13	W7118177992	unclear	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R23-14	W3159019277	unclear	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R23-15	W4406275007	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R24-01	W3047696176	unclear		unclear/mentions/uses	to judge	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R24-02	W3030739213	unclear	unclear	unclear/unclear/unclear	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R24-03	W4226340648	unclear	mentions	unclear/mentions/mentions	2/3	uses	mentions/uses/uses	2/3		full text	pdf from escholarship.org
+R24-04	W3078409957	unclear	mentions	mentions/mentions/unclear	2/3	mentions	mentions/mentions/mentions	3/3		full text	bioRxiv preprint version (10.1101/2020.03.06.981407), checked by hand
+R24-05	W3100991662	unclear	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from www.biorxiv.org
+R24-06	W4406213577	unclear	mentions	unclear/mentions/mentions	2/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R24-07	W3160550474	unclear		unclear/mentions/evaluates	to judge	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R24-08	W7117265280	uses	mentions	mentions/mentions/unclear	2/3	uses	uses/uses/uses	3/3		full text	browser txt
+R24-09	W4393995492	unclear	mentions	mentions/mentions/mentions	3/3	mentions	mentions/mentions/mentions	3/3		full text	xml from www.ebi.ac.uk
+R24-10	W3038441966	unclear	unclear	unclear/unclear/mentions	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R24-11	W4410245246	unclear	uses	unclear/uses/uses	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R24-12	W2953170162	unclear	uses	unclear/uses/uses	2/3	mentions	unclear/mentions/mentions	2/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R24-13	W2945494438	unclear	mentions	mentions/mentions/mentions	3/3	uses	uses/uses/uses	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R24-14	W2906213364	unclear	unclear	unclear/evaluates/unclear	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from eutils.ncbi.nlm.nih.gov
+R24-15	W2997504734	unclear	uses	unclear/uses/uses	2/3	mentions	mentions/mentions/mentions	3/3		full text	xml from www.biorxiv.org

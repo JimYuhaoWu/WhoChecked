@@ -73,3 +73,85 @@ to the first one by an independent group, per kind of resource, never as a
 ranking of resources. Precision in the top 10 and the share of *evaluates*
 among the random 5 measure the ranking. Every number keeps *unclear* apart:
 an item that could not be labelled is unknown, not a no.
+
+## Amendment, 2026-12-03 — labels from two texts
+
+Nothing above is changed. This adds how the labels were in the end made, and
+why.
+
+**Why.** Reading the sheet, the first reader found that most abstracts
+would be *unclear* under rule 1: an abstract rarely says what a paper did with
+one of the many works it cites. Labels that are mostly *unclear* measure how
+little an abstract says, not who checked a resource.
+
+**What changed.** Every item is labelled twice, by the same definitions:
+
+| Labels | By | Text read |
+|---|---|---|
+| A | the first reader, by hand | title and abstract |
+| B | three language models, majority vote | title and abstract |
+| C | the same three models, majority vote | the full text, where the reader could obtain it (339 of 360); otherwise the title and abstract |
+
+B against C measures what full text adds, with the labeller and definitions
+held fixed. A against B measures the models against a person on the same
+text. A is the plan as frozen. Each set is reported apart, never pooled.
+
+**The definitions given to the models** are the ones above, in a prompt,
+with these changes of wording only: "the abstract" reads "the text given";
+`note` reads the reply's `reason`; rule 5 drops its last sentence; rule 6
+reads "no usable text". The prompt is `labels/case_study_prompt.txt`. The
+models were `deepseek-flash`, `glm-flash` and `Qwen` on a local
+OpenAI-compatible endpoint, at temperature 0. A full text over 300,000
+characters is read in parts, each with the reference list, and the item
+takes its strongest label across parts (*evaluates*, then *uses*, then
+*mentions*).
+
+**A run that does not count.** A first full-text run, on 2026-11-30, used
+definitions written for that run, not these: it took *evaluates* whenever a
+work both used and measured the resource, took it whenever the resource was
+run as a baseline in a results table, whether or not it was named as beaten,
+and had no rule for benchmarks of many. It was rerun on these
+definitions and is not reported as a result.
+
+**What the first reader saw.** The first reader saw that run's votes, for all
+360 items, before labelling A, and checked 29 of its full-text labels by hand.
+The reader reports not recalling the votes while labelling. A is therefore
+not strictly blind to C, and the write-up says so.
+
+**A person's label overrides the vote.** Where the first reader labelled an
+item blind against the models' text and disagreed with the vote, the
+reader's label stands in C, and the vote is kept beside it. Two items:
+R02-09 and R21-12, both voted *evaluates*. Items the vote leaves without a
+majority are labelled by a person the same way.
+
+**Full texts are not committed.** They were obtained by the first reader and
+are the publishers' to publish. Their sources are recorded per item.
+
+## Set A as labelled, 2026-12-06
+
+The first reader labelled all 360 items by hand from title and abstract, and
+found it confusing and hard. The labels are kept as written: they are what a
+careful reader can tell when only the title and abstract are shown, and
+changing any after seeing set C would end their blindness to it.
+
+What they show, beside C (`scripts/case_study_compare.py`):
+
+- **279 of 360 are *unclear*.** An abstract seldom says what a paper did with
+  one of the works it cites. A benchmark need not name every model it ran in
+  its abstract, and an analysis need not name the model or database it used.
+- **All 44 *evaluates* have a benchmarking word in the title** (benchmark,
+  evaluate, compare, assess). The full text confirms 6. A benchmark title
+  says a paper evaluates something, not that it evaluates this resource.
+  That is the signal WhoChecked's score rests on, which is why benchmark
+  papers fill its top 10.
+- **Some labels look like slips**, a title naming the resource as the thing
+  benchmarked labelled *mentions* (R17-12, R20-01). The sheet shows each
+  resource by its paper's title, not its name (CITE-seq appears as
+  "Simultaneous epitope and transcriptome measurement in single cells"),
+  which left the reader to make that link item by item. They stand as
+  labelled.
+- **No item carries a note**, though the definitions ask for one with every
+  *unclear*.
+- **A agrees with C on 30 of 360 items**, about what chance gives from their
+  counts, which bears out that A was labelled without recalling the first
+  run's votes.
