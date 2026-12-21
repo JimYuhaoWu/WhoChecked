@@ -23,15 +23,18 @@ A resource's own paper reports its own evaluation. That is the weakest possible
 evidence and it is the evidence almost every catalogue records. The question
 that matters — *did anyone outside the authoring group check this?* — is
 answerable from metadata that is already public, by comparing author lists, and
-as far as a survey on 2026-10-27 could establish, **nothing does it.**
+as far as a survey on 2026-10-27 (updated 2026-12-20) could establish,
+**nothing does it.**
 
 | Tool | What it does | Where it stops |
 |---|---|---|
 | [scite.ai](https://scite.ai/) | classifies 1.2–1.6B *citation statements* as supporting / mentioning / contrasting | about claims in prose, not about who did the evaluating; subscription |
+| [Semantic Scholar](https://www.semanticscholar.org/product/api) | labels the intent of each citation as background, method or result | how a work is cited, not whether it evaluated the resource or who did |
 | [CitePrism](https://arxiv.org/pdf/2605.16000) | flags "questionable self-cite" from author overlap plus low relevance | closest mechanism, opposite direction: audits a manuscript's own reference list for integrity, not a resource's validation status |
 | self-citation tools ([scholar_citations](https://github.com/rahvis/scholar_citations), Self-Citations Checker) | self-citation rate for an author profile; any shared author counts | author-level bibliometrics; no notion of a resource or of an evaluation |
 | [OpenEBench](https://openebench.bsc.es/tool/) (ELIXIR) | platform where communities *run* benchmarks; 34k+ tools from bio.tools | hosts benchmarks. Its own documentation describes a "neutral framework" but records no evaluator independence and computes no conflict-of-interest measure |
 | [bio.tools](https://bio.tools/bio.tools) | tool metadata registry | no evaluation-independence field |
+| [RRIDs](https://www.rrids.org/) | identifiers written into methods sections, so the papers that used a resource can be listed | records use, not evaluation; no notion of independence |
 | [Curate Science](https://curatescience.org/app/replications), [ReplicationWiki](https://blog.repec.org/2020/08/04/a-replication-database-for-economics-and-social-sciences-the-replicationwiki/), FORRT Replication Database | track replications in psychology and economics | their "independence" means independent *samples*, not independent *authors*; field-specific and hand-curated |
 | [ModelGo](https://dl.acm.org/doi/10.1145/3589334.3645520), DPExplorer, [REUSE](https://github.com/fsfe/reuse-tool) | ML licence-compliance analysis | licence only; repository or workflow input, not a DOI; no evidence layer |
 
