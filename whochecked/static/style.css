@@ -114,6 +114,13 @@ th { font-size: .85rem; color: var(--muted); font-weight: 500; }
 .verdict.independent { color: var(--ink); }
 .verdict.partial, .verdict.same-group { color: var(--amber); }
 .verdict.unknown { color: var(--muted); }
+.add { background: var(--paper-2); border: 1px solid var(--amber); border-radius: 10px;
+  padding: .25rem 1.25rem .75rem; margin: 2rem 0; }
+.add h2 { margin-top: .9rem; }
+.jump { display: flex; flex-wrap: wrap; gap: .6rem; }
+.jump a { background: var(--paper-2); border: 1px solid var(--rule-2); border-radius: 6px;
+  padding: .45rem .9rem; font-weight: 500; text-decoration: none; }
+.jump a:hover { border-color: var(--amber); }
 .paper { border-top: 1px solid var(--rule); padding: .5rem 0 .75rem; }
 .paper h3 { margin-top: .75rem; }
 .quotes { padding-left: 1.1rem; }

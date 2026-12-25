@@ -33,6 +33,7 @@ resource did.</p>
          placeholder="https://huggingface.co/owner/name or 10.5281/zenodo.1234567">
   <button type="submit">Check</button>
 </form>
+<p>When the report opens, you can add PDFs of the citing papers you have.</p>
 <p class="hint">A DOI or an arXiv id finds the exact paper. A title search
 can find the wrong one, so check the title on the report.</p>
 <p class="hint">WhoChecked takes at most {{ papers_per_hour }} papers an hour from all
@@ -53,10 +54,10 @@ limits work</a>.</p>
 {% for l in landings %}{{ "or " if loop.last }}<a href="{{ url_for(l.endpoint) }}">{{ l.name }}</a>,
 {{ "an" if l.kind[0] in "aeiou" else "a" }} {{ l.kind }}{{ "; " if not loop.last else "." }}{% endfor %}</p>
 
-<h2>Read the full text</h2>
-<p>Once your report is ready, you can add PDFs of the citing papers you have.
-The report then quotes the sentences in them that cite or name the resource,
-with page numbers. <a href="{{ url_for('sample_fulltext') }}">See this for
+<h2>Add PDFs to a report</h2>
+<p>Every report has an upload box above its ranked list. Add the citing papers
+you have, and the report quotes the sentences in them that cite or name the
+resource, with page numbers. <a href="{{ url_for('sample_fulltext') }}">See this for
 SaProt</a>, a protein language model, with {{ n_sample_papers }} papers
 added.</p>
 </div>

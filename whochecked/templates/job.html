@@ -16,12 +16,14 @@ after that.</p>
 <p>{% if ahead %}{{ ahead }} job{{ "s" if ahead != 1 }} ahead of this one.{% else %}Next in line.{% endif %}
 This page refreshes itself. You can bookmark it, close it, and come back: the
 report is kept for {{ retention_days }} days from submission.</p>
+<p>When the report opens, you can add PDFs of the citing papers you have.</p>
 
 {% elif job.state == "running" %}
 <h1>Reading the citing works</h1>
 <p>A paper's citing works come from OpenAlex 200 at a time, about three
 seconds each, so a paper with thousands of citations takes a minute or more.
 This page refreshes itself; you can bookmark it and come back.</p>
+<p>When the report opens, you can add PDFs of the citing papers you have.</p>
 
 {% elif job.state == "failed" %}
 <h1>This check did not finish</h1>
@@ -94,6 +96,10 @@ rel="noreferrer">CC BY 4.0</a>, and each title links to its paper.</p>
   {% if r.name_forms %}<p>Resource name scored: {{ r.name_forms | join(", ") }}</p>{% endif %}
   {% if r.dropped %}<p class="hint">Not scored, shorter than {{ min_name }} characters:
   {{ r.dropped | join(", ") }}</p>{% endif %}
+  <p class="jump"><a href="#ranked">See the ranked list</a>
+  {% if supplied.read %}<a href="#supplied">See the {{ supplied.read | length }}
+  paper{{ "s" if supplied.read | length != 1 }} read in full</a>{% endif %}
+  <a href="#add">Add PDFs of citing papers</a></p>
 </section>
 
 <section class="reuse">
@@ -201,56 +207,40 @@ rel="noreferrer">CC BY 4.0</a>, and each title links to its paper.</p>
     <p>{{ scoring_rule }}</p>
     <p>{{ matching_rule }}</p>
   </details>
-  {% if not sample %}
-  <p>This report is based on titles and abstracts. If you have the full text of
-  any citing work, <a href="#supplied">add it</a> to see what it says about the
-  resource.</p>
-  {% endif %}
 </section>
 
-{% macro rows_table(rows) %}
-<table class="rows">
-  <thead><tr><th>score</th><th>overlap</th><th>shared</th><th>year</th><th>citing work</th></tr></thead>
-  <tbody>
-  {% for w in rows %}
-  <tr>
-    <td class="num">{{ "%.2f" | format(w.score) }}</td>
-    <td class="verdict {{ w.verdict }}">{{ w.verdict }}</td>
-    <td class="num">{% if w.verdict != "unknown" %}{{ w.n_shared }}/{{ w.n_authors }}{% else %}–{% endif %}</td>
-    <td>{{ w.year or "" }}</td>
-    <td>
-      {% if w.doi %}<a href="{{ w.doi }}" rel="noreferrer">{{ w.title or "(no title)" }}</a>
-      {% else %}{{ w.title or "(no title)" }} <span class="hint">({{ w.id }})</span>{% endif %}
-      {% if r.papers | length > 1 %}<div class="detail">cites paper {{ w.cites | join(", ") }}</div>{% endif %}
-      {% if w.parts %}<div class="detail">score:
-        {% for k, v in w.parts.items() %}{{ k }} {{ "%+g" | format(v) }}{{ ", " if not loop.last }}{% endfor %}</div>{% endif %}
-      {% if w.terms %}<div class="detail">words: {{ w.terms | join(", ") }}</div>{% endif %}
-      {% if w.shared %}<div class="detail">shared authors:
-        {% for a in w.shared %}{{ a }}{% if a in w.weak %} <span class="weak">(weak: {{ w.weak[a] | join(", ") }})</span>{% endif %}{{ ", " if not loop.last }}{% endfor %}</div>{% endif %}
-    </td>
-  </tr>
-  {% endfor %}
-  </tbody>
-</table>
-{% endmacro %}
+<section id="add" class="add">
+<h2>Add PDFs of these papers</h2>
+{% if sample %}
+<p>On your own report, this is where you upload PDFs of the citing papers you
+have.{% if sample != "full-text" %} <a href="{{ url_for('sample_fulltext') }}">SaProt's sample
+report</a> shows what you get back.{% endif %}</p>
+{% elif supplied.n < max_supplied %}
+<p>The list below is ranked from titles and abstracts. If you have the PDF of
+any paper on it, upload it here, and the report will quote what the paper says
+about the resource.</p>
+<form method="post" action="{{ url_for('supply', job_id=job_id) }}"
+      enctype="multipart/form-data">
+  <label for="papers">Choose files
+  <span class="hint">PDF or plain text, up to {{ max_upload_files }} at a time,
+  {{ max_file_mb }} MB and {{ max_pages }} pages each, {{ max_upload_mb }} MB in
+  all. Each is matched to a paper on the list by its DOI or title.</span></label>
+  <input id="papers" name="papers" type="file" multiple required
+         accept=".pdf,.txt,application/pdf,text/plain">
+  <button type="submit">Upload</button>
+  <p class="hint">The files are read in memory and never stored. The sentences
+  that name or cite the resource, up to {{ max_sentences }} a paper, and
+  whatever else is read from them stay in this report until it is deleted, and
+  <strong>anyone with this report's link can see it</strong>. Upload only what
+  you may share that way.</p>
+</form>
+{% else %}
+<p class="hint">This report holds the most added papers it can,
+{{ max_supplied }}.</p>
+{% endif %}
+</section>
 
-<h2>Scored above zero: {{ s.ranked | length }}</h2>
-<p class="hint">Ranked by the benchmark and critique words in each title and
-abstract. Some of these won't be evaluations, so open the paper to check.</p>
-{{ rows_table(s.ranked) }}
-
-<h2>Scored above zero on the title alone: {{ s.title_only | length }}</h2>
-<p class="hint">OpenAlex has no abstract for these, so they are listed
-separately.</p>
-{{ rows_table(s.title_only) }}
-
-<h2>Scored zero or below: {{ s.zero | length }}</h2>
-<p class="hint">{{ s.zero | selectattr("has_abstract", "false") | list | length }}
-of these have no abstract and were read on the title alone. An evaluation
-that uses none of the words the score looks for is listed here too.</p>
-<details><summary>List them</summary>{{ rows_table(s.zero) }}</details>
-
-{% if not sample or supplied.read %}
+{% if supplied.read or supplied.unread %}
 <section id="supplied" class="supplied">
 <h2>Read in full: {{ supplied.read | length }}</h2>
 <p class="hint">Citing papers added as full text, with the sentences that name
@@ -353,27 +343,49 @@ shown in a figure, or in a sentence without the name, are missed.</p>
   {% endfor %}
 </ul>
 {% endif %}
-
-{% if sample %}{% elif supplied.n < max_supplied %}
-<form method="post" action="{{ url_for('supply', job_id=job_id) }}"
-      enctype="multipart/form-data">
-  <label for="papers">Add papers
-  <span class="hint">PDF or plain text, up to {{ max_upload_files }} at a time,
-  {{ max_file_mb }} MB and {{ max_pages }} pages each, {{ max_upload_mb }} MB in
-  all. Each is matched to a row above by its DOI or title.</span></label>
-  <input id="papers" name="papers" type="file" multiple
-         accept=".pdf,.txt,application/pdf,text/plain">
-  <p class="warn">The file is read in memory and never stored. What is read from it, including the sentences that name or cite the
-  resource, up to {{ max_sentences }} a paper, is kept in this report until it is
-  deleted, and <strong>anyone with this report's link can see it</strong>. Supply only what you may share that
-  way.</p>
-  <button type="submit">Read them</button>
-</form>
-{% else %}
-<p class="hint">This report holds the most supplied papers it can,
-{{ max_supplied }}.</p>
-{% endif %}
 </section>
 {% endif %}
+
+{% macro rows_table(rows) %}
+<table class="rows">
+  <thead><tr><th>score</th><th>overlap</th><th>shared</th><th>year</th><th>citing work</th></tr></thead>
+  <tbody>
+  {% for w in rows %}
+  <tr>
+    <td class="num">{{ "%.2f" | format(w.score) }}</td>
+    <td class="verdict {{ w.verdict }}">{{ w.verdict }}</td>
+    <td class="num">{% if w.verdict != "unknown" %}{{ w.n_shared }}/{{ w.n_authors }}{% else %}–{% endif %}</td>
+    <td>{{ w.year or "" }}</td>
+    <td>
+      {% if w.doi %}<a href="{{ w.doi }}" rel="noreferrer">{{ w.title or "(no title)" }}</a>
+      {% else %}{{ w.title or "(no title)" }} <span class="hint">({{ w.id }})</span>{% endif %}
+      {% if r.papers | length > 1 %}<div class="detail">cites paper {{ w.cites | join(", ") }}</div>{% endif %}
+      {% if w.parts %}<div class="detail">score:
+        {% for k, v in w.parts.items() %}{{ k }} {{ "%+g" | format(v) }}{{ ", " if not loop.last }}{% endfor %}</div>{% endif %}
+      {% if w.terms %}<div class="detail">words: {{ w.terms | join(", ") }}</div>{% endif %}
+      {% if w.shared %}<div class="detail">shared authors:
+        {% for a in w.shared %}{{ a }}{% if a in w.weak %} <span class="weak">(weak: {{ w.weak[a] | join(", ") }})</span>{% endif %}{{ ", " if not loop.last }}{% endfor %}</div>{% endif %}
+    </td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endmacro %}
+
+<h2 id="ranked">Scored above zero: {{ s.ranked | length }}</h2>
+<p class="hint">Ranked by the benchmark and critique words in each title and
+abstract. Some of these won't be evaluations, so open the paper to check.</p>
+{{ rows_table(s.ranked) }}
+
+<h2>Scored above zero on the title alone: {{ s.title_only | length }}</h2>
+<p class="hint">OpenAlex has no abstract for these, so they are listed
+separately.</p>
+{{ rows_table(s.title_only) }}
+
+<h2>Scored zero or below: {{ s.zero | length }}</h2>
+<p class="hint">{{ s.zero | selectattr("has_abstract", "false") | list | length }}
+of these have no abstract and were read on the title alone. An evaluation
+that uses none of the words the score looks for is listed here too.</p>
+<details><summary>List them</summary>{{ rows_table(s.zero) }}</details>
 {% endif %}
 {% endblock %}

@@ -576,6 +576,15 @@ class Supplied(unittest.TestCase):
         self.assertEqual(r.status_code, 429)
         self.assertIn("2 supplied papers an hour", r.get_data(as_text=True))
 
+    def test_the_upload_box_is_above_the_ranked_list(self):
+        loc = self.submit().headers["Location"]
+        self.assertIn("When the report opens, you can add PDFs",
+                      self.client.get(loc).get_data(as_text=True))
+        self.finish()
+        text = self.client.get(loc).get_data(as_text=True)
+        self.assertLess(text.index('href="#add"'), text.index('type="file"'))
+        self.assertLess(text.index('type="file"'), text.index('id="ranked"'))
+
     def test_papers_wait_for_the_report(self):
         loc = self.submit().headers["Location"]
         self.assertEqual(self.supply(loc, (b"x", "x.txt")).status_code, 409)
