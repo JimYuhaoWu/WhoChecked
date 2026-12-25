@@ -1,0 +1,6805 @@
+{
+ "found": true,
+ "papers": [
+  {
+   "n": 1,
+   "found": true,
+   "how": "doi",
+   "id": "W3035751258",
+   "title": "CHANGE-seq reveals genetic and epigenetic effects on CRISPR–Cas9 genome-wide activity",
+   "year": 2020,
+   "doi": "https://doi.org/10.1038/s41587-020-0555-7",
+   "authors": [
+    "Cícera Regina Lazzarotto",
+    "Nikolay L. Malinin",
+    "Yichao Li",
+    "Ruochi Zhang",
+    "Yang Yang",
+    "GaHyun Lee",
+    "Eleanor Cowley",
+    "Yanghua He",
+    "Xin Lan",
+    "Kasey Jividen",
+    "Varun Katta",
+    "Natalia G. Kolmakova",
+    "Christopher Thomas Petersen",
+    "Qian Qi",
+    "Evgheni Strelcov",
+    "Samantha Maragh",
+    "Giedre Krenciute",
+    "Jian Ma",
+    "Yong Cheng",
+    "Shengdar Q. Tsai"
+   ],
+   "total": 308,
+   "read": 308,
+   "fetched": "2026-12-25"
+  }
+ ],
+ "name_forms": [
+  "CHANGE-seq"
+ ],
+ "dropped": [],
+ "rows": [
+  {
+   "id": "W4206390074",
+   "doi": "https://doi.org/10.1016/j.cell.2021.12.021",
+   "title": "Engineered virus-like particles for efficient in vivo delivery of therapeutic proteins",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 14,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4410396192",
+   "doi": "https://doi.org/10.1056/nejmoa2504747",
+   "title": "Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 45,
+   "shared": [],
+   "weak": {},
+   "score": 0.5,
+   "parts": {
+    "bench": 0.5
+   },
+   "terms": [
+    "assess"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3163681195",
+   "doi": "https://doi.org/10.1038/s41587-021-00933-4",
+   "title": "In vivo adenine base editing of PCSK9 in macaques reduces LDL cholesterol levels",
+   "year": 2021,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 32,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4386334048",
+   "doi": "https://doi.org/10.1016/j.cell.2023.07.039",
+   "title": "Phage-assisted evolution and protein engineering yield compact, efficient prime editors",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 17,
+   "shared": [],
+   "weak": {},
+   "score": 0.5,
+   "parts": {
+    "bench": 0.5
+   },
+   "terms": [
+    "compare"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4390670214",
+   "doi": "https://doi.org/10.1038/s41587-023-02078-y",
+   "title": "Engineered virus-like particles for transient delivery of prime editor ribonucleoprotein complexes in vivo",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 9,
+   "shared": [],
+   "weak": {},
+   "score": 1.0,
+   "parts": {
+    "bench": 1.0
+   },
+   "terms": [
+    "compare",
+    "systematic"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3204655553",
+   "doi": "https://doi.org/10.1186/s12943-021-01431-6",
+   "title": "Application of the CRISPR/Cas9-based gene editing technique in basic research, diagnosis, and therapy of cancer",
+   "year": 2021,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 12,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4372334196",
+   "doi": "https://doi.org/10.1038/s41587-023-01758-z",
+   "title": "Efficient prime editing in mouse brain, liver and heart with dual AAVs",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 14,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4283732121",
+   "doi": "https://doi.org/10.1038/s41587-022-01377-0",
+   "title": "Frequent aneuploidy in primary human T cells after CRISPR–Cas9 cleavage",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 12,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4315874581",
+   "doi": "https://doi.org/10.1038/s41467-023-35886-6",
+   "title": "Assessing and advancing the safety of CRISPR-Cas tools: from DNA to RNA editing",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": 2.75,
+   "parts": {
+    "bench": 5.0,
+    "crit": 0.75,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "assess",
+    "assessing",
+    "assessment",
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4390666110",
+   "doi": "https://doi.org/10.3389/fbioe.2023.1335901",
+   "title": "Advancing genome editing with artificial intelligence: opportunities, challenges, and future directions",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 5,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4307725211",
+   "doi": "https://doi.org/10.1016/j.cell.2022.09.026",
+   "title": "Structural basis for Cas9 off-target activity",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 12,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4220751749",
+   "doi": "https://doi.org/10.1126/scitranslmed.abl9238",
+   "title": "In vivo prime editing of a metabolic liver disease in mice",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 14,
+   "shared": [],
+   "weak": {},
+   "score": 0.75,
+   "parts": {
+    "crit": 0.75
+   },
+   "terms": [
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4293004809",
+   "doi": "https://doi.org/10.1038/s41586-022-05114-0",
+   "title": "R-loop formation and conformational activation mechanisms of Cas9",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 6,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4221055802",
+   "doi": "https://doi.org/10.1016/j.gpb.2022.02.006",
+   "title": "Computational Tools and Resources for CRISPR/Cas Genome Editing",
+   "year": 2022,
+   "verdict": "partial",
+   "n_shared": 1,
+   "n_authors": 9,
+   "shared": [
+    "Yuting Yang"
+   ],
+   "weak": {
+    "Yuting Yang": [
+     "forenames differ"
+    ]
+   },
+   "score": -2.25,
+   "parts": {
+    "crit": 0.75,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4413051598",
+   "doi": "https://doi.org/10.1016/j.omtn.2025.102636",
+   "title": "Off-target effects in CRISPR-Cas genome editing for human therapeutics: Progress and challenges",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 11,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4366551165",
+   "doi": "https://doi.org/10.1093/bib/bbad131",
+   "title": "Using traditional machine learning and deep learning methods for on- and off-target prediction in CRISPR/Cas9: a review",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": -5.5,
+   "parts": {
+    "bench": 0.5,
+    "demote_title": -3.0,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "comparative"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4391033788",
+   "doi": "https://doi.org/10.3389/fbioe.2023.1339189",
+   "title": "Beyond the promise: evaluating and mitigating off-target effects in CRISPR gene editing for safer therapeutics",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": 0.75,
+   "parts": {
+    "bench": 3.0,
+    "crit": 0.75,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "assess",
+    "assessment",
+    "evaluating",
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4406374689",
+   "doi": "https://doi.org/10.1038/s41591-024-03466-w",
+   "title": "In vivo base editing extends lifespan of a humanized mouse model of prion disease",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 27,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4407130989",
+   "doi": "https://doi.org/10.1186/s12967-024-06013-w",
+   "title": "Transitioning from wet lab to artificial intelligence: a systematic review of AI predictors in CRISPR",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": -2.75,
+   "parts": {
+    "bench": 2.5,
+    "crit": 0.75,
+    "demote_title": -3.0,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "evaluating",
+    "limited performance",
+    "systematic"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4412527449",
+   "doi": "https://doi.org/10.1016/j.cell.2025.06.038",
+   "title": "In vivo prime editing rescues alternating hemiplegia of childhood in mice",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 19,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7117980919",
+   "doi": "https://doi.org/10.1038/s41587-025-02948-7",
+   "title": "Sensitive and unbiased genome-wide profiling of base-editor-induced off-target activity using CHANGE-seq-BE",
+   "year": 2026,
+   "verdict": "partial",
+   "n_shared": 5,
+   "n_authors": 12,
+   "shared": [
+    "Cícera Regina Lazzarotto",
+    "Varun Katta",
+    "Yichao Li",
+    "GaHyun Lee",
+    "Shengdar Q. Tsai"
+   ],
+   "weak": {
+    "Yichao Li": [
+     "short surname"
+    ]
+   },
+   "score": 4.75,
+   "parts": {
+    "bench": 1.0,
+    "crit": 0.75,
+    "name_title": 3.0
+   },
+   "terms": [
+    "assess",
+    "compare",
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4411080326",
+   "doi": "https://doi.org/10.1038/s42003-025-08275-6",
+   "title": "A versatile CRISPR/Cas9 system off-target prediction tool using language model",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 8,
+   "shared": [],
+   "weak": {},
+   "score": 1.5,
+   "parts": {
+    "crit": 1.5
+   },
+   "terms": [
+    "limitation",
+    "poorly"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4408142346",
+   "doi": "https://doi.org/10.1093/nar/gkaf105",
+   "title": "Packaged delivery of CRISPR–Cas9 ribonucleoproteins accelerates genome editing",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 8,
+   "shared": [],
+   "weak": {},
+   "score": 2.0,
+   "parts": {
+    "bench": 2.0
+   },
+   "terms": [
+    "compare",
+    "comparison",
+    "systematic",
+    "we compare"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4412397486",
+   "doi": "https://doi.org/10.1038/s41573-025-01236-y",
+   "title": "CRISPR-based therapeutic genome editing for inherited blood disorders",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7123935761",
+   "doi": "https://doi.org/10.1038/s41576-025-00916-0",
+   "title": "Monitoring biological effects of somatic cell genome editing",
+   "year": 2026,
+   "verdict": "partial",
+   "n_shared": 1,
+   "n_authors": 27,
+   "shared": [
+    "Shengdar Q. Tsai"
+   ],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7159587609",
+   "doi": "https://doi.org/10.1038/s41551-026-01671-1",
+   "title": "Non-viral targeted integration of large DNA in primary human T cells independent of double-stranded DNA breaks",
+   "year": 2026,
+   "verdict": "partial",
+   "n_shared": 1,
+   "n_authors": 14,
+   "shared": [
+    "Yiyun Li"
+   ],
+   "weak": {
+    "Yiyun Li": [
+     "forenames differ",
+     "short surname"
+    ]
+   },
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7128505008",
+   "doi": "https://doi.org/10.1016/j.trac.2026.118733",
+   "title": "Smart crRNA engineering in CRISPR/Cas12a biosensing: From performance enhancement to application expansion",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 8,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7155817556",
+   "doi": "https://doi.org/10.1186/s12967-026-08175-1",
+   "title": "Deep learning–driven prediction of on-target activity, off-target risk, and repair outcomes in CRISPR/Cas9: current landscape and multi-scale perspectives",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 10,
+   "shared": [],
+   "weak": {},
+   "score": -6.0,
+   "parts": {
+    "demote_title": -3.0,
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7164040009",
+   "doi": "https://doi.org/10.1002/biot.70255",
+   "title": "Harnessing Deep Learning Models for Guide RNA Optimization and Off‐Target Prediction in CRISPR Systems",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 9,
+   "shared": [],
+   "weak": {},
+   "score": -1.5,
+   "parts": {
+    "name_abstract": 1.5,
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7213411346",
+   "doi": "https://doi.org/10.1038/s41586-026-11024-2",
+   "title": "Targeted genomic integration and rearrangement using prime assembly",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 13,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3097971187",
+   "doi": "https://doi.org/10.1016/j.stem.2020.10.014",
+   "title": "CRISPR-Cas Tools and Their Application in Genetic Engineering of Human Stem Cells and Organoids",
+   "year": 2020,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3139826906",
+   "doi": "https://doi.org/10.1038/s41586-021-03191-1",
+   "title": "The NIH Somatic Cell Genome Editing program",
+   "year": 2021,
+   "verdict": "partial",
+   "n_shared": 2,
+   "n_authors": 74,
+   "shared": [
+    "Shengdar Q. Tsai",
+    "Samantha Maragh"
+   ],
+   "weak": {},
+   "score": -2.5,
+   "parts": {
+    "bench": 0.5,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "benchmark"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3111011311",
+   "doi": "https://doi.org/10.1038/s41596-020-00431-y",
+   "title": "Tools for experimental and computational analyses of off-target editing by programmable nucleases",
+   "year": 2020,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 5,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3099936900",
+   "doi": "https://doi.org/10.1093/nar/gkaa975",
+   "title": "INDEL detection, the ‘Achilles heel’ of precise genome editing: a survey of methods for accurate profiling of gene editing induced indels",
+   "year": 2020,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 9,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4388789415",
+   "doi": "https://doi.org/10.1038/s41467-023-42695-4",
+   "title": "Genome-wide CRISPR off-target prediction and optimization using RNA-DNA interaction fingerprints",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 11,
+   "shared": [],
+   "weak": {},
+   "score": 1.25,
+   "parts": {
+    "bench": 0.5,
+    "crit": 0.75
+   },
+   "terms": [
+    "evaluation",
+    "limited performance"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3138648925",
+   "doi": "https://doi.org/10.1186/s13059-021-02304-3",
+   "title": "Prime editing in mice reveals the essentiality of a single base in driving tissue-specific gene expression",
+   "year": 2021,
+   "verdict": "partial",
+   "n_shared": 2,
+   "n_authors": 18,
+   "shared": [
+    "Cícera Regina Lazzarotto",
+    "Shengdar Q. Tsai"
+   ],
+   "weak": {},
+   "score": 0.5,
+   "parts": {
+    "bench": 0.5
+   },
+   "terms": [
+    "comparative"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4281693356",
+   "doi": "https://doi.org/10.1038/s41587-022-01328-9",
+   "title": "In vivo engineered B cells secrete high titers of broadly neutralizing anti-HIV antibodies in mice",
+   "year": 2022,
+   "verdict": "partial",
+   "n_shared": 2,
+   "n_authors": 18,
+   "shared": [
+    "Cícera Regina Lazzarotto",
+    "Shengdar Q. Tsai"
+   ],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3214328950",
+   "doi": "https://doi.org/10.1038/s41596-021-00626-x",
+   "title": "Defining genome-wide CRISPR–Cas genome-editing nuclease activity with GUIDE-seq",
+   "year": 2021,
+   "verdict": "partial",
+   "n_shared": 5,
+   "n_authors": 13,
+   "shared": [
+    "Nikolay L. Malinin",
+    "GaHyun Lee",
+    "Cícera Regina Lazzarotto",
+    "Yichao Li",
+    "Shengdar Q. Tsai"
+   ],
+   "weak": {
+    "Yichao Li": [
+     "short surname"
+    ]
+   },
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4282916118",
+   "doi": "https://doi.org/10.1093/plphys/kiac285",
+   "title": "Epigenetic features drastically impact CRISPR–Cas9 efficacy in plants",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 6,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4283581848",
+   "doi": "https://doi.org/10.1038/s41467-022-31322-3",
+   "title": "Frequency and mechanisms of LINE-1 retrotransposon insertions at CRISPR/Cas9 sites",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 5,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4319966493",
+   "doi": "https://doi.org/10.1038/s41467-023-36316-3",
+   "title": "Modeling CRISPR-Cas13d on-target and off-target effects using machine learning approaches",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 10,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4205307302",
+   "doi": "https://doi.org/10.1016/j.omto.2022.01.004",
+   "title": "Highly efficient PD-1-targeted CRISPR-Cas9 for tumor-infiltrating lymphocyte-based adoptive T cell therapy",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 6,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4405516584",
+   "doi": "https://doi.org/10.1186/s40364-024-00701-x",
+   "title": "State of the art CRISPR-based strategies for cancer diagnostics and treatment",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": -2.5,
+   "parts": {
+    "bench": 0.5,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "compare"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4308869998",
+   "doi": "https://doi.org/10.3389/fgeed.2022.1050507",
+   "title": "CRISPR nuclease off-target activity and mitigation strategies",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4386204438",
+   "doi": "https://doi.org/10.1016/j.mrrev.2023.108466",
+   "title": "Error-corrected next generation sequencing – Promises and challenges for genotoxicity and cancer risk assessment",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 20,
+   "shared": [],
+   "weak": {},
+   "score": 3.25,
+   "parts": {
+    "bench": 5.5,
+    "crit": 0.75,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "assess",
+    "assessment",
+    "evaluate",
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4392563539",
+   "doi": "https://doi.org/10.1016/j.ymthe.2024.03.006",
+   "title": "On- and off-target effects of paired CRISPR-Cas nickase in primary human cells",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 12,
+   "shared": [],
+   "weak": {},
+   "score": 0.75,
+   "parts": {
+    "crit": 0.75
+   },
+   "terms": [
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4389388944",
+   "doi": "https://doi.org/10.1038/s41551-023-01132-z",
+   "title": "Optimization of base editors for the functional correction of SMN2 as a treatment for spinal muscular atrophy",
+   "year": 2023,
+   "verdict": "partial",
+   "n_shared": 2,
+   "n_authors": 15,
+   "shared": [
+    "Cícera Regina Lazzarotto",
+    "Shengdar Q. Tsai"
+   ],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_title": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4400800973",
+   "doi": "https://doi.org/10.1093/nar/gkae613",
+   "title": "CRISPR-Cas12a exhibits metal-dependent specificity switching",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 6,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7208822065",
+   "doi": "https://doi.org/10.63125/ahvas976",
+   "title": "Hospital Wastewater as A Reservoir of Antimicrobial Resistance Genes: Implications for Public Health and Genomic Surveillance in The United States",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 1,
+   "shared": [],
+   "weak": {},
+   "score": 0.5,
+   "parts": {
+    "bench": 0.5
+   },
+   "terms": [
+    "compare"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4391311224",
+   "doi": "https://doi.org/10.1001/jamaneurol.2023.4983",
+   "title": "Building CRISPR Gene Therapies for the Central Nervous System: A Review",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": -5.25,
+   "parts": {
+    "crit": 0.75,
+    "demote_title": -3.0,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "cannot"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4398201134",
+   "doi": "https://doi.org/10.1038/s41586-024-07456-3",
+   "title": "Selective haematological cancer eradication with preserved haematopoiesis",
+   "year": 2024,
+   "verdict": "partial",
+   "n_shared": 3,
+   "n_authors": 28,
+   "shared": [
+    "Varun Katta",
+    "Yichao Li",
+    "Shengdar Q. Tsai"
+   ],
+   "weak": {
+    "Yichao Li": [
+     "short surname"
+    ]
+   },
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4407943033",
+   "doi": "https://doi.org/10.1093/neuonc/noaf055",
+   "title": "Multiplexed epigenetic memory editing using CRISPRoff sensitizes glioblastoma to chemotherapy",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 19,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4414372409",
+   "doi": "https://doi.org/10.1038/s41571-025-01072-4",
+   "title": "Next-generation T cell immunotherapies engineered with CRISPR base and prime editing: challenges and opportunities",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 7,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4412890653",
+   "doi": "https://doi.org/10.7150/ijms.112724",
+   "title": "Overcoming the Delivery Challenges in CRISPR/Cas9 Gene Editing for Effective Cancer Treatment: A Review of Delivery Systems",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": -6.0,
+   "parts": {
+    "demote_title": -3.0,
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4406362844",
+   "doi": "https://doi.org/10.1016/j.ymthe.2025.01.024",
+   "title": "Virus-free CRISPR knockin of a chimeric antigen receptor into KLRC1 generates potent GD2-specific natural killer cells",
+   "year": 2025,
+   "verdict": "partial",
+   "n_shared": 2,
+   "n_authors": 16,
+   "shared": [
+    "Varun Katta",
+    "Shengdar Q. Tsai"
+   ],
+   "weak": {},
+   "score": 1.5,
+   "parts": {
+    "name_abstract": 1.5
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4416570961",
+   "doi": "https://doi.org/10.1038/s41588-025-02428-3",
+   "title": "Measurement and clinical interpretation of CRISPR off-targets",
+   "year": 2025,
+   "verdict": "partial",
+   "n_shared": 1,
+   "n_authors": 6,
+   "shared": [
+    "Shengdar Q. Tsai"
+   ],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4417181862",
+   "doi": "https://doi.org/10.3389/fpls.2025.1718810",
+   "title": "AI-driven advances in plant biotechnology: sharpening the edge of plant tissue culture and genome editing",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 5,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7127916637",
+   "doi": "https://doi.org/10.1186/s12935-026-04219-0",
+   "title": "Beyond CRISPR: next-gen precision engineering of CAR-NK cells for enhanced persistence, trafficking, and tumor eradication",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": -2.25,
+   "parts": {
+    "crit": 0.75,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7167834774",
+   "doi": "https://doi.org/10.1038/s41571-026-01179-2",
+   "title": "CRISPR in clinical oncology: translational advances from molecular diagnostics to therapeutics",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 7,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4410280474",
+   "doi": "https://doi.org/10.1038/s41467-026-74623-7",
+   "title": "UNCOVERseq enables sensitive and controlled gene editing off-target nomination across CRISPR-Cas modalities and systems",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 19,
+   "shared": [],
+   "weak": {},
+   "score": 2.0,
+   "parts": {
+    "bench": 2.0
+   },
+   "terms": [
+    "assess",
+    "assessment",
+    "benchmark",
+    "benchmarking"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7147344559",
+   "doi": "https://doi.org/10.1016/j.ajhg.2026.03.018",
+   "title": "Implications of the FDA’s new plausible mechanism framework for the development of a personalized in vivo prime editing platform",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 16,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7167737999",
+   "doi": "https://doi.org/10.1038/s41586-026-10737-8",
+   "title": "Non-genotoxic transplantation and in vivo selection through epitope editing",
+   "year": 2026,
+   "verdict": "partial",
+   "n_shared": 3,
+   "n_authors": 21,
+   "shared": [
+    "Varun Katta",
+    "Yichao Li",
+    "Shengdar Q. Tsai"
+   ],
+   "weak": {
+    "Yichao Li": [
+     "short surname"
+    ]
+   },
+   "score": 1.25,
+   "parts": {
+    "bench": 0.5,
+    "crit": 0.75
+   },
+   "terms": [
+    "assess",
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7148719668",
+   "doi": "https://doi.org/10.64898/2026.04.03.716328",
+   "title": "Methods for Molecular Recognition Computing",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 1,
+   "shared": [],
+   "weak": {},
+   "score": 0.75,
+   "parts": {
+    "crit": 0.75
+   },
+   "terms": [
+    "fail"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7161021691",
+   "doi": "https://doi.org/10.1126/scitranslmed.adx5999",
+   "title": "In vivo adenine base editing ameliorates Dravet syndrome phenotypes in a mouse model",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 12,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7135213124",
+   "doi": "https://doi.org/10.1016/j.ymthe.2026.03.018",
+   "title": "In vitro and in vivo base editing of CCR5 in hematopoietic stem cells confers HIV-1 resistance",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 11,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7148587242",
+   "doi": "https://doi.org/10.3390/cells15070644",
+   "title": "CRISPR–Cas9 Therapeutics in Early Clinical Development: Delivery and Molecular Diagnostics",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 16,
+   "shared": [],
+   "weak": {},
+   "score": -2.0,
+   "parts": {
+    "bench": 1.0,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "assess",
+    "assessing"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7204264603",
+   "doi": "https://doi.org/10.1038/s41467-026-77144-5",
+   "title": "Single-cell and in vivo profiling reveal heterogeneous and organ-specific CRISPR-Cas9 off-target and translocation outcomes",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 26,
+   "shared": [],
+   "weak": {},
+   "score": 1.0,
+   "parts": {
+    "bench": 1.0
+   },
+   "terms": [
+    "assess",
+    "evaluation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3195239877",
+   "doi": "https://doi.org/10.3389/fgeed.2021.673022",
+   "title": "Off-Target Analysis in Gene Editing and Applications for Clinical Translation of CRISPR/Cas9 in HIV-1 Therapy",
+   "year": 2021,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 8,
+   "shared": [],
+   "weak": {},
+   "score": -0.75,
+   "parts": {
+    "bench": 1.5,
+    "crit": 0.75,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "assess",
+    "assessing",
+    "comparative",
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3106165483",
+   "doi": "https://doi.org/10.1038/s41467-020-19649-1",
+   "title": "Engineered B cells expressing an anti-HIV antibody enable memory retention, isotype switching and clonal expansion",
+   "year": 2020,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 12,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3197635090",
+   "doi": "https://doi.org/10.1016/j.ymthe.2021.09.003",
+   "title": "Full-length dystrophin restoration via targeted exon integration by AAV-CRISPR in a humanized mouse model of Duchenne muscular dystrophy",
+   "year": 2021,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 10,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4226172825",
+   "doi": "https://doi.org/10.1038/s41467-022-28028-x",
+   "title": "Systematic decomposition of sequence determinants governing CRISPR/Cas9 specificity",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 14,
+   "shared": [],
+   "weak": {},
+   "score": 2.5,
+   "parts": {
+    "bench": 2.5
+   },
+   "terms": [
+    "systematic"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3195863223",
+   "doi": "https://doi.org/10.1186/s13059-021-02462-4",
+   "title": "Effective control of large deletions after double-strand breaks by homology-directed repair and dsODN insertion",
+   "year": 2021,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 13,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3131816209",
+   "doi": "https://doi.org/10.1182/blood.2020008503",
+   "title": "Enhanced homology-directed repair for highly efficient gene editing in hematopoietic stem/progenitor cells",
+   "year": 2021,
+   "verdict": "partial",
+   "n_shared": 3,
+   "n_authors": 23,
+   "shared": [
+    "Cícera Regina Lazzarotto",
+    "GaHyun Lee",
+    "Shengdar Q. Tsai"
+   ],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4281567393",
+   "doi": "https://doi.org/10.1016/j.xinn.2022.100264",
+   "title": "Synergistic engineering of CRISPR-Cas nucleases enables robust mammalian genome editing",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 8,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4206225117",
+   "doi": "https://doi.org/10.1038/s41467-022-28135-9",
+   "title": "Genome-wide detection of CRISPR editing in vivo using GUIDE-tag",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 14,
+   "shared": [],
+   "weak": {},
+   "score": 1.0,
+   "parts": {
+    "bench": 1.0
+   },
+   "terms": [
+    "assess",
+    "assessment"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4295022868",
+   "doi": "https://doi.org/10.1136/jitc-2021-004446",
+   "title": "Production and characterization of virus-free, CRISPR-CAR T cells capable of inducing solid tumor regression",
+   "year": 2022,
+   "verdict": "partial",
+   "n_shared": 2,
+   "n_authors": 19,
+   "shared": [
+    "Cícera Regina Lazzarotto",
+    "Shengdar Q. Tsai"
+   ],
+   "weak": {},
+   "score": 2.5,
+   "parts": {
+    "bench": 1.0,
+    "name_abstract": 1.5
+   },
+   "terms": [
+    "comparison",
+    "evaluate"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4386923454",
+   "doi": "https://doi.org/10.1038/s41589-023-01427-x",
+   "title": "Continuous directed evolution of a compact CjCas9 variant with broad PAM compatibility",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 10,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4387364606",
+   "doi": "https://doi.org/10.1016/j.molcel.2023.09.008",
+   "title": "Negative DNA supercoiling induces genome-wide Cas9 off-target activity",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 13,
+   "shared": [],
+   "weak": {},
+   "score": 0.75,
+   "parts": {
+    "crit": 0.75
+   },
+   "terms": [
+    "overlooked"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4320921285",
+   "doi": "https://doi.org/10.1016/j.ymthe.2023.02.011",
+   "title": "Comparative analysis of CRISPR off-target discovery tools following ex vivo editing of CD34+ hematopoietic stem and progenitor cells",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 10,
+   "shared": [],
+   "weak": {},
+   "score": 5.0,
+   "parts": {
+    "bench": 3.5,
+    "name_abstract": 1.5
+   },
+   "terms": [
+    "comparative",
+    "compare",
+    "head-to-head",
+    "we compare"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4404246627",
+   "doi": "https://doi.org/10.1093/nar/gkae1025",
+   "title": "CRISPRoffT: comprehensive database of CRISPR/Cas off-targets",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 7,
+   "shared": [],
+   "weak": {},
+   "score": 0.5,
+   "parts": {
+    "bench": 0.5
+   },
+   "terms": [
+    "comparative"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4392511395",
+   "doi": "https://doi.org/10.1007/s43657-023-00153-7",
+   "title": "Reference Materials for Improving Reliability of Multiomics Profiling",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": -2.25,
+   "parts": {
+    "crit": 0.75,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4396871080",
+   "doi": "https://doi.org/10.1038/s41587-024-02238-8",
+   "title": "Linking CRISPR–Cas9 double-strand break profiles to gene editing precision with BreakTag",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 7,
+   "shared": [],
+   "weak": {},
+   "score": 1.0,
+   "parts": {
+    "bench": 1.0
+   },
+   "terms": [
+    "assess",
+    "we assess"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4413807956",
+   "doi": "https://doi.org/10.1038/s44222-025-00352-z",
+   "title": "Evaluation and prediction of guide RNA activities in genome-editing tools",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": -1.0,
+   "parts": {
+    "bench": 2.0,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "evaluation"
+   ],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4411073339",
+   "doi": "https://doi.org/10.1002/smtd.202500122",
+   "title": "Deep Learning Based Models for CRISPR/Cas Off‐Target Prediction",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 5,
+   "shared": [],
+   "weak": {},
+   "score": -2.0,
+   "parts": {
+    "bench": 1.0,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "assess",
+    "evaluate"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4408462223",
+   "doi": "https://doi.org/10.1016/j.omtm.2025.101449",
+   "title": "Precise measurement of CRISPR genome editing outcomes through single-cell DNA sequencing",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 9,
+   "shared": [],
+   "weak": {},
+   "score": 1.5,
+   "parts": {
+    "bench": 1.5
+   },
+   "terms": [
+    "assess",
+    "assessment",
+    "evaluating"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4414131602",
+   "doi": "https://doi.org/10.1038/s41551-025-01499-1",
+   "title": "Treatment of a severe vascular disease using a bespoke CRISPR–Cas9 base editor in mice",
+   "year": 2025,
+   "verdict": "partial",
+   "n_shared": 1,
+   "n_authors": 33,
+   "shared": [
+    "Shengdar Q. Tsai"
+   ],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4407398582",
+   "doi": "https://doi.org/10.1101/2025.02.10.637517",
+   "title": "Frequent, context-dependent effects of human genetic variation on Cas9 activity revealed by population-scale GUIDE-seq-2 and deep combinatorial CHANCE-seq profiling",
+   "year": 2025,
+   "verdict": "partial",
+   "n_shared": 7,
+   "n_authors": 15,
+   "shared": [
+    "Cícera Regina Lazzarotto",
+    "Yichao Li",
+    "Varun Katta",
+    "GaHyun Lee",
+    "Jian Ma",
+    "Yong Cheng",
+    "Shengdar Q. Tsai"
+   ],
+   "weak": {
+    "Yichao Li": [
+     "short surname"
+    ],
+    "Jian Ma": [
+     "short surname"
+    ]
+   },
+   "score": 2.0,
+   "parts": {
+    "bench": 0.5,
+    "name_abstract": 1.5
+   },
+   "terms": [
+    "compare"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4414954588",
+   "doi": "https://doi.org/10.1182/bloodadvances.2025017873",
+   "title": "Predictive markers for the efficacy of CAR T-cell therapy: the interplay between CAR T-cell fitness and systemic immunity",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 6,
+   "shared": [],
+   "weak": {},
+   "score": -2.5,
+   "parts": {
+    "bench": 0.5,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "baseline"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7134170443",
+   "doi": "https://doi.org/10.1016/j.aquaculture.2026.743871",
+   "title": "Genome editing in aquaculture: From bench to commercial deployment",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7167600556",
+   "doi": "https://doi.org/10.1093/bioinformatics/btag214",
+   "title": "Knowledge-guided contextual gene set analysis with large language models",
+   "year": 2026,
+   "verdict": "partial",
+   "n_shared": 1,
+   "n_authors": 12,
+   "shared": [
+    "Yifan Yang"
+   ],
+   "weak": {
+    "Yifan Yang": [
+     "forenames differ"
+    ]
+   },
+   "score": 1.5,
+   "parts": {
+    "bench": 1.5
+   },
+   "terms": [
+    "baseline",
+    "benchmark",
+    "benchmarking"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7128946174",
+   "doi": "https://doi.org/10.1007/978-981-95-6722-5_2",
+   "title": "Next-Generation Plant Gene-Editing Tools Empowered by Artificial Intelligence",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7129078829",
+   "doi": "https://doi.org/10.1016/j.mam.2026.101462",
+   "title": "CRISPR as a therapeutic tool for inherited retinal degenerations: Advances, challenges, and future directions",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7143433027",
+   "doi": "https://doi.org/10.1093/bib/bbag140",
+   "title": "CrisprPr: a hybrid-driven framework for CRISPR/Cas9 off-target prediction with analysis of prior-information updates",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 6,
+   "shared": [],
+   "weak": {},
+   "score": 1.0,
+   "parts": {
+    "bench": 1.0
+   },
+   "terms": [
+    "compare",
+    "evaluation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7160319570",
+   "doi": "https://doi.org/10.1093/procel/pwag030",
+   "title": "Human embryo editing: 10 years of breakthroughs and challenges",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 9,
+   "shared": [],
+   "weak": {},
+   "score": 0.5,
+   "parts": {
+    "bench": 0.5
+   },
+   "terms": [
+    "systematic"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7170068292",
+   "doi": "https://doi.org/10.1016/j.xgen.2026.101298",
+   "title": "Base editing for precision therapeutics",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 9,
+   "shared": [],
+   "weak": {},
+   "score": -2.0,
+   "parts": {
+    "bench": 1.0,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "assess",
+    "assessment"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7171355987",
+   "doi": "https://doi.org/10.1177/10430342261466407",
+   "title": "Systematic Benchmarking of CRISPR-Cas9 Off-Target Prediction Tools Reveals Limitations and Implications for Preclinical Assessment",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 6,
+   "shared": [],
+   "weak": {},
+   "score": 8.5,
+   "parts": {
+    "bench": 6.0,
+    "crit": 2.5
+   },
+   "terms": [
+    "assess",
+    "assessment",
+    "benchmark",
+    "benchmarking",
+    "comparative",
+    "compare",
+    "evaluate",
+    "limitation",
+    "systematic",
+    "we evaluate"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3112571069",
+   "doi": "https://doi.org/10.3389/fgeed.2020.613252",
+   "title": "Gene Editing and Genotoxicity: Targeting the Off-Targets",
+   "year": 2020,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": -1.75,
+   "parts": {
+    "bench": 0.5,
+    "crit": 0.75,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "evaluate",
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3110462241",
+   "doi": "https://doi.org/10.1186/s13059-020-02206-w",
+   "title": "Amplification-free long-read sequencing reveals unforeseen CRISPR-Cas9 off-target activity",
+   "year": 2020,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 13,
+   "shared": [],
+   "weak": {},
+   "score": 1.75,
+   "parts": {
+    "bench": 1.0,
+    "crit": 0.75
+   },
+   "terms": [
+    "assess",
+    "compare",
+    "fail"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4294636858",
+   "doi": "https://doi.org/10.1038/s41556-022-00975-z",
+   "title": "Massively parallel genomic perturbations with multi-target CRISPR interrogates Cas9 activity and DNA repair at endogenous sites",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 9,
+   "shared": [],
+   "weak": {},
+   "score": 0.75,
+   "parts": {
+    "crit": 0.75
+   },
+   "terms": [
+    "confound"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4226147546",
+   "doi": "https://doi.org/10.3389/fonc.2022.834002",
+   "title": "CRISPR Gene Editing of Human Primary NK and T Cells for Cancer Immunotherapy",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 8,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4292790938",
+   "doi": "https://doi.org/10.1038/s41467-022-32233-z",
+   "title": "Ultra-deep sequencing validates safety of CRISPR/Cas9 genome editing in human hematopoietic stem and progenitor cells",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 12,
+   "shared": [],
+   "weak": {},
+   "score": 1.0,
+   "parts": {
+    "bench": 1.0
+   },
+   "terms": [
+    "assess",
+    "evaluation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4313333169",
+   "doi": "https://doi.org/10.1038/s41467-022-35743-y",
+   "title": "TAPE-seq is a cell-based method for predicting genome-wide off-target effects of prime editor",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 6,
+   "shared": [],
+   "weak": {},
+   "score": 0.5,
+   "parts": {
+    "bench": 0.5
+   },
+   "terms": [
+    "compare"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4389333938",
+   "doi": "https://doi.org/10.1038/s41467-023-43904-w",
+   "title": "Shuttle peptide delivers base editor RNPs to rhesus monkey airway epithelial cells in vivo",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 22,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4319301889",
+   "doi": "https://doi.org/10.1182/blood.2022018924",
+   "title": "Novel extragenic genomic safe harbors for precise therapeutic T cell engineering",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 11,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4313584909",
+   "doi": "https://doi.org/10.3389/fimmu.2022.1067417",
+   "title": "CRISPR-Cas9-AAV versus lentivector transduction for genome modification of X-linked severe combined immunodeficiency hematopoietic stem cells",
+   "year": 2023,
+   "verdict": "partial",
+   "n_shared": 2,
+   "n_authors": 21,
+   "shared": [
+    "Cícera Regina Lazzarotto",
+    "Shengdar Q. Tsai"
+   ],
+   "weak": {},
+   "score": 1.0,
+   "parts": {
+    "bench": 1.0
+   },
+   "terms": [
+    "compare",
+    "we compare"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4387894970",
+   "doi": "https://doi.org/10.1186/s12967-023-04610-9",
+   "title": "CRISPR/Cas9 technology: applications in oocytes and early embryos",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": -1.75,
+   "parts": {
+    "bench": 0.5,
+    "crit": 0.75,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "compare",
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4402553713",
+   "doi": "https://doi.org/10.1093/nar/gkae759",
+   "title": "Learning to quantify uncertainty in off-target activity for CRISPR guide RNAs",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": 2.25,
+   "parts": {
+    "bench": 1.5,
+    "crit": 0.75
+   },
+   "terms": [
+    "assess",
+    "assessment",
+    "compare",
+    "inflated"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4403446877",
+   "doi": "https://doi.org/10.1126/scitranslmed.adj6779",
+   "title": "High-fidelity PAMless base editing of hematopoietic stem cells to treat chronic granulomatous disease",
+   "year": 2024,
+   "verdict": "partial",
+   "n_shared": 2,
+   "n_authors": 20,
+   "shared": [
+    "Cícera Regina Lazzarotto",
+    "Shengdar Q. Tsai"
+   ],
+   "weak": {},
+   "score": 0.75,
+   "parts": {
+    "crit": 0.75
+   },
+   "terms": [
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4407167605",
+   "doi": "https://doi.org/10.3389/fpls.2024.1518123",
+   "title": "The importance of genotyping within the climate-smart plant breeding value chain – integrative tools for genetic enhancement programs",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 8,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4416041551",
+   "doi": "https://doi.org/10.1016/j.biotechadv.2025.108750",
+   "title": "Methods for detecting off-target effects of CRISPR/Cas9",
+   "year": 2025,
+   "verdict": "partial",
+   "n_shared": 1,
+   "n_authors": 7,
+   "shared": [
+    "Rong Zhang"
+   ],
+   "weak": {
+    "Rong Zhang": [
+     "forenames differ"
+    ]
+   },
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4416099132",
+   "doi": "https://doi.org/10.3389/fgeed.2025.1663352",
+   "title": "A long journey towards genome editing technologies in plants: a technical and critical review of genome editing technologies",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": -6.0,
+   "parts": {
+    "demote_title": -3.0,
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4409101025",
+   "doi": "https://doi.org/10.1016/j.ymthe.2025.03.057",
+   "title": "Current trends in gene therapy to treat inherited disorders of the brain",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 5,
+   "shared": [],
+   "weak": {},
+   "score": -2.25,
+   "parts": {
+    "crit": 0.75,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4412045434",
+   "doi": "https://doi.org/10.1016/j.bbrep.2025.102134",
+   "title": "Off-target interactions in the CRISPR-Cas9 Machinery: mechanisms and outcomes",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": -2.25,
+   "parts": {
+    "crit": 0.75,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4415550942",
+   "doi": "https://doi.org/10.1016/j.ymthe.2026.05.029",
+   "title": "Directing fratricide within T cell products using an anti-uPAR chimeric antigen receptor to drive the production of potent therapeutic cells",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 17,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7140230809",
+   "doi": "https://doi.org/10.1038/s41596-025-01331-9",
+   "title": "Tracking-seq: a universal off-target detection approach for CRISPR–Cas genome editing",
+   "year": 2026,
+   "verdict": "partial",
+   "n_shared": 2,
+   "n_authors": 7,
+   "shared": [
+    "Yinqing Li",
+    "Xun Lan"
+   ],
+   "weak": {
+    "Yinqing Li": [
+     "forenames differ",
+     "short surname"
+    ],
+    "Xun Lan": [
+     "forenames differ"
+    ]
+   },
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7155406615",
+   "doi": "https://doi.org/10.1093/synbio/ysag006",
+   "title": "Off-target detection of CRISPR-Cas9 nuclease in vitro with CROFT-Seq",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 6,
+   "shared": [],
+   "weak": {},
+   "score": 1.0,
+   "parts": {
+    "bench": 1.0
+   },
+   "terms": [
+    "assess",
+    "assessment"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7166740522",
+   "doi": "https://doi.org/10.7717/peerj-cs.3881",
+   "title": "EHNN: enhanced hybrid neural network for CRISPR-Cas9 gRNA off-target prediction",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 5,
+   "shared": [],
+   "weak": {},
+   "score": 3.5,
+   "parts": {
+    "bench": 2.0,
+    "crit": 1.5
+   },
+   "terms": [
+    "baseline",
+    "benchmark",
+    "confound",
+    "evaluate",
+    "evaluated on",
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7202208866",
+   "doi": "https://doi.org/10.64898/2026.08.10.744034",
+   "title": "Reprogramming Cas9 PAM Recognition for Allele-Specific Editing",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 13,
+   "shared": [],
+   "weak": {},
+   "score": 0.75,
+   "parts": {
+    "crit": 0.75
+   },
+   "terms": [
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3182865713",
+   "doi": "https://doi.org/10.1186/s12575-021-00151-x",
+   "title": "Review of applications of CRISPR-Cas9 gene-editing technology in cancer research",
+   "year": 2021,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 6,
+   "shared": [],
+   "weak": {},
+   "score": -6.0,
+   "parts": {
+    "demote_title": -3.0,
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3091776837",
+   "doi": "https://doi.org/10.1016/j.tig.2020.09.011",
+   "title": "Anticipating and Identifying Collateral Damage in Genome Editing",
+   "year": 2020,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": -2.25,
+   "parts": {
+    "crit": 0.75,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "underestimat"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3216824996",
+   "doi": "https://doi.org/10.3390/genes12121878",
+   "title": "R-CRISPR: A Deep Learning Network to Predict Off-Target Activities with Mismatch, Insertion and Deletion in CRISPR-Cas9 System",
+   "year": 2021,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": 0.5,
+   "parts": {
+    "bench": 0.5
+   },
+   "terms": [
+    "compare"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3150274408",
+   "doi": "https://doi.org/10.1101/2021.04.05.438458",
+   "title": "Global-scale CRISPR gene editor specificity profiling by ONE-seq identifies population-specific, variant off-target effects",
+   "year": 2021,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 19,
+   "shared": [],
+   "weak": {},
+   "score": 0.5,
+   "parts": {
+    "bench": 0.5
+   },
+   "terms": [
+    "assess"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4220766053",
+   "doi": "https://doi.org/10.1016/j.exphem.2022.03.002",
+   "title": "CRISPR–Cas9 gene editing induced complex on-target outcomes in human cells",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4224786596",
+   "doi": "https://doi.org/10.1186/s12915-022-01296-1",
+   "title": "Engineered Cas12a-Plus nuclease enables gene editing with enhanced activity and specificity",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 15,
+   "shared": [],
+   "weak": {},
+   "score": 1.0,
+   "parts": {
+    "bench": 1.0
+   },
+   "terms": [
+    "compare",
+    "we compare"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4224257997",
+   "doi": "https://doi.org/10.1002/wrna.1731",
+   "title": "Controlling CRISPR‐Cas9 by guide RNA engineering",
+   "year": 2022,
+   "verdict": "partial",
+   "n_shared": 1,
+   "n_authors": 5,
+   "shared": [
+    "Yuxuan Li"
+   ],
+   "weak": {
+    "Yuxuan Li": [
+     "forenames differ",
+     "short surname"
+    ]
+   },
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4214862793",
+   "doi": "https://doi.org/10.1002/hep.32441",
+   "title": "mRNA and gene editing: Late breaking therapies in liver diseases",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4366085048",
+   "doi": "https://doi.org/10.1093/bib/bbad127",
+   "title": "Transformer-based anti-noise models for CRISPR-Cas9 off-target activities prediction",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4399154491",
+   "doi": "https://doi.org/10.1093/nar/gkae428",
+   "title": "Generating, modeling and evaluating a large-scale set of CRISPR/Cas9 off-target sites with bulges",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": 4.5,
+   "parts": {
+    "bench": 3.0,
+    "name_abstract": 1.5
+   },
+   "terms": [
+    "compare",
+    "evaluate",
+    "evaluating"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4399158777",
+   "doi": "https://doi.org/10.1186/s12967-024-05235-2",
+   "title": "CRISPR-Cas and CRISPR-based screening system for precise gene editing and targeted cancer therapy",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 5,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4403340960",
+   "doi": "https://doi.org/10.3390/ijms252010945",
+   "title": "Crispr-SGRU: Prediction of CRISPR/Cas9 Off-Target Activities with Mismatches and Indels Using Stacked BiGRU",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4404144042",
+   "doi": "https://doi.org/10.1038/s41467-024-53418-8",
+   "title": "Engineered PsCas9 enables therapeutic genome editing in mouse liver with lipid nanoparticles",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 14,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4401199212",
+   "doi": "https://doi.org/10.1016/j.ymthe.2024.07.022",
+   "title": "Development and IND-enabling studies of a novel Cas9 genome-edited autologous CD34+ cell therapy to induce fetal hemoglobin for sickle cell disease",
+   "year": 2024,
+   "verdict": "partial",
+   "n_shared": 6,
+   "n_authors": 27,
+   "shared": [
+    "Varun Katta",
+    "Yichao Li",
+    "Cícera Regina Lazzarotto",
+    "GaHyun Lee",
+    "Yong Cheng",
+    "Shengdar Q. Tsai"
+   ],
+   "weak": {
+    "Yichao Li": [
+     "short surname"
+    ]
+   },
+   "score": 3.5,
+   "parts": {
+    "bench": 2.0,
+    "name_abstract": 1.5
+   },
+   "terms": [
+    "assess",
+    "assessment",
+    "compare",
+    "evaluating",
+    "we compare"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4406109179",
+   "doi": "https://doi.org/10.1101/2025.01.06.603201",
+   "title": "CHOPOFF: symbolic alignments enable fast and sensitive CRISPR off-target detection",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 7,
+   "shared": [],
+   "weak": {},
+   "score": 3.5,
+   "parts": {
+    "bench": 2.0,
+    "crit": 1.5
+   },
+   "terms": [
+    "assess",
+    "assessment",
+    "benchmark",
+    "benchmarking",
+    "fail",
+    "inflated"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4417154667",
+   "doi": "https://doi.org/10.1038/s41467-025-65964-w",
+   "title": "Prime editing of the β1 adrenoceptor in the brain restores physiological REM sleep in a mouse model of Alzheimer’s disease",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 31,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4407720471",
+   "doi": "https://doi.org/10.1093/nar/gkaf082",
+   "title": "Strategic base modifications refine RNA function and reduce CRISPR–Cas9 off-targets",
+   "year": 2025,
+   "verdict": "partial",
+   "n_shared": 1,
+   "n_authors": 9,
+   "shared": [
+    "Qianqian Qi"
+   ],
+   "weak": {
+    "Qianqian Qi": [
+     "forenames differ",
+     "short surname"
+    ]
+   },
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4416336877",
+   "doi": "https://doi.org/10.1080/14737159.2025.2581677",
+   "title": "Guarding the genome: strategies for off-target detection and minimization in CRISPR/Cas9 system",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 5,
+   "shared": [],
+   "weak": {},
+   "score": -1.25,
+   "parts": {
+    "bench": 1.0,
+    "crit": 0.75,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "assess",
+    "assessing",
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3165384799",
+   "doi": "https://doi.org/10.1182/blood.2021011192",
+   "title": "CRISPR-targeted MAGT1insertion restores XMEN patient hematopoietic stem cells and lymphocytes",
+   "year": 2021,
+   "verdict": "partial",
+   "n_shared": 2,
+   "n_authors": 23,
+   "shared": [
+    "Cícera Regina Lazzarotto",
+    "Shengdar Q. Tsai"
+   ],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4283375152",
+   "doi": "https://doi.org/10.1038/s41467-022-31386-1",
+   "title": "Coiled-coil heterodimer-based recruitment of an exonuclease to CRISPR/Cas for enhanced gene editing",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 9,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4379389657",
+   "doi": "https://doi.org/10.1016/j.medj.2023.05.005",
+   "title": "Massively parallel CRISPR off-target detection enables rapid off-target prediction model building",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 16,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4382881322",
+   "doi": "https://doi.org/10.1016/j.ailsci.2023.100075",
+   "title": "piCRISPR: Physically informed deep learning models for CRISPR/Cas9 off-target cleavage prediction",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": 0.5,
+   "parts": {
+    "bench": 0.5
+   },
+   "terms": [
+    "compare"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4386898425",
+   "doi": "https://doi.org/10.1016/j.omtn.2023.102038",
+   "title": "Efficient shRNA-based knockdown of multiple target genes for cell therapy using a chimeric miRNA cluster platform",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 9,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4313947391",
+   "doi": "https://doi.org/10.1186/s13059-022-02842-4",
+   "title": "Extru-seq: a method for predicting genome-wide Cas9 off-target sites with advantages of both cell-based and in vitro approaches",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 15,
+   "shared": [],
+   "weak": {},
+   "score": 0.5,
+   "parts": {
+    "bench": 0.5
+   },
+   "terms": [
+    "compare"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4399380610",
+   "doi": "https://doi.org/10.1038/s42003-024-06360-w",
+   "title": "OliTag-seq enhances in cellulo detection of CRISPR-Cas9 off-targets",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 11,
+   "shared": [],
+   "weak": {},
+   "score": 1.75,
+   "parts": {
+    "bench": 1.0,
+    "crit": 0.75
+   },
+   "terms": [
+    "assess",
+    "assessment",
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4400026451",
+   "doi": "https://doi.org/10.1016/j.ymthe.2024.06.033",
+   "title": "An aptamer-mediated base editing platform for simultaneous knockin and multiple gene knockout for allogeneic CAR-T cells generation",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 20,
+   "shared": [],
+   "weak": {},
+   "score": 0.5,
+   "parts": {
+    "bench": 0.5
+   },
+   "terms": [
+    "compare"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4390754464",
+   "doi": "https://doi.org/10.3390/ijms25020823",
+   "title": "CRISPR/Cas9 as a Mutagenic Factor",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 6,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4410211177",
+   "doi": "https://doi.org/10.1101/2025.05.03.652008",
+   "title": "CRISMER: A Transformer-based Interpretable Deep Learning Approach for Genome-wide CRISPR-Cas9 Off-Target Prediction and Optimization",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": 3.0,
+   "parts": {
+    "bench": 1.5,
+    "name_abstract": 1.5
+   },
+   "terms": [
+    "baseline",
+    "evaluate",
+    "evaluated on"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4412534905",
+   "doi": "https://doi.org/10.1016/j.omtn.2025.102640",
+   "title": "Controlling CRISPR-Cas9 genome editing in human cells using a molecular glue degrader",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 6,
+   "shared": [],
+   "weak": {},
+   "score": 1.0,
+   "parts": {
+    "bench": 1.0
+   },
+   "terms": [
+    "evaluate",
+    "we evaluate"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4413884213",
+   "doi": "https://doi.org/10.1016/j.critrevonc.2025.104916",
+   "title": "Epigenetic mechanisms and next-gen editing platforms in hematology: From molecular basis to therapeutic frontiers",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 9,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4415790496",
+   "doi": "https://doi.org/10.1038/s41467-025-65182-4",
+   "title": "Unveiling the cut-and-repair cycle of designer nucleases in human stem and T cells via CLEAR-time dPCR",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 23,
+   "shared": [],
+   "weak": {},
+   "score": 0.5,
+   "parts": {
+    "bench": 0.5
+   },
+   "terms": [
+    "evaluation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4409148338",
+   "doi": "https://doi.org/10.1038/s41589-025-01867-7",
+   "title": "TOPO-seq reveals DNA topology-induced off-target activity by Cas9 and base editors",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 12,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7131222186",
+   "doi": "https://doi.org/10.1007/s11816-025-01033-4",
+   "title": "DNA-free genome editing in Solanaceae: an evidence-based roadmap from transformation to field and regulatory readiness",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_title": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7147175827",
+   "doi": "https://doi.org/10.64898/2026.04.01.715559",
+   "title": "Supercoiling twists Cas9 off-target discrimination when nicking and cleaving",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 6,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7156103772",
+   "doi": "https://doi.org/10.1016/j.omtn.2026.102941",
+   "title": "Modeling and correction of SCID-X1 using CRISPR-Cas9 homology-directed repair in human HSPCs",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 12,
+   "shared": [],
+   "weak": {},
+   "score": -2.5,
+   "parts": {
+    "bench": 0.5,
+    "demote_title": -3.0
+   },
+   "terms": [
+    "evaluate"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7161140946",
+   "doi": "https://doi.org/10.1016/j.psj.2026.107116",
+   "title": "Compact Cas12f enables genome editing in avian cells",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7161817176",
+   "doi": "https://doi.org/10.1016/j.omtn.2026.102958",
+   "title": "Comprehensive assessment of on- and off-target mutagenesis via lipid nanoparticle delivery of CRISPR-Cas9 genome editing",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 6,
+   "shared": [],
+   "weak": {},
+   "score": 6.75,
+   "parts": {
+    "bench": 6.0,
+    "crit": 0.75
+   },
+   "terms": [
+    "assess",
+    "assessment",
+    "benchmark",
+    "benchmarking",
+    "compare",
+    "evaluation",
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7163389952",
+   "doi": "https://doi.org/10.5772/intechopen.1015771",
+   "title": "CRISPR-Cas-Based Editing Technologies in Preclinical Models for Disease Correction",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": -2.25,
+   "parts": {
+    "crit": 0.75,
+    "demote_title": -3.0
+   },
+   "terms": [
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7167815398",
+   "doi": "https://doi.org/10.1016/j.immuni.2026.06.008",
+   "title": "CRISPR-mediated precise large fragment insertion in zygotes enables rapid generation of humanized immunoglobulin heavy-chain mice",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 14,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7202189398",
+   "doi": "https://doi.org/10.1038/s41467-026-76778-9",
+   "title": "Ultra-sensitive profiling of CRISPR-Cas off-target effects with Tracking-seq2",
+   "year": 2026,
+   "verdict": "partial",
+   "n_shared": 1,
+   "n_authors": 13,
+   "shared": [
+    "Yinqing Li"
+   ],
+   "weak": {
+    "Yinqing Li": [
+     "forenames differ",
+     "short surname"
+    ]
+   },
+   "score": 1.75,
+   "parts": {
+    "bench": 1.0,
+    "crit": 0.75
+   },
+   "terms": [
+    "assess",
+    "assessment",
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7203502360",
+   "doi": "https://doi.org/10.1016/j.exphem.2026.105493",
+   "title": "Unlocking the curative potential of gene transfer and editing for hematopoietic disorders",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 7,
+   "shared": [],
+   "weak": {},
+   "score": -2.25,
+   "parts": {
+    "crit": 0.75,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7204106861",
+   "doi": "https://doi.org/10.48550/arxiv.2608.20412",
+   "title": "PEN-STACK: A provenance-enforcing tool layer for language-model agents in genome writing",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7211978176",
+   "doi": "https://doi.org/10.1002/jimd.70249",
+   "title": "Genome Editing for Glycogen Storage Diseases",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": -2.25,
+   "parts": {
+    "crit": 0.75,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7212240636",
+   "doi": "https://doi.org/10.3390/cells15181647",
+   "title": "Beyond Precision: A Multidimensional Framework for Selecting Genetic Medicine Platforms",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 5,
+   "shared": [],
+   "weak": {},
+   "score": -1.75,
+   "parts": {
+    "bench": 0.5,
+    "crit": 0.75,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "cannot",
+    "evaluate"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7221584476",
+   "doi": "https://doi.org/10.15302/vita.2026.09.0074",
+   "title": "Reversible genome editing",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 11,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3097637439",
+   "doi": "https://doi.org/10.1093/nar/gkaa930",
+   "title": "Benchmarking and integrating genome-wide CRISPR off-target detection and prediction",
+   "year": 2020,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 6,
+   "shared": [],
+   "weak": {},
+   "score": 6.0,
+   "parts": {
+    "bench": 6.0
+   },
+   "terms": [
+    "benchmark",
+    "benchmarking",
+    "evaluate",
+    "evaluation",
+    "systematic",
+    "we benchmark"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3147470515",
+   "doi": "https://doi.org/10.1016/j.omtm.2021.03.024",
+   "title": "CRISPAltRations: A validated cloud-based approach for interrogation of double-strand break repair mediated by CRISPR genome editing",
+   "year": 2021,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 14,
+   "shared": [],
+   "weak": {},
+   "score": 0.5,
+   "parts": {
+    "bench": 0.5
+   },
+   "terms": [
+    "evaluate"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3195358119",
+   "doi": "https://doi.org/10.1016/j.ymgme.2021.08.002",
+   "title": "Current advances in overcoming obstacles of CRISPR/Cas9 off-target genome editing",
+   "year": 2021,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 1,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4396952256",
+   "doi": "https://doi.org/10.1016/j.mrgentox.2024.503767",
+   "title": "Non-clinical safety assessment of novel drug modalities: Genome safety perspectives on viral-, nuclease- and nucleotide-based gene therapies",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": -2.0,
+   "parts": {
+    "bench": 4.0,
+    "demote_title": -3.0,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "assess",
+    "assessment"
+   ],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4415622325",
+   "doi": "https://doi.org/10.1038/s41434-025-00575-0",
+   "title": "Therapeutic precision gene editing of cholesterol pathways as a gene therapy strategy for cardiovascular disease",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 5,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4416257247",
+   "doi": "https://doi.org/10.1371/journal.pone.0335863",
+   "title": "Improved CRISPR/Cas9 off-target prediction with DNABERT and epigenetic features",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": 2.0,
+   "parts": {
+    "bench": 0.5,
+    "crit": 1.5
+   },
+   "terms": [
+    "benchmark",
+    "fail",
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4205275020",
+   "doi": "https://doi.org/10.1089/crispr.2021.0128",
+   "title": "High-Throughput Imaging of CRISPR- and Recombinant Adeno-Associated Virus–Induced DNA Damage Response in Human Hematopoietic Stem and Progenitor Cells",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 11,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4295233383",
+   "doi": "https://doi.org/10.3389/fimmu.2022.974433",
+   "title": "How far are the new wave of mRNA drugs from us? mRNA product current perspective and future development",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 6,
+   "shared": [],
+   "weak": {},
+   "score": -5.5,
+   "parts": {
+    "bench": 0.5,
+    "demote_title": -3.0,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "compare"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4381056872",
+   "doi": "https://doi.org/10.1016/j.cobme.2023.100480",
+   "title": "Characterizing off-target effects of genome editors",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4386485371",
+   "doi": "https://doi.org/10.1038/s41467-023-41240-7",
+   "title": "A Type II-B Cas9 nuclease with minimized off-targets and reduced chromosomal translocations in vivo",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 27,
+   "shared": [],
+   "weak": {},
+   "score": 1.5,
+   "parts": {
+    "bench": 1.5
+   },
+   "terms": [
+    "assess",
+    "assessment",
+    "compare"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4388977611",
+   "doi": "https://doi.org/10.3390/biom13121698",
+   "title": "gRNA Design: How Its Evolution Impacted on CRISPR/Cas9 Systems Refinement",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4405910570",
+   "doi": "https://doi.org/10.1093/bioadv/vbae184",
+   "title": "Predicting CRISPR-Cas9 off-target effects in human primary cells using bidirectional LSTM with BERT embedding",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4408881381",
+   "doi": "https://doi.org/10.1126/sciadv.adu7334",
+   "title": "Systematic high-throughput evaluation reveals FrCas9’s superior specificity and efficiency for therapeutic genome editing",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 10,
+   "shared": [],
+   "weak": {},
+   "score": 6.0,
+   "parts": {
+    "bench": 6.0
+   },
+   "terms": [
+    "assess",
+    "compare",
+    "evaluate",
+    "evaluation",
+    "systematic",
+    "we assess"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4417024187",
+   "doi": "https://doi.org/10.3389/fimmu.2025.1711414",
+   "title": "Engineering with care: safety assessment platforms for CRISPR-modified natural killer cells",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": 3.25,
+   "parts": {
+    "bench": 5.5,
+    "crit": 0.75,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "assess",
+    "assessment",
+    "evaluating",
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3196949095",
+   "doi": "https://doi.org/10.1016/j.tig.2021.08.009",
+   "title": "Deciphering pathogenicity of variants of uncertain significance with CRISPR-edited iPSCs",
+   "year": 2021,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 5,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3173548460",
+   "doi": "https://doi.org/10.1016/j.ymthe.2021.06.016",
+   "title": "Prediction and validation of hematopoietic stem and progenitor cell off-target editing in transplanted rhesus macaques",
+   "year": 2021,
+   "verdict": "partial",
+   "n_shared": 3,
+   "n_authors": 23,
+   "shared": [
+    "Cícera Regina Lazzarotto",
+    "Yuesheng Li",
+    "Shengdar Q. Tsai"
+   ],
+   "weak": {
+    "Yuesheng Li": [
+     "forenames differ",
+     "short surname"
+    ]
+   },
+   "score": 1.0,
+   "parts": {
+    "bench": 1.0
+   },
+   "terms": [
+    "compare",
+    "comparison"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4321465976",
+   "doi": "https://doi.org/10.1063/5.0131452",
+   "title": "Delivery challenges for CRISPR—Cas9 genome editing for Duchenne muscular dystrophy",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 7,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4390795099",
+   "doi": "https://doi.org/10.1038/s42003-024-05776-8",
+   "title": "Selection of extended CRISPR RNAs with enhanced targeting and specificity",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4401107680",
+   "doi": "https://doi.org/10.1093/nar/gkae651",
+   "title": "Quantifying allele-specific CRISPR editing activity with CRISPECTOR2.0",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 8,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4402749330",
+   "doi": "https://doi.org/10.1007/978-1-0716-4079-1_17",
+   "title": "The Evolution of Nucleic Acid–Based Diagnosis Methods from the (pre-)CRISPR to CRISPR era and the Associated Machine/Deep Learning Approaches in Relevant RNA Design",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4409322891",
+   "doi": "https://doi.org/10.1016/j.omtm.2025.101462",
+   "title": "Optimization of hypo-alloimmunogenic multispecific CAR-T and SARS-CoV-2-specific T cells for off-the-shelf adoptive cell therapy",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4415259598",
+   "doi": "https://doi.org/10.3390/cancers17203343",
+   "title": "CRISPR with a Double Mismatch Guide RNA Enhances Detection Sensitivity for Low-Frequency Single-Base EGFR Mutation in Circulating Cell-Free DNA of Lung Cancer Patients",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 8,
+   "shared": [],
+   "weak": {},
+   "score": 1.25,
+   "parts": {
+    "bench": 0.5,
+    "crit": 0.75
+   },
+   "terms": [
+    "evaluate",
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4415854838",
+   "doi": "https://doi.org/10.1177/20406207251387402",
+   "title": "CRISPR and gene editing technologies for bleeding disorders",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": -2.25,
+   "parts": {
+    "crit": 0.75,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4416246360",
+   "doi": "https://doi.org/10.1038/s12276-025-01572-4",
+   "title": "The multiple layers of RNA response in double-strand break repair",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4226215757",
+   "doi": "https://doi.org/10.1093/bib/bbac157",
+   "title": "A systematic evaluation of data processing and problem formulation of CRISPR off-target site prediction",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": 7.5,
+   "parts": {
+    "bench": 6.0,
+    "name_abstract": 1.5
+   },
+   "terms": [
+    "compare",
+    "evaluate",
+    "evaluation",
+    "systematic"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4366742973",
+   "doi": "https://doi.org/10.1186/s13059-023-02930-z",
+   "title": "CasKAS: direct profiling of genome-wide dCas9 and Cas9 specificity using ssDNA mapping",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 12,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4386803455",
+   "doi": "https://doi.org/10.1038/s41467-023-41393-5",
+   "title": "A cleavage rule for selection of increased-fidelity SpCas9 variants with high efficiency and no detectable off-targets",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 11,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4388011859",
+   "doi": "https://doi.org/10.1016/j.omtn.2023.102066",
+   "title": "Progress and harmonization of gene editing to treat human diseases: Proceeding of COST Action CA21113 GenE-HumDi",
+   "year": 2023,
+   "verdict": "partial",
+   "n_shared": 1,
+   "n_authors": 40,
+   "shared": [
+    "Shengdar Q. Tsai"
+   ],
+   "weak": {},
+   "score": -2.5,
+   "parts": {
+    "bench": 0.5,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "assess"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4400729443",
+   "doi": "https://doi.org/10.1158/2326-6066.cir-24-0482",
+   "title": "Regulatory Considerations for Genome-Edited T-cell Therapies",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 8,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3174077569",
+   "doi": "https://doi.org/10.1038/s42003-021-02351-3",
+   "title": "Tag-seq: a convenient and scalable method for genome-wide specificity assessment of CRISPR/Cas nucleases",
+   "year": 2021,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 9,
+   "shared": [],
+   "weak": {},
+   "score": 4.0,
+   "parts": {
+    "bench": 4.0
+   },
+   "terms": [
+    "assess",
+    "assessment"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4308387633",
+   "doi": "https://doi.org/10.1016/j.ggedit.2022.100018",
+   "title": "Genome editing and bioinformatics",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4398785258",
+   "doi": "https://doi.org/10.1016/j.omtn.2024.102229",
+   "title": "Targeted knock-in of NCF1 cDNA into the NCF2 locus leads to myeloid phenotypic correction of p47 -deficient chronic granulomatous disease",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 15,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_title": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4401153712",
+   "doi": "https://doi.org/10.1002/mco2.672",
+   "title": "CRISPR technology in human diseases",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 8,
+   "shared": [],
+   "weak": {},
+   "score": -2.25,
+   "parts": {
+    "crit": 0.75,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4411895767",
+   "doi": "https://doi.org/10.1007/s13353-025-00979-z",
+   "title": "Design principle of successful genome editing applications using CRISPR-based toolkits",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3152758567",
+   "doi": "https://doi.org/10.1089/crispr.2020.0036",
+   "title": "CALITAS: A CRISPR-Cas-aware ALigner for In silico off-TArget Search",
+   "year": 2021,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 7,
+   "shared": [],
+   "weak": {},
+   "score": 1.5,
+   "parts": {
+    "bench": 1.5
+   },
+   "terms": [
+    "assess",
+    "assessment",
+    "compare"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3165684196",
+   "doi": "https://doi.org/10.1073/pnas.2004831117",
+   "title": "CRISPR, animals, and FDA oversight: Building a path to success",
+   "year": 2021,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": 0.75,
+   "parts": {
+    "crit": 0.75
+   },
+   "terms": [
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3185026864",
+   "doi": "https://doi.org/10.1093/nar/gkab645",
+   "title": "Small-molecule compounds boost genome-editing efficiency of cytosine base editor",
+   "year": 2021,
+   "verdict": "partial",
+   "n_shared": 1,
+   "n_authors": 15,
+   "shared": [
+    "Yanbo Cheng"
+   ],
+   "weak": {
+    "Yanbo Cheng": [
+     "forenames differ"
+    ]
+   },
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4307002365",
+   "doi": "https://doi.org/10.1016/j.csbj.2022.10.013",
+   "title": "A systematic mapping study on machine learning techniques for the prediction of CRISPR/Cas9 sgRNA target cleavage",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 6,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {
+    "bench": 3.0,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "comparison",
+    "systematic"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4353038860",
+   "doi": "https://doi.org/10.1007/s00425-023-04112-4",
+   "title": "Tailoring crops with superior product quality through genome editing: an update",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 7,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4392554432",
+   "doi": "https://doi.org/10.1016/j.ymthe.2024.03.009",
+   "title": "In vivo base editing of a pathogenic Eif2b5 variant improves vanishing white matter phenotypes in mice",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 11,
+   "shared": [],
+   "weak": {},
+   "score": 1.75,
+   "parts": {
+    "bench": 1.0,
+    "crit": 0.75
+   },
+   "terms": [
+    "assess",
+    "limitation",
+    "we assess"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4405402022",
+   "doi": "https://doi.org/10.1038/s41596-024-01090-z",
+   "title": "Precise kilobase-scale genomic insertions in mammalian cells using PASTE",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 5,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4367056487",
+   "doi": "https://doi.org/10.1134/s0026893323020139",
+   "title": "Mechanisms of the Specificity of the CRISPR/Cas9 System in Genome Editing",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4394979056",
+   "doi": "https://doi.org/10.1101/2024.04.18.590188",
+   "title": "Machine learning methods for predicting guide RNA effects in CRISPR epigenome editing experiments",
+   "year": 2024,
+   "verdict": "partial",
+   "n_shared": 1,
+   "n_authors": 12,
+   "shared": [
+    "Yun Li"
+   ],
+   "weak": {
+    "Yun Li": [
+     "forenames differ",
+     "short surname"
+    ]
+   },
+   "score": 1.0,
+   "parts": {
+    "bench": 1.0
+   },
+   "terms": [
+    "compare",
+    "evaluate"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4394875087",
+   "doi": "https://doi.org/10.1016/j.ymeth.2024.04.012",
+   "title": "DNA shape features improve prediction of CRISPR/Cas9 activity",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4404517245",
+   "doi": "https://doi.org/10.1016/j.jcyt.2024.10.010",
+   "title": "Beyond precision: evaluation of off-target clustered regularly interspaced short palindromic repeats/Cas9–mediated genome editing",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": -1.0,
+   "parts": {
+    "bench": 2.0,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "evaluation"
+   ],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4412976732",
+   "doi": "https://doi.org/10.1101/gr.280164.124",
+   "title": "3′-end ligation sequencing is a sensitive method to detect DNA nicks at potential sites of off-target activity induced by prime editors",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 10,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4415747445",
+   "doi": "https://doi.org/10.1007/978-1-0716-4670-0_14",
+   "title": "Machine Learning Approaches for Predicting RNA–RNA/DNA Interactions",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 1,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4318947318",
+   "doi": "https://doi.org/10.1021/acschembio.2c00836",
+   "title": "Chemical and Biological Approaches to Interrogate off-Target Effects of Genome Editing Tools",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 5,
+   "shared": [],
+   "weak": {},
+   "score": -1.75,
+   "parts": {
+    "bench": 0.5,
+    "crit": 0.75,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "evaluate",
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4388948681",
+   "doi": "https://doi.org/10.1016/j.isci.2023.108557",
+   "title": "SWOffinder: Efficient and versatile search of CRISPR off-targets with bulges by Smith-Waterman alignment",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": 0.5,
+   "parts": {
+    "bench": 0.5
+   },
+   "terms": [
+    "compare"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4392117824",
+   "doi": "https://doi.org/10.1016/j.pediatrneurol.2024.01.021",
+   "title": "CRISPR-Based Gene Editing Techniques in Pediatric Neurological Disorders",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4386523803",
+   "doi": "https://doi.org/10.1089/crispr.2023.0033",
+   "title": "Trichostatin A for Efficient CRISPR-Cas9 Gene Editing of Human Pluripotent Stem Cells",
+   "year": 2023,
+   "verdict": "partial",
+   "n_shared": 2,
+   "n_authors": 5,
+   "shared": [
+    "Cícera Regina Lazzarotto",
+    "Shengdar Q. Tsai"
+   ],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4408190292",
+   "doi": "https://doi.org/10.3389/fpls.2025.1549136",
+   "title": "Unlocking male sterility in horticultural crops through gene editing technology for precision breeding applications: presentation of a case study in tomato",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 8,
+   "shared": [],
+   "weak": {},
+   "score": 0.75,
+   "parts": {
+    "crit": 0.75
+   },
+   "terms": [
+    "fail"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4415904079",
+   "doi": "https://doi.org/10.3389/fimmu.2025.1642707",
+   "title": "Clinical challenges and technological breakthroughs in helminthic therapy for diabetes",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 11,
+   "shared": [],
+   "weak": {},
+   "score": -2.0,
+   "parts": {
+    "bench": 1.0,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "evaluate",
+    "systematic"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4416295085",
+   "doi": "https://doi.org/10.1101/2025.11.13.684643",
+   "title": "Brain-wide Genome Editing via STEP-RNPs for Treatment of Angelman Syndrome",
+   "year": 2025,
+   "verdict": "partial",
+   "n_shared": 3,
+   "n_authors": 24,
+   "shared": [
+    "Yichao Li",
+    "Varun Katta",
+    "Shengdar Q. Tsai"
+   ],
+   "weak": {
+    "Yichao Li": [
+     "short surname"
+    ]
+   },
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4416388630",
+   "doi": "https://doi.org/10.1038/s41596-025-01271-4",
+   "title": "Multilevel characterization of genome editor nuclease activity with BreakTag",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4403904495",
+   "doi": "https://doi.org/10.1016/j.omtn.2024.102371",
+   "title": "Efficient and in situ correction of hemoglobin Constant Spring mutation by prime editing in human hematopoietic cells",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 12,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_title": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4298326649",
+   "doi": "https://doi.org/10.1111/gtc.12985",
+   "title": "Unbiased prediction of off‐target sites in genome‐edited rice using SITE‐Seq analysis on a web‐based platform",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 10,
+   "shared": [],
+   "weak": {},
+   "score": 1.5,
+   "parts": {
+    "bench": 1.5
+   },
+   "terms": [
+    "assess",
+    "assessment",
+    "systematic"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4386226681",
+   "doi": "https://doi.org/10.1016/j.crmeth.2023.100561",
+   "title": "A massively parallel approach for assessing CRISPR off-targets in vitro",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": 4.0,
+   "parts": {
+    "bench": 4.0
+   },
+   "terms": [
+    "assess",
+    "assessing"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4396811207",
+   "doi": "https://doi.org/10.1080/03036758.2024.2347968",
+   "title": "A bioinformatic analysis of gene editing off‐target loci altered by common polymorphisms, using ‘PopOff’",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 6,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4401539364",
+   "doi": "https://doi.org/10.1016/j.omtm.2024.101319",
+   "title": "Auto-expansion of in vivo HDAd-transduced hematopoietic stem cells by constitutive expression of tHMGA2",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 8,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4405729392",
+   "doi": "https://doi.org/10.1007/978-3-031-76000-6_6",
+   "title": "Innovative Nanotechnology in CRISPR-Based Crop Genome Editing",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 5,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4323982247",
+   "doi": "https://doi.org/10.1093/synbio/ysad003",
+   "title": "Variability in genome-engineering source materials: consider your starting point",
+   "year": 2023,
+   "verdict": "partial",
+   "n_shared": 1,
+   "n_authors": 3,
+   "shared": [
+    "Samantha Maragh"
+   ],
+   "weak": {},
+   "score": -2.5,
+   "parts": {
+    "bench": 0.5,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "baseline"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4365517072",
+   "doi": "https://doi.org/10.3390/plants12081657",
+   "title": "eYGFPuv-Assisted Transgenic Selection in Populus deltoides WV94 and Multiplex Genome Editing in Protoplasts of P. trichocarpa × P. deltoides Clone ‘52-225’",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 7,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4366991807",
+   "doi": "https://doi.org/10.1111/1751-7915.14266",
+   "title": "Identification of the EH CRISPR‐Cas9 system on a metagenome and its application to genome engineering",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 6,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4408481020",
+   "doi": "https://doi.org/10.1007/978-3-031-81639-0_13",
+   "title": "Bioinformatics Tools Developed for Genome Editing Studies",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4410266314",
+   "doi": "https://doi.org/10.1101/2025.05.06.652491",
+   "title": "TOP-SECRETS enables Cas9 nucleases to discriminate SNVs outside of PAMs",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": 0.75,
+   "parts": {
+    "crit": 0.75
+   },
+   "terms": [
+    "cannot"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4412533931",
+   "doi": "https://doi.org/10.1016/j.xpro.2025.103945",
+   "title": "Protocol for CRISPR-based manipulation and visualization of endogenous α-synuclein in cultured mouse hippocampal neurons",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 8,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4414576140",
+   "doi": "https://doi.org/10.1007/s12032-025-03067-8",
+   "title": "Engineering adoptive cell therapy for solid tumors",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 5,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4414972558",
+   "doi": "https://doi.org/10.1101/2025.10.08.681228",
+   "title": "DeepEmbCas9: Cas9 coevolution and sgRNA structural information for CRISPR-Cas9 cleavage activity prediction",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": 1.0,
+   "parts": {
+    "bench": 1.0
+   },
+   "terms": [
+    "benchmark",
+    "compare"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4415692560",
+   "doi": "https://doi.org/10.1038/s41551-025-01535-0",
+   "title": "High-throughput evaluation of in vitro CRISPR activities enables optimized large-scale multiplex enrichment of rare variants",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 8,
+   "shared": [],
+   "weak": {},
+   "score": 2.0,
+   "parts": {
+    "bench": 2.0
+   },
+   "terms": [
+    "evaluation"
+   ],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7113899364",
+   "doi": "https://doi.org/10.1109/tcbbio.2026.3727752",
+   "title": "EpiCRISPR: Improving CRISPR/Cas9 On- and Off-Target Prediction by Flanking Sequences, Epigenetic Marks, and High-Throughput Datasets",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": 1.75,
+   "parts": {
+    "bench": 1.0,
+    "crit": 0.75
+   },
+   "terms": [
+    "evaluate",
+    "evaluated on",
+    "fail"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W2271649848",
+   "doi": "https://doi.org/10.1079/9780851989723.0000",
+   "title": "Genetically Modified Organisms: A Guide to Biosafety",
+   "year": 1995,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": 1.0,
+   "parts": {
+    "bench": 1.0
+   },
+   "terms": [
+    "assess",
+    "assessing"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4362522464",
+   "doi": "https://doi.org/10.31857/s0026898423020155",
+   "title": "Mechanism of the CRISPR/Cas9 System Specificity in Genome Editing",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4311320957",
+   "doi": "https://doi.org/10.1089/crispr.2022.0084",
+   "title": "Prime Editing in Mammals: The Next Generation of Precision Genome Editing",
+   "year": 2022,
+   "verdict": "partial",
+   "n_shared": 1,
+   "n_authors": 9,
+   "shared": [
+    "Yuan Li"
+   ],
+   "weak": {
+    "Yuan Li": [
+     "forenames differ",
+     "short surname"
+    ]
+   },
+   "score": -2.5,
+   "parts": {
+    "bench": 0.5,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "evaluation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4225996919",
+   "doi": "https://doi.org/10.1038/s41598-021-03160-8",
+   "title": "RGEN-seq for highly sensitive amplification-free screen of off-target sites of gene editors",
+   "year": 2021,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": 0.5,
+   "parts": {
+    "bench": 0.5
+   },
+   "terms": [
+    "comparison"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4310565018",
+   "doi": "https://doi.org/10.1089/hum.2022.198",
+   "title": "Advances in Off-Target Detection for CRISPR-Based Genome Editing",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 8,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4400052831",
+   "doi": "https://doi.org/10.1016/j.compbiomed.2024.108781",
+   "title": "A systematic method for solving data imbalance in CRISPR off-target prediction tasks",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": 2.0,
+   "parts": {
+    "bench": 2.0
+   },
+   "terms": [
+    "systematic"
+   ],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4205104458",
+   "doi": "https://doi.org/10.1016/b978-0-323-85767-3.00007-4",
+   "title": "The application of iPSC-derived kidney organoids and genome editing in kidney disease modeling",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4307379659",
+   "doi": "https://doi.org/10.1186/s13059-022-02779-8",
+   "title": "CRISPR-KRISPR: a method to identify on-target and random insertion of donor DNAs and their characterization in knock-in mice",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 11,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4308956189",
+   "doi": "https://doi.org/10.1089/crispr.2022.0001",
+   "title": "Increasing Genome Editing Efficiency of Cas9 Nucleases by the Simultaneous Use of Transcriptional Activators and Histone Acetyltransferase Activator",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 6,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4389107847",
+   "doi": "https://doi.org/10.1016/j.exphem.2023.11.007",
+   "title": "Understanding genetic heterogeneity in gene-edited hematopoietic stem cell products",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4307584880",
+   "doi": "https://doi.org/10.1021/acs.biochem.2c00431",
+   "title": "Fire Burn and Cauldron Bubble: What Is in Your Genome Editing Brew?",
+   "year": 2022,
+   "verdict": "same-group",
+   "n_shared": 1,
+   "n_authors": 2,
+   "shared": [
+    "Samantha Maragh"
+   ],
+   "weak": {},
+   "score": -2.5,
+   "parts": {
+    "bench": 0.5,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "baseline"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7150923657",
+   "doi": "https://doi.org/10.70675/9a07fbcfz514bz49efz9741ze0266fb68460",
+   "title": "Regulation of fatty acid desaturation and lipid engineering",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 1,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W3197901271",
+   "doi": "https://doi.org/10.1101/2021.08.28.457846",
+   "title": "The Need for Transfer Learning in CRISPR-Cas Off-Target Scoring",
+   "year": 2021,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 6,
+   "shared": [],
+   "weak": {},
+   "score": 1.75,
+   "parts": {
+    "bench": 1.0,
+    "crit": 0.75
+   },
+   "terms": [
+    "benchmark",
+    "cannot",
+    "compare"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4320032841",
+   "doi": "https://doi.org/10.1089/hum.2022.230",
+   "title": "Genome Editing: Moving Toward a New Era of Innovation, Development, and Approval",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 1,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4220826623",
+   "doi": "https://doi.org/10.1002/9781119671404.ch20",
+   "title": "Specificity of CRISPR‐Cas9 Gene Editing",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4391875242",
+   "doi": "https://doi.org/10.1002/9781119852810.ch14",
+   "title": "Detection and Quantification of Genome Editing Events in Preclinical and Clinical Studies",
+   "year": 2024,
+   "verdict": "partial",
+   "n_shared": 1,
+   "n_authors": 4,
+   "shared": [
+    "Shengdar Q. Tsai"
+   ],
+   "weak": {},
+   "score": 0.5,
+   "parts": {
+    "bench": 0.5
+   },
+   "terms": [
+    "evaluation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4205350647",
+   "doi": "https://doi.org/10.1101/2022.01.18.476836",
+   "title": "Massively parallel genomic perturbations with multi-target CRISPR reveal new insights on Cas9 activity and DNA damage responses at endogenous sites",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 9,
+   "shared": [],
+   "weak": {},
+   "score": 0.75,
+   "parts": {
+    "crit": 0.75
+   },
+   "terms": [
+    "confound"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4295997541",
+   "doi": "https://doi.org/10.1002/9781683673798.ch4",
+   "title": "Molecular Mechanisms of Type II CRISPR ‐ Cas Systems",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4362572552",
+   "doi": "https://doi.org/10.3788/irla20220597",
+   "title": "CRISPR/Cas9系统活细胞成像技术进展（特邀）",
+   "year": 2022,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 5,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4391904185",
+   "doi": "https://doi.org/10.1007/978-3-031-44009-0_18",
+   "title": "Molecular Genetic Therapies in the Muscular Dystrophies",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4394672889",
+   "doi": "https://doi.org/10.70675/265eb7f7zf02bz4293z9d8dz266599d45d4a",
+   "title": "Évaluation des outils d’édition du génome pour les applications biomédicales : du diagnostic au traitement",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 1,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4397043150",
+   "doi": "https://doi.org/10.1016/bs.apha.2024.04.004",
+   "title": "IVT-mRNA reprogramming of myeloid cells for cancer immunotherapy",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4402691375",
+   "doi": "https://doi.org/10.18699/bgrs2024-3.1-13",
+   "title": "Анализ взаимодействий dCas9-белков с ДНК в in vitro системах для создания усовершенствованных методов управления работой геномов на основе CRISPR/(d)Cas-систем",
+   "year": 2024,
+   "verdict": "unknown",
+   "n_shared": 0,
+   "n_authors": 0,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4408786121",
+   "doi": "https://doi.org/10.21203/rs.3.rs-6107416/v1",
+   "title": "Atlas of CRISPR Correction of Pathogenic Human Genetic Variants",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 10,
+   "shared": [],
+   "weak": {},
+   "score": -2.0,
+   "parts": {
+    "bench": 1.0,
+    "demote_title": -3.0
+   },
+   "terms": [
+    "assess",
+    "evaluation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4413766317",
+   "doi": "https://doi.org/10.1016/j.omta.2026.201894",
+   "title": "An integrated enzymatic and computational pipeline for quantifying off-target base-editing",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 17,
+   "shared": [],
+   "weak": {},
+   "score": 0.5,
+   "parts": {
+    "bench": 0.5
+   },
+   "terms": [
+    "evaluate"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4415615280",
+   "doi": "https://doi.org/10.1007/978-3-031-90450-9_7",
+   "title": "CRISPR System and AI Applications",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W4416159011",
+   "doi": "https://doi.org/10.70749/ijbr.v3i10.2553",
+   "title": "Prime Editing the Non-Coding Genome: A Molecular Review of Correcting Regulatory Mutations for Precision Cancer Therapy",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 8,
+   "shared": [],
+   "weak": {},
+   "score": -6.0,
+   "parts": {
+    "demote_title": -3.0,
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7115924727",
+   "doi": "https://doi.org/10.5287/ora-r1ykq4nyb",
+   "title": "Developing genome-editing strategies to ameliorate HbE/beta-thalassaemia",
+   "year": 2021,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 1,
+   "shared": [],
+   "weak": {},
+   "score": 0.5,
+   "parts": {
+    "bench": 0.5
+   },
+   "terms": [
+    "assess"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7118898283",
+   "doi": "https://doi.org/10.20944/preprints202601.0253.v1",
+   "title": "CRISPR Precision Meets Self-Powered Bioelectronics in Spinal Cord Recovery: Design Principles, Safety and Regulatory Pathways",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 1,
+   "shared": [],
+   "weak": {},
+   "score": 1.25,
+   "parts": {
+    "bench": 0.5,
+    "crit": 0.75
+   },
+   "terms": [
+    "evaluation",
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7154936921",
+   "doi": "https://doi.org/10.1016/j.omta.2026.201741",
+   "title": "Arrayed dual-gRNA CRISPR screening platform for C9orf72 repeat expansion excision in patient iPSCs",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 17,
+   "shared": [],
+   "weak": {},
+   "score": 1.5,
+   "parts": {
+    "name_abstract": 1.5
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7160615174",
+   "doi": "https://doi.org/10.1016/j.iotech.2026.101597",
+   "title": "The genome takes the wheel: CAR T with built-in circuits",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7162138583",
+   "doi": "https://doi.org/10.1038/s42003-026-10298-6",
+   "title": "AviTag-seq unifies nucleotide-resolution maps of CRISPR off-targets and AAV vector integrations",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 12,
+   "shared": [],
+   "weak": {},
+   "score": 1.5,
+   "parts": {
+    "bench": 1.5
+   },
+   "terms": [
+    "assess",
+    "assessment",
+    "evaluating"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7162896628",
+   "doi": null,
+   "title": "Utilisation de méthodes d'apprentissage profond pour la prédiction des effets cible et hors cible dans la technologie CRISPR-Cas9",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 1,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7164647047",
+   "doi": "https://doi.org/10.1186/s12859-026-06518-9",
+   "title": "CRISPRessoSea: streamlined analysis and comparison of pooled amplicon CRISPR screens",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 13,
+   "shared": [],
+   "weak": {},
+   "score": 3.5,
+   "parts": {
+    "bench": 3.5
+   },
+   "terms": [
+    "assess",
+    "assessment",
+    "compare",
+    "comparison"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7165182027",
+   "doi": "https://doi.org/10.5287/ora-ve7wmywer",
+   "title": "Structure-aware and interpretable machine learning for CRISPR-Cas9 cleavage activity prediction",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 1,
+   "shared": [],
+   "weak": {},
+   "score": 1.0,
+   "parts": {
+    "bench": 1.0
+   },
+   "terms": [
+    "benchmark",
+    "compare"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7165767562",
+   "doi": "https://doi.org/10.21203/rs.3.rs-10000319/v1",
+   "title": "Systematic profiling of PE6 variants establishes generalizable principles for efficient and specific prime editing",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 6,
+   "shared": [],
+   "weak": {},
+   "score": 3.5,
+   "parts": {
+    "bench": 3.5
+   },
+   "terms": [
+    "compare",
+    "evaluate",
+    "systematic"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7166525375",
+   "doi": "https://doi.org/10.1002/bit.70279",
+   "title": "Minimizing Off‐Target Effects of CRISPR‐Cas9 With Optimized sgRNA: Evaluation of Efficiency and Specificity in the Tumor Protein 53 (TP53) Region",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": 2.5,
+   "parts": {
+    "bench": 2.5
+   },
+   "terms": [
+    "evaluate",
+    "evaluation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7167642907",
+   "doi": "https://doi.org/10.1016/j.egg.2026.100498",
+   "title": "Off-target effects in genome editing for aquaculture species: Detection strategies, risk mitigation and regulatory perspectives",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 5,
+   "shared": [],
+   "weak": {},
+   "score": -6.0,
+   "parts": {
+    "demote_title": -3.0,
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7167824540",
+   "doi": "https://doi.org/10.1016/j.omta.2026.201809",
+   "title": "Co-delivery of lentiviral vectors and Cas9-containing virus-like particles enables rapid, scalable manufacture of gene-edited CAR T cells",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 13,
+   "shared": [],
+   "weak": {},
+   "score": 0.5,
+   "parts": {
+    "bench": 0.5
+   },
+   "terms": [
+    "compare"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7171360405",
+   "doi": "https://doi.org/10.47820/recima21.v7i8.8660",
+   "title": "EDIÇÃO GÊNICA VIA CRISPR-CAS9 NO TRATAMENTO DE DOENÇAS CRÔNICAS: PERSPECTIVAS CLÍNICAS E ÉTICAS PARA A PRÓXIMA DÉCADA",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 10,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7171779796",
+   "doi": "https://doi.org/10.47278/book.tl/2026.391",
+   "title": "Comprehensive Molecular Logic of CRISPR-Cas Technologies: Programmable Mechanisms, Delivery Interfaces and Next-Wave Therapeutic Innovations",
+   "year": 2026,
+   "verdict": "unknown",
+   "n_shared": 0,
+   "n_authors": 0,
+   "shared": [],
+   "weak": {},
+   "score": 1.25,
+   "parts": {
+    "bench": 0.5,
+    "crit": 0.75
+   },
+   "terms": [
+    "comparative",
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7172135762",
+   "doi": "https://doi.org/10.1177/10430342261466427",
+   "title": "Nonhuman Primate Genomes Have Limited Relevance for Evaluating Human CRISPR Off-Target Effects",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 7,
+   "shared": [],
+   "weak": {},
+   "score": 3.75,
+   "parts": {
+    "bench": 3.0,
+    "crit": 0.75
+   },
+   "terms": [
+    "assess",
+    "evaluating",
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7203573789",
+   "doi": "https://doi.org/10.5281/zenodo.19549485",
+   "title": "Machine Learning-Based CRISPR Guide Design",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 1,
+   "shared": [],
+   "weak": {},
+   "score": 0.5,
+   "parts": {
+    "bench": 0.5
+   },
+   "terms": [
+    "benchmark"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7203754453",
+   "doi": "https://doi.org/10.5281/zenodo.22011245",
+   "title": "DEEP LEARNING-ENHANCED CRISPR/CAS9 GENE EDITING FOR CHRONIC MYELOGENOUS LEUKEMIA: TARGETED THERAPEUTICS AND OFF-TARGET PREDICTION",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 6,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7203886728",
+   "doi": "https://doi.org/10.5281/zenodo.19548844",
+   "title": "In Silico CRISPR Off-Target Prediction",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 1,
+   "shared": [],
+   "weak": {},
+   "score": 1.0,
+   "parts": {
+    "bench": 1.0
+   },
+   "terms": [
+    "evaluate",
+    "we evaluate"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7203902067",
+   "doi": "https://doi.org/10.5281/zenodo.19548760",
+   "title": "Genome Editing Outcome Prediction Using AI",
+   "year": 2023,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 1,
+   "shared": [],
+   "weak": {},
+   "score": 1.5,
+   "parts": {
+    "bench": 1.5
+   },
+   "terms": [
+    "baseline",
+    "evaluate",
+    "we evaluate"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7204110063",
+   "doi": "https://doi.org/10.3389/fbioe.2026.1901459",
+   "title": "Gene therapy for genodermatoses at the crossroads of innovation and clinical translation",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 7,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7204595936",
+   "doi": "https://doi.org/10.1016/b978-0-443-44079-3.00012-7",
+   "title": "Gene editing beyond food crops",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 5,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7204596278",
+   "doi": "https://doi.org/10.1016/b978-0-443-44079-3.00002-4",
+   "title": "AI for accurate prediction of on-target efficiency and minimization of off-targets in plants",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7204597428",
+   "doi": "https://doi.org/10.1016/b978-0-443-44079-3.00022-x",
+   "title": "Machine learning approaches in gene editing",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7204963046",
+   "doi": "https://doi.org/10.1016/j.omta.2026.201837",
+   "title": "Digenome-Detect: Accurate, statistics-based analysis software for identifying off-target cleavage sites in genome editing",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 7,
+   "shared": [],
+   "weak": {},
+   "score": 1.0,
+   "parts": {
+    "bench": 1.0
+   },
+   "terms": [
+    "compare",
+    "evaluation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7212043851",
+   "doi": "https://doi.org/10.1007/s00294-026-01339-y",
+   "title": "Navigating off-target effects in CRISPR-based genome editing for safer gene therapies",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 1,
+   "shared": [],
+   "weak": {},
+   "score": -2.25,
+   "parts": {
+    "crit": 0.75,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7213967433",
+   "doi": "https://doi.org/10.1007/978-1-0716-5547-4_20",
+   "title": "Nucleofection-Based CRISPR/Cas Delivery in Human T Cells for Immunotherapy Applications",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": 1.5,
+   "parts": {
+    "bench": 1.5
+   },
+   "terms": [
+    "assess",
+    "assessing",
+    "evaluation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7221452838",
+   "doi": "https://doi.org/10.1093/bib/bbag672",
+   "title": "CRISCross: integration of epigenetic information for deep-learning-based prediction of CRISPR-Cas9 off-targets across cell types",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 9,
+   "shared": [],
+   "weak": {},
+   "score": 1.75,
+   "parts": {
+    "bench": 1.0,
+    "crit": 0.75
+   },
+   "terms": [
+    "baseline",
+    "fail",
+    "systematic"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7222237756",
+   "doi": "https://doi.org/10.5281/zenodo.23398733",
+   "title": "CRISPR Therapeutics in Neurology and Neurosurgery",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 1,
+   "shared": [],
+   "weak": {},
+   "score": 2.25,
+   "parts": {
+    "bench": 1.5,
+    "crit": 0.75
+   },
+   "terms": [
+    "assess",
+    "assessment",
+    "cannot",
+    "comparative"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7223578035",
+   "doi": "https://doi.org/10.36719/2663-4619/130/173-184",
+   "title": "Machine Learning-Guided Optimization of CRISPR-Cas9 Enzyme Specificity Using Physicochemical DNA Descriptors",
+   "year": 2025,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": 1.0,
+   "parts": {
+    "bench": 1.0
+   },
+   "terms": [
+    "baseline",
+    "compare"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7225238937",
+   "doi": "https://doi.org/10.1021/acs.jcim.6c02365",
+   "title": "PriMPT: Prior-Informed Multiscale Paired-Token Representation Learning for CRISPR/Cas9 Off-Target Cleavage Activity Prediction",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 6,
+   "shared": [],
+   "weak": {},
+   "score": 1.5,
+   "parts": {
+    "bench": 1.5
+   },
+   "terms": [
+    "assess",
+    "assessment",
+    "evaluate"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7225727696",
+   "doi": "https://doi.org/10.1002/mco2.71011",
+   "title": "CRISPR Technology: From Bench to Bedside Applications",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": -1.25,
+   "parts": {
+    "bench": 1.0,
+    "crit": 0.75,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "evaluate",
+    "limitation",
+    "systematic"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7225775741",
+   "doi": "https://doi.org/10.1007/978-1-0716-5667-9_16",
+   "title": "TAPE-seq: A Cell-Based Method for Genome-Wide Off-Target Prediction in Prime Editing",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7225996902",
+   "doi": "https://doi.org/10.48550/arxiv.2611.15555",
+   "title": "What Conformal Selection Can Certify in CRISPR Off-Target Design:Benchmark Leakage, Free Baselines, and a Finite-Sample Cohort Requirement",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 2,
+   "shared": [],
+   "weak": {},
+   "score": 6.25,
+   "parts": {
+    "bench": 5.5,
+    "crit": 0.75
+   },
+   "terms": [
+    "baseline",
+    "benchmark",
+    "benchmarking",
+    "cannot"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7226027020",
+   "doi": "https://doi.org/10.1016/b978-0-323-90024-9.00025-1",
+   "title": "Genomic reference materials for clinical applications",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 4,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7235414820",
+   "doi": "https://doi.org/10.21203/rs.3.rs-11733080/v1",
+   "title": "From Pipeline Automation to Scientific Discovery: A Multi-Layer Agent-Driven Bioinformatics Framework",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": 2.0,
+   "parts": {
+    "bench": 0.5,
+    "name_abstract": 1.5
+   },
+   "terms": [
+    "benchmark"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7238756983",
+   "doi": "https://doi.org/10.3389/fonc.2026.1905881",
+   "title": "Harnessing CRISPR-Cas9 for oncology: from gene editing to clinical potential",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 9,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7239723963",
+   "doi": "https://doi.org/10.1007/s11033-026-13103-z",
+   "title": "Complement-associated injury readouts following CRISPR/Cas9 targeting of C3 in primary mouse renal epithelial cells: an exploratory in vitro study",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 5,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7239944457",
+   "doi": null,
+   "title": "Medical Hierarchy and Patient Safety",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 1,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7240106526",
+   "doi": "https://doi.org/10.3389/fgeed.2026.1953927",
+   "title": "Precision multiplex editing for cellular immunotherapy: base editors and advanced integration techniques",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 7,
+   "shared": [],
+   "weak": {},
+   "score": -1.75,
+   "parts": {
+    "bench": 0.5,
+    "crit": 0.75,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "evaluate",
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7240207717",
+   "doi": "https://doi.org/10.21203/rs.3.rs-11816566/v1",
+   "title": "Exact Sequence-Domain Certification of Shifted-Block Tree Ensembles for CRISPR Off-Target Prediction",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 1,
+   "shared": [],
+   "weak": {},
+   "score": 2.5,
+   "parts": {
+    "bench": 1.0,
+    "name_abstract": 1.5
+   },
+   "terms": [
+    "benchmark",
+    "evaluation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7240563281",
+   "doi": "https://doi.org/10.1186/s13287-026-05316-7",
+   "title": "ESCs vs iPSCs: a safety perspective for cellular therapies",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 5,
+   "shared": [],
+   "weak": {},
+   "score": -4.0,
+   "parts": {
+    "bench": 2.0,
+    "demote_title": -3.0,
+    "demote_type": -3.0
+   },
+   "terms": [
+    "assess",
+    "assessment",
+    "evaluate",
+    "evaluation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7241815339",
+   "doi": null,
+   "title": "Bayesçi gizli sınıf analizi ve makine öğrenimi yöntemleri ile CRISPR Cas9 gen düzenlemesinde hedef dışı skorların tahmini",
+   "year": 2024,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 1,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7242615116",
+   "doi": "https://doi.org/10.1109/side71744.2026.11810865",
+   "title": "EHNN: Deep Learning for CRISPR-Cas9 Off-Target Prediction in Therapeutic Genome Editing",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 3,
+   "shared": [],
+   "weak": {},
+   "score": 2.75,
+   "parts": {
+    "bench": 2.0,
+    "crit": 0.75
+   },
+   "terms": [
+    "baseline",
+    "benchmark",
+    "compare",
+    "comparison",
+    "limitation"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7247748445",
+   "doi": "https://doi.org/10.1038/s41594-026-01928-y",
+   "title": "Genuine-Seq enables high-resolution mapping of CRISPR–Cas-induced chromosome-wide DNA rearrangements",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 13,
+   "shared": [],
+   "weak": {},
+   "score": 0.0,
+   "parts": {},
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7250229404",
+   "doi": "https://doi.org/10.1038/s43586-026-00544-w",
+   "title": "Genome-wide detection of DNA double-stranded breaks",
+   "year": 2026,
+   "verdict": "partial",
+   "n_shared": 1,
+   "n_authors": 15,
+   "shared": [
+    "Samantha Maragh"
+   ],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7253847912",
+   "doi": "https://doi.org/10.1016/j.jjcc.2026.12.008",
+   "title": "CRISPR-based gene editing as a therapeutic strategy for cardiovascular diseases: Progress, challenges, and future directions",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 1,
+   "shared": [],
+   "weak": {},
+   "score": -3.0,
+   "parts": {
+    "demote_type": -3.0
+   },
+   "terms": [],
+   "has_abstract": false,
+   "cites": [
+    1
+   ]
+  },
+  {
+   "id": "W7254005194",
+   "doi": "https://doi.org/10.1186/s12967-026-09369-3",
+   "title": "Gene therapy for transfusion-dependent β-thalassemia: from molecular pathogenesis to clinical translation",
+   "year": 2026,
+   "verdict": "independent",
+   "n_shared": 0,
+   "n_authors": 5,
+   "shared": [],
+   "weak": {},
+   "score": 2.0,
+   "parts": {
+    "bench": 2.0
+   },
+   "terms": [
+    "assess",
+    "assessment",
+    "benchmark",
+    "compare"
+   ],
+   "has_abstract": true,
+   "cites": [
+    1
+   ]
+  }
+ ],
+ "repo": {
+  "repo": "tsailabSJ/changeseq",
+  "url": "https://github.com/tsailabSJ/changeseq",
+  "checked": "2026-12-25",
+  "state": "licence",
+  "spdx": "AGPL-3.0",
+  "name": "GNU Affero General Public License v3.0"
+ },
+ "weights": null,
+ "n_found": 1,
+ "authors_incomplete": false,
+ "n_between": 0
+}

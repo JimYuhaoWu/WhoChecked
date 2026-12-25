@@ -2,7 +2,8 @@
 whochecked/fulltext.py
 ----------------------
 Stage 2: read the full text of a citing work the user supplies, and show where
-and how it cites the resource (docs/stage2-spec.md).
+and how it cites the resource (docs/stage2-spec.md), and every place it names
+it, in its own words (docs/exact-word-spec.md).
 
 What it may and may not assert, as everywhere in WhoChecked:
 
@@ -33,15 +34,15 @@ import subprocess
 import sys
 import unicodedata
 
-from whochecked.lexicon import (BENCH_ABSTRACT, CRIT_ABSTRACT, hits, lexicon,
-                                names)
+from whochecked.lexicon import BENCH_ABSTRACT, CRIT_ABSTRACT, hits, lexicon
 
 MAX_FILE = 20 * 1024 * 1024
 MAX_PAGES = 100
 TIMEOUT = 60                       # seconds a child may take on one file
 CHILD_MEMORY = 300 * 1024 * 1024   # bytes of address space for that child
-MAX_SENTENCES = 12                 # citing sentences kept per paper
+MAX_SENTENCES = 40                 # sentences listed per paper
 MAX_SENTENCE = 600                 # characters kept per sentence
+AROUND = 130                       # characters kept each side of a name in a longer one
 
 DOI = re.compile(r"\b10\.\d{4,9}/[^\s\"<>]+", re.I)
 HEADING = re.compile(
@@ -64,9 +65,18 @@ NUM_GROUP = re.compile(r"[\[(]\s*(\d{1,3}(?:\s*[,–—-]\s*\d{1,3})*)\s*[\])]")
 SQUARE = re.compile(r"\[\s*\d{1,3}(?:\s*[,–—-]\s*\d{1,3})*\s*\]")
 # Glued to the word ("data17 and") it may be followed by anything; after a
 # space it must end a clause ("recommended 17."), so "for 5 min" is not one.
+# Some journals set it after the comma ("Widgetron,17 which").
 _NUMS = r"(\d{1,3}(?:\s?[,–-]\s?\d{1,3})*)"
 BARE = re.compile(r"(?<=[a-z)])" + _NUMS + r"(?=[\s.,;:]|$)"
-                  r"|(?<=[a-z)])\s" + _NUMS + r"(?=[.,;:]|$)")
+                  r"|(?<=[a-z)])\s" + _NUMS + r"(?=[.,;:]|$)"
+                  r"|(?<=[a-z)],)" + _NUMS + r"(?=[\s.,;:]|$)")
+
+# A line that opens like a caption: "Table 2. Results", "Fig. 3 | Overview",
+# "Table 2 Results". A wrapped sentence can open the same way, so a caption is
+# where to look, not a fact about the page.
+CAPTION = re.compile(r"^\s*((?:extended data |supplementary )?(?:table|fig(?:ure|\.)?)"
+                     r"\s*S?\d{1,2})(?:\s*[.:|]|\s+(?-i:[A-Z]))", re.I)
+NUMBER = re.compile(r"\d+(?:\.\d+)?")
 
 
 # ------------------------------------------------------------ extraction
@@ -159,11 +169,11 @@ def match_row(pages: list[str], rows: list[dict]) -> tuple[dict | None, str | No
     return None, None, found[0] if found else None
 
 
-def _split(pages: list[str]) -> tuple[list[tuple[int, str, str]], list[str]]:
+def _split(pages: list[str]) -> tuple[list[tuple[int, str, str]], list[tuple[int, str]]]:
     """
     (body, reference lines): the body as (page, section, line) and the lines
-    after the last references heading. With no heading found, the reference
-    lines are empty and the body is everything.
+    after the last references heading as (page, line). With no heading found,
+    the reference lines are empty and the body is everything.
     """
     lines = [(i + 1, ln) for i, p in enumerate(pages) for ln in p.splitlines()]
     starts = [k for k, (_, ln) in enumerate(lines) if REFS.match(ln)]
@@ -175,7 +185,7 @@ def _split(pages: list[str]) -> tuple[list[tuple[int, str, str]], list[str]]:
             section = m.group(1).strip().capitalize()
             continue
         body.append((page, section, ln))
-    return body, [ln for _, ln in lines[cut + 1:]]
+    return body, lines[cut + 1:]
 
 
 def _entries(ref_lines: list[str]) -> dict[int, str]:
@@ -235,13 +245,90 @@ def _numbers(group: str) -> set[int]:
     return out
 
 
+def _beyond(text: str, entries: int) -> bool:
+    """Whether square brackets here hold a number past the end of the reference
+    list, as a table of residue ranges does ("[21-35] ... [305-358]")."""
+    return any(n > entries for g in SQUARE.findall(text)
+               for n in _numbers(g.strip("[] ")))
+
+
+def _cites(text: str, ref: dict, bracketed: bool) -> tuple[str, tuple[int, int]] | None:
+    """How a sentence cites the resource's paper and where in it, or None."""
+    n = ref.get("number")
+    if n is not None:
+        # In a paper that does not cite in square brackets, a sentence whose
+        # brackets run past the reference list is not citing with them.
+        if bracketed or not _beyond(text, ref["entries"]):
+            for m in NUM_GROUP.finditer(text):
+                if n in _numbers(m.group(1)):
+                    return "number", m.span()
+        if not bracketed:
+            for m in BARE.finditer(text):
+                if any(n in _numbers(g) for g in m.groups() if g):
+                    return "bare number", m.span()
+    elif ref.get("surname") and ref.get("year"):
+        m = re.search(re.escape(ref["surname"]) + r"\W.{0,40}?" + str(ref["year"]),
+                      text, re.I)
+        if m:
+            return "author and year", m.span()
+    return None
+
+
+def name_spans(forms, text: str, numbered: bool = False) -> list[tuple[int, int]]:
+    """Where `text` uses the resource's name as a whole word, as lexicon.names
+    does; or, if `numbered`, where the name runs straight into a number. A
+    hyphen in the name may be missing: _joined drops one at a line's end."""
+    end = r"\d+" if numbered else r"(?![a-z0-9])"
+    return sorted(m.span() for f in forms
+                  for m in re.finditer(r"(?<![a-z0-9])" + re.escape(f).replace(r"\-", "-?")
+                                       + end, text, re.I))
+
+
+def _excerpt(text: str, spans: list[tuple[int, int]]) -> str:
+    """A sentence, or if it is too long the text around `spans`, cut at words."""
+    if len(text) <= MAX_SENTENCE:
+        return text
+    keep = []
+    for a, b in spans:
+        lo, hi = max(0, a - AROUND), min(len(text), b + AROUND)
+        if lo and (space := text.find(" ", lo, a)) >= 0:
+            lo = space + 1
+        if hi < len(text) and (space := text.rfind(" ", b, hi)) >= 0:
+            hi = space
+        joined = (keep[:-1] + [(keep[-1][0], hi)] if keep and lo <= keep[-1][1]
+                  else keep + [(lo, hi)])
+        if keep and sum(y - x for x, y in joined) > MAX_SENTENCE:
+            break
+        keep = joined
+    out = " … ".join(text[lo:hi] for lo, hi in keep)
+    return (("… " if keep[0][0] else "") + out
+            + (" …" if keep[-1][1] < len(text) else ""))
+
+
+def _tabular(text: str) -> bool:
+    """Whether a run of text reads as a table's numbers. A sentence reporting
+    a few results is short of numbers, however many digits they have."""
+    return (len(NUMBER.findall(text)) >= 12
+            and sum(c.isdigit() for c in text) >= 0.25 * len(text))
+
+
+def _captions(page: str) -> list[str]:
+    """The tables and figures whose captions seem to be on a page."""
+    return list(dict.fromkeys(" ".join(m.group(1).split()) for ln in page.splitlines()
+                              if (m := CAPTION.match(ln))))
+
+
+def _joined(lines: list[str]) -> str:
+    """Lines as running text, a word split across two put back together."""
+    return re.sub(r"\s+", " ", re.sub(r"(\w)-\s+(\w)", r"\1\2", " ".join(lines))).strip()
+
+
 def _sentences(body: list[tuple[int, str, str]]) -> list[dict]:
     """Sentences with the page and section each starts in. Lines are joined
     first, so a sentence broken across lines is one sentence."""
     out, run, key = [], [], None
     def flush():
-        text = re.sub(r"(\w)-\s+(\w)", r"\1\2", " ".join(run))
-        for s in SENTENCE_END.split(re.sub(r"\s+", " ", text).strip()):
+        for s in SENTENCE_END.split(_joined(run)):
             if s:
                 out.append({"page": key[0], "section": key[1], "text": s})
     for page, section, ln in body:
@@ -258,36 +345,29 @@ def _sentences(body: list[tuple[int, str, str]]) -> list[dict]:
 def read(pages: list[str], primary: list[dict], name_forms: set[str]) -> dict:
     """The evidence one paper's text gives about the resource."""
     pages = [unicodedata.normalize("NFKC", p) for p in pages]   # ligatures
-    body, ref_lines = _split(pages)
+    body, tail = _split(pages)
+    ref_lines = [ln for _, ln in tail]
     ref = find_reference(ref_lines, primary)
     ref["list_found"] = bool(ref_lines)
     sents = _sentences(body)
     # Square brackets in a paper that cites by superscript hold other things
     # ("[0.5, 1]"), so the test is how many references are cited that way.
-    in_square = {n for s in sents for g in SQUARE.findall(s["text"])
+    entries = ref.get("entries", 0)
+    in_square = {n for s in sents if not _beyond(s["text"], entries)
+                 for g in SQUARE.findall(s["text"])
                  for n in _numbers(g.strip("[] "))}
-    bracketed = len(in_square) >= max(5, 0.3 * ref.get("entries", 0))
-    cited = []
+    bracketed = len(in_square) >= max(5, 0.3 * entries)
+    cited, listed = [], []
     for i, s in enumerate(sents):
-        low = s["text"].lower()
-        how = None
-        if ref.get("number") is not None and any(
-                ref["number"] in _numbers(g) for g in NUM_GROUP.findall(s["text"])):
-            how = "number"
-        elif ref.get("number") is not None and not bracketed and any(
-                ref["number"] in _numbers(g) for m in BARE.findall(s["text"])
-                for g in m if g):
-            how = "bare number"
-        elif ref.get("surname") and ref.get("year") and re.search(
-                re.escape(ref["surname"].lower()) + r"\W.{0,40}?" + str(ref["year"]), low):
-            how = "author and year"
-        elif name_forms and names(name_forms, low):
-            how = "name"
-        if how:
-            cited.append((i, how))
-    # Citations first: a sentence that cites the paper says more than one
-    # that only names the resource, and only the first few are kept.
-    cited.sort(key=lambda c: (c[1] == "name", c[0]))
+        how, span = _cites(s["text"], ref, bracketed) or (None, None)
+        named = name_spans(name_forms, s["text"])
+        numbered = name_spans(name_forms, s["text"], numbered=True)
+        if how or named:
+            cited.append((i, how or "name"))
+        if how or named or numbered:
+            listed.append({"s": s, "named": bool(named or numbered),
+                           "how": how or ("name" if named else "name and number"),
+                           "spans": named or numbered or [span]})
     # Scored on the sentences that cite the paper and their neighbours, or,
     # with none found, on those naming the resource; nothing else. A paper
     # about the resource names it everywhere, so names alone would score the
@@ -296,12 +376,27 @@ def read(pages: list[str], primary: list[dict], name_forms: set[str]) -> dict:
     window = " ".join(sents[j]["text"] for i in scored
                       for j in range(max(0, i - 1), min(len(sents), i + 2))).lower()
     bench, crit = lexicon("", window)
+    # An appendix after the reference list cannot be told from the list, so a
+    # name there is given by its page and not quoted.
+    after = {p: _joined([ln for n, ln in tail if n == p]) for p, _ in tail}
+    after_pages = sorted(p for p, text in after.items()
+                         if name_spans(name_forms, text)
+                         or name_spans(name_forms, text, numbered=True))
+    captions = {q["s"]["page"]: _captions(pages[q["s"]["page"] - 1]) for q in listed}
     return {"reference": ref,
             "n_cited": sum(h != "name" for _, h in cited),
             "n_named": sum(h == "name" for _, h in cited),
-            "sentences": [{**{k: sents[i][k] for k in ("page", "section")},
-                           "text": sents[i]["text"][:MAX_SENTENCE], "how": how}
-                          for i, how in cited[:MAX_SENTENCES]],
+            "n_numbered": len(listed) - len(cited),
+            "name_found": bool(after_pages) or any(q["named"] for q in listed),
+            "after_pages": after_pages,
+            "listed_pages": sorted(captions),
+            "unlisted_pages": sorted({q["s"]["page"] for q in listed[MAX_SENTENCES:]}),
+            "sentences": [{"page": q["s"]["page"], "section": q["s"]["section"],
+                           "how": q["how"], "named": q["named"],
+                           "captions": captions[q["s"]["page"]],
+                           "text": None if _tabular(q["s"]["text"])
+                                   else _excerpt(q["s"]["text"], q["spans"])}
+                          for q in listed[:MAX_SENTENCES]],
             "scored_on": "citations" if any(h != "name" for _, h in cited)
                          else "names" if cited else None,
             "ft_score": round(bench + crit, 2),

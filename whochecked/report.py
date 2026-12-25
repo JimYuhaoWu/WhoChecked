@@ -18,18 +18,18 @@ VERDICTS = ("independent", "partial", "same-group", "unknown")
 
 MATCHING_RULE = (
     "Authors are matched on surname + first initial, accent- and case-folded. "
-    "This is lossy: two different people who share both count as overlap, and "
-    "a name written surname-first (\"Xu T\") does not match the same name "
-    "written given-first (\"Tam Xu\"). A shared author marked weak matched "
-    "on an initial alone, on a surname of two letters or fewer, or with "
-    "forenames or middle initials that differ; the overlap counts it either "
-    "way.")
+    "Two different people who share both count as overlap, and a name written "
+    "surname-first (\"Xu T\") does not match the same name written given-first "
+    "(\"Tam Xu\"). A shared author is marked weak if the match rests on an "
+    "initial alone, on a surname of two letters or fewer, or on forenames or "
+    "middle initials that differ. Weak matches still count as overlap.")
 
 SCORING_RULE = (
-    "The score counts benchmark and critique words, a title hit outweighing an "
-    "abstract hit, and demotes reviews and errata. It ranks; it does not say "
-    "which works are evaluations. The words are English: a paper in another "
-    "language scores zero, and that zero means unknown.")
+    "The score counts benchmark and critique words. A word in the title counts "
+    "for more than one in the abstract, and reviews and errata are marked down. "
+    "It sets the order of the list and cannot tell which works are evaluations. "
+    "The words are English, so a paper in another language scores zero, and "
+    "whether it is an evaluation is unknown.")
 
 
 # Share of 2020-2025 articles, preprints and reviews with no reference list in
@@ -42,13 +42,13 @@ REFERENCE_GAPS = {"journal": (0.342, 0.027),
                   "no venue recorded": (0.855, 0.533)}
 
 GAP_RULE = (
-    "A work OpenAlex holds no reference list for cites nothing there, so it "
-    "cannot appear below however squarely it evaluates this paper. Share of "
+    "OpenAlex has no reference list for some works. Those works cannot appear "
+    "below, even if they evaluate this paper. Share of "
     "2020-2025 works with no reference list, of all works / of works cited 5+ "
     f"times (OpenAlex, measured {REFERENCE_GAPS_MEASURED}): "
     + "; ".join(f"{v} {a:.0%} / {c:.0%}" for v, (a, c) in REFERENCE_GAPS.items())
     + ". Evaluations published only as preprints or conference papers are the "
-    "likeliest to be missing.")
+    "most likely to be missing.")
 
 
 def build_rows(primary_authors: list[str], citing: list[dict],

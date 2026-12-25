@@ -40,6 +40,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from flask import Flask, Request, abort, redirect, render_template, request, url_for
+from markupsafe import Markup, escape
 
 from whochecked import deposits, fulltext, github, jobs, openalex
 from whochecked.report import (GAP_RULE, MATCHING_RULE, SCORING_RULE, VERDICTS,
@@ -70,6 +71,8 @@ FILES_PER_HOUR = 60
 # and the help pages need sample output that does not.
 SAMPLE = Path(__file__).with_name("sample.json")
 DATASET_SAMPLE = Path(__file__).with_name("sample_dataset.json")
+ASSAY_SAMPLE = Path(__file__).with_name("sample_assay.json")
+FULLTEXT_SAMPLE = Path(__file__).with_name("sample_fulltext.json")
 
 # Public papers, so trying the tool needs nothing of the visitor's own.
 EXAMPLES = [{"label": "ChromBPNet, a deep-learning model of chromatin "
@@ -84,7 +87,21 @@ EXAMPLES = [{"label": "ChromBPNet, a deep-learning model of chromatin "
              "repo": "https://github.com/sanderlab/scPerturb",
              "weights": "https://zenodo.org/records/7041849",
              "kind": "dataset", "endpoint": "sample_dataset",
-             "file": DATASET_SAMPLE}]
+             "file": DATASET_SAMPLE},
+            {"label": "CHANGE-seq, an assay that finds CRISPR off-target "
+                      "sites (2020 paper)",
+             "query": "10.1038/s41587-020-0555-7", "names": "CHANGE-seq",
+             "repo": "https://github.com/tsailabSJ/changeseq", "weights": "",
+             "kind": "assay", "endpoint": "sample_assay",
+             "file": ASSAY_SAMPLE}]
+
+# A report with citing papers added (stage 2). Not among EXAMPLES, whose buttons
+# start a check: a visitor would have to hold the papers. Only papers under
+# CC BY go in, since their sentences are published with the site.
+FULLTEXT_EXAMPLE = {"query": "10.1101/2023.10.01.560349", "names": "SaProt",
+                    "repo": "https://github.com/westlake-repl/SaProt",
+                    "weights": "https://huggingface.co/westlake-repl/SaProt_650M_AF2",
+                    "kind": "full-text", "file": FULLTEXT_SAMPLE}
 
 
 def budget_ready() -> bool:
@@ -162,6 +179,17 @@ class MemoryRequest(Request):
         return io.BytesIO()
 
 
+def bold_name(text: str, forms: list[str]) -> Markup:
+    """A quote with the resource's name in bold, everything else escaped."""
+    out, at = Markup(), 0
+    for a, b in sorted(fulltext.name_spans(forms, text)
+                       + fulltext.name_spans(forms, text, numbered=True)):
+        if a >= at:                              # one name can hold another
+            out += escape(text[at:a]) + Markup("<b>") + escape(text[a:b]) + Markup("</b>")
+            at = b
+    return out + escape(text[at:])
+
+
 def supplied_view(r: dict) -> dict:
     """The papers a user supplied, read ones ranked by full-text score."""
     rows = {w["id"]: w for w in r["rows"]}
@@ -195,7 +223,10 @@ def create_app(store: jobs.Store) -> Flask:
     app = Flask(__name__)
     app.request_class = MemoryRequest
     app.config["MAX_CONTENT_LENGTH"] = MAX_UPLOAD
+    app.add_template_filter(bold_name)
     landings = [landing_view(ex) for ex in EXAMPLES]
+    n_sample_papers = len(json.loads(
+        FULLTEXT_SAMPLE.read_text(encoding="utf-8"))["supplied"])
     # When each supplied file was taken, from everyone: kept in memory only,
     # since a restart losing it costs at most an hour's limit.
     taken, taken_lock = collections.deque(), threading.Lock()
@@ -208,10 +239,12 @@ def create_app(store: jobs.Store) -> Flask:
         return {"retention_days": jobs.RETENTION.days,
                 "papers_per_hour": PAPERS_PER_HOUR,
                 "max_papers": MAX_PAPERS, "landings": landings,
+                "n_sample_papers": n_sample_papers,
                 "max_upload_files": MAX_UPLOAD_FILES,
                 "max_file_mb": fulltext.MAX_FILE // 2**20,
                 "max_upload_mb": MAX_UPLOAD // 2**20,
                 "max_pages": fulltext.MAX_PAGES, "max_supplied": MAX_SUPPLIED,
+                "max_sentences": fulltext.MAX_SENTENCES,
                 "files_per_hour": FILES_PER_HOUR}
 
     @app.after_request
@@ -371,6 +404,14 @@ def create_app(store: jobs.Store) -> Flask:
     @app.get("/sample/dataset")
     def sample_dataset():
         return frozen(EXAMPLES[1])
+
+    @app.get("/sample/assay")
+    def sample_assay():
+        return frozen(EXAMPLES[2])
+
+    @app.get("/sample/full-text")
+    def sample_fulltext():
+        return frozen(FULLTEXT_EXAMPLE)
 
     @app.get("/help")
     def help_page():

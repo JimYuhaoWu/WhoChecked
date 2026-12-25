@@ -137,11 +137,28 @@ class Read(unittest.TestCase):
         self.assertEqual({(s["page"], s["section"]) for s in ev["sentences"]},
                          {(1, "Introduction"), (1, "Results")})
 
-    def test_a_name_is_found_and_ranked_after_citations(self):
-        ev = fulltext.read([NUMBERED], PRIMARY, {"Widgetron"})
-        hows = [s["how"] for s in ev["sentences"]]
-        self.assertEqual(hows[:2], ["number", "number"])
-        self.assertNotIn("number", hows[2:])
+    def test_names_and_citations_are_listed_in_page_order(self):
+        ev = fulltext.read([NUMBERED], PRIMARY, {"Widgetron", "kit"})
+        self.assertEqual([(s["how"], s["named"]) for s in ev["sentences"]],
+                         [("number", True), ("name", True), ("number", True)])
+        self.assertEqual((ev["n_cited"], ev["n_named"]), (2, 1))
+
+    def test_a_table_of_ranges_is_not_a_citation(self):
+        refs = "".join(f"{n}. Doe, J. Paper {n}. (2001).\n" for n in range(1, 30))
+        paper = ("Results\nWe compared ESM,2 Widgetron,30 and others.\n"
+                 "Linker region [21-35] 0.627 core region [305-358] 0.417.\n"
+                 "References\n" + refs
+                 + "30. Lund, A. Widgetron for fast and sensitive widget profiling.\n")
+        ev = fulltext.read([paper], PRIMARY, set())
+        self.assertEqual(ev["reference"]["number"], 30)
+        self.assertEqual([(s["how"], "Widgetron,30" in s["text"])
+                          for s in ev["sentences"]], [("bare number", True)])
+
+    def test_a_bracketed_paper_keeps_citations_beside_an_interval(self):
+        paper = NUMBERED.replace("low\ninput [4]", "low\ninput [4] over [0, 100]") \
+                        .replace("Other work", "More [5]. Other work")
+        ev = fulltext.read([paper], PRIMARY, set())
+        self.assertEqual([s["how"] for s in ev["sentences"]], ["number", "number"])
 
     def test_superscripts_are_bare_numbers_shown_as_guesses(self):
         ev = fulltext.read([SUPERSCRIPT], PRIMARY, set())
@@ -170,11 +187,83 @@ class Read(unittest.TestCase):
         self.assertFalse(ev["reference"]["list_found"])
 
     def test_sentences_are_bounded(self):
-        many = "Results\n" + " ".join(f"Widgetron run {i} worked." for i in range(40))
-        ev = fulltext.read([many], PRIMARY, {"Widgetron"})
-        self.assertEqual(ev["n_named"], 40)
+        page = "Results\n" + " ".join(f"Widgetron run {i} worked." for i in range(15))
+        ev = fulltext.read([page] * 3, PRIMARY, {"Widgetron"})
+        self.assertEqual(ev["n_named"], 45)
         self.assertEqual(len(ev["sentences"]), fulltext.MAX_SENTENCES)
+        self.assertEqual((ev["listed_pages"], ev["unlisted_pages"]), ([1, 2, 3], [3]))
         self.assertEqual(ev["scored_on"], "names")
+
+    def test_every_sentence_is_listed_up_to_the_limit(self):
+        many = "Results\n" + " ".join(f"Widgetron run {i} worked." for i in range(22))
+        ev = fulltext.read([many], PRIMARY, {"Widgetron"})
+        self.assertEqual(len(ev["sentences"]), 22)
+        self.assertEqual(ev["unlisted_pages"], [])
+
+    def test_a_long_sentence_is_cut_around_the_name(self):
+        pad = "we did many other things " * 60
+        ev = fulltext.read([f"Results\nFirst {pad} then Widgetron came third {pad} "
+                            f"and Widgetron failed {pad} end."],
+                           PRIMARY, {"Widgetron"})
+        text = ev["sentences"][0]["text"]
+        self.assertIn("then Widgetron came third", text)
+        self.assertIn("and Widgetron failed", text)
+        self.assertTrue(text.startswith("… ") and text.endswith(" …"))
+        self.assertLess(len(text), fulltext.MAX_SENTENCE + 10)
+
+    def test_a_long_sentence_full_of_the_name_is_bounded(self):
+        for run in ("Widgetron and " * 200, "Widgetron" + "x-Widgetron" * 200):
+            text = fulltext.read(["Results\n" + run], PRIMARY,
+                                 {"Widgetron"})["sentences"][0]["text"]
+            self.assertIn("Widgetron", text)
+            self.assertLess(len(text), fulltext.MAX_SENTENCE + 10)
+
+    def test_a_name_with_a_number_attached_is_listed_apart(self):
+        ev = fulltext.read(["Results\nWidgetron61 was run on tissue."],
+                           PRIMARY, {"Widgetron"})
+        self.assertEqual([(s["how"], s["named"]) for s in ev["sentences"]],
+                         [("name and number", True)])
+        self.assertEqual((ev["n_named"], ev["n_numbered"], ev["scored_on"]),
+                         (0, 1, None))
+
+    def test_a_hyphen_lost_at_a_line_end_still_names(self):
+        ev = fulltext.read(["Results\nWe ran Widget-\nseq on tissue."],
+                           PRIMARY, {"Widget-seq"})
+        self.assertEqual(ev["n_named"], 1)
+
+    def test_a_name_after_the_reference_list_is_given_by_page(self):
+        ev = fulltext.read([NUMBERED, "Appendix\nWidgetron failed here too.",
+                            "Nothing here."], PRIMARY, {"Widgetron"})
+        self.assertEqual(ev["after_pages"], [1, 2])      # its reference, then the appendix
+        self.assertEqual(ev["listed_pages"], [1])
+
+    def test_a_name_seen_only_with_its_citation_number_is_found(self):
+        ev = fulltext.read([SUPERSCRIPT.replace("sensitive4", "sensitive")
+                            .replace("Widgetron was", "Widgetron4 was")],
+                           PRIMARY, {"Widgetron"})
+        self.assertEqual([(s["how"], s["named"]) for s in ev["sentences"]],
+                         [("bare number", True), ("bare number", False)])
+        self.assertTrue(ev["name_found"])
+
+    def test_a_table_is_pointed_to_and_a_result_is_quoted(self):
+        rows = " ".join(f"Method{c} 0.8{i} 0.7{i} 0.6{i}" for i, c in enumerate("ABCDE"))
+        ev = fulltext.read(
+            [f"Results\nTable 2. Accuracy\nWidgetron 0.912 0.845 {rows}",
+             "Results\nWidgetron scored 0.912, 0.845 and 0.771."],
+            PRIMARY, {"Widgetron"})
+        table, result = [s for s in ev["sentences"] if "Accuracy" not in (s["text"] or "")]
+        self.assertEqual((table["text"], table["captions"]), (None, ["Table 2"]))
+        self.assertEqual((result["text"], result["captions"]),
+                         ("Widgetron scored 0.912, 0.845 and 0.771.", []))
+
+    def test_captions(self):
+        page = ("Table 1. One\nFig. 2 | Two\nFigure 3 Three\nTable 1. One\n"
+                "Table 4 shows that\nas in Table 5. We")
+        self.assertEqual(fulltext._captions(page), ["Table 1", "Fig. 2", "Figure 3"])
+
+    def test_no_name_found_is_reported(self):
+        ev = fulltext.read([NUMBERED], PRIMARY, {"Gadgetron"})
+        self.assertEqual((ev["n_cited"], ev["name_found"]), (2, False))
 
 
 if __name__ == "__main__":

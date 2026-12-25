@@ -10,15 +10,15 @@
 <h1>Queued</h1>
 {% if resumes %}
 <p class="warn">OpenAlex's daily allowance for this server is nearly spent, so
-no check starts until it resets, at about {{ resumes }}. This one waits in the
-queue until then; nothing is lost.</p>
+no check starts until it resets, at about {{ resumes }}. This one will start
+after that.</p>
 {% endif %}
 <p>{% if ahead %}{{ ahead }} job{{ "s" if ahead != 1 }} ahead of this one.{% else %}Next in line.{% endif %}
 This page refreshes itself. You can bookmark it, close it, and come back: the
 report is kept for {{ retention_days }} days from submission.</p>
 
 {% elif job.state == "running" %}
-<h1>Walking the citing works</h1>
+<h1>Reading the citing works</h1>
 <p>A paper's citing works come from OpenAlex 200 at a time, about three
 seconds each, so a paper with thousands of citations takes a minute or more.
 This page refreshes itself; you can bookmark it and come back.</p>
@@ -26,8 +26,7 @@ This page refreshes itself; you can bookmark it and come back.</p>
 {% elif job.state == "failed" %}
 <h1>This check did not finish</h1>
 <p class="problem">{{ job.error }}</p>
-<p>Nothing was concluded about the paper. Submitting it again starts a new
-check.</p>
+<p>The paper has not been checked. You can submit it again.</p>
 <form method="post" action="{{ url_for('submit') }}">
   <input type="hidden" name="query" value="{{ job.query }}">
   <input type="hidden" name="names" value="{{ job.names | join(', ') }}">
@@ -38,24 +37,30 @@ check.</p>
 
 {% elif not job.result.found %}
 <h1>OpenAlex has no work for that query</h1>
-<p>This says nothing about whether the paper exists or has been evaluated:
-OpenAlex is missing some papers, and a
-{% if job.result.how is none %}search{% elif job.result.how == "title" %}title search{% else %}DOI{% endif %} that finds nothing
-is a gap in its index, not a fact about the paper.</p>
+<p>OpenAlex does not have every paper. This one may well exist, and whether
+anyone has evaluated it is unknown.</p>
 <p><a href="{{ url_for('index') }}">Check another paper</a></p>
 
 {% else %}
 {% set counts, n_weak = counts %}
 {% if sample %}
-<p class="warn"><strong>Sample report.</strong> This is the output for
-WhoChecked's example, kept as it was on {{ r.papers[0].fetched }}, so it does
-not change or expire. A check of the same paper today can differ.
+<p class="warn"><strong>Sample report.</strong> This is a saved copy of a report
+made on {{ r.papers[0].fetched }}. A check of the same paper today can differ.
 <a href="{{ url_for('help_page') }}">How to read it</a>.</p>
 {% if sample == "dataset" %}
 <p class="warn"><strong>Reading a dataset's report.</strong> A work that
-benchmarks methods on a dataset uses the dataset. The score cannot tell that
-from a work that checks the data, so a high score here says even less about
-the dataset than it does about a model.</p>
+benchmarks methods on a dataset uses the same words as a work that checks the
+data, so both can score high. Open the paper to see which it did.</p>
+{% elif sample == "assay" %}
+<p class="warn"><strong>Reading an assay's report.</strong> A work that
+tests the assay and a work that tests software on the assay's data use the same
+words, so both can score high. Open the paper to see what it measured.</p>
+{% elif sample == "full-text" %}
+<p class="warn"><strong>With full texts added.</strong>
+{{ supplied.read | length }} of the citing papers were uploaded as PDFs, and
+<a href="#supplied">the report quotes their sentences about SaProt</a>. They are
+open access under <a href="https://creativecommons.org/licenses/by/4.0/"
+rel="noreferrer">CC BY 4.0</a>, and each title links to its paper.</p>
 {% endif %}
 {% endif %}
 <section class="primary">
@@ -64,17 +69,16 @@ the dataset than it does about a model.</p>
   {% for p in r.papers %}
   {% if not p.found %}
   <p class="warn"><strong>Paper {{ p.n }}</strong>, “{{ p.query }}”: OpenAlex has
-  no work for this. That is a gap in its index, not a fact about the paper. Its
-  citing works and its authors are unknown.</p>
+  no record of this, so its citing works and its authors are unknown.</p>
   {% else %}
   {% if several %}<h2>Paper {{ p.n }}: {{ p.title or "(no title)" }}</h2>
   {% else %}<h1>{{ p.title or "(no title)" }}</h1>{% endif %}
-  <p>{{ p.year or "year unknown" }} ·
+  <p>{{ p.year or "year unknown" }},
   {% if p.doi %}<a href="{{ p.doi }}" rel="noreferrer">{{ p.doi }}</a>
-  {% else %}OpenAlex {{ p.id }}{% endif %}{% if several %} · {{ p.total }} citing works in OpenAlex on {{ p.fetched }}{% endif %}</p>
+  {% else %}OpenAlex {{ p.id }}{% endif %}{% if several %}, {{ p.total }} citing works in OpenAlex on {{ p.fetched }}{% endif %}</p>
   {% if p.how == "title" %}
-  <p class="warn">Found by <strong>title search</strong>, which is a best guess.
-  Check this is the paper you meant.</p>
+  <p class="warn">Found by <strong>title search</strong>. Check that this is
+  the paper you meant.</p>
   {% endif %}
   {% if p.authors %}
   <p>{{ p.authors | length }} authors: {{ p.authors | join(", ") }}</p>
@@ -174,8 +178,8 @@ the dataset than it does about a model.</p>
   {% endif %}
   {% for p in r.papers if p.found and p.read < p.total %}
   <p class="warn">Only the first {{ p.read }}{% if several %} works citing paper
-  {{ p.n }}{% endif %} were read. The other {{ p.total - p.read }} are unknown,
-  not absent.</p>
+  {{ p.n }}{% endif %} were read. What the other {{ p.total - p.read }} say
+  is unknown.</p>
   {% endfor %}
   {% if several and r.authors_incomplete %}
   <p class="warn">The authors of at least one paper are unknown, so no work can
@@ -192,14 +196,14 @@ the dataset than it does about a model.</p>
   means an author list is missing on one side. {{ n_weak }} of the partial and
   same-group works share only authors marked weak.</p>
   <details>
-    <summary>What this cannot see, and how it was computed</summary>
+    <summary>What can be missing, and how this was computed</summary>
     <p>{{ gap_rule }}</p>
     <p>{{ scoring_rule }}</p>
     <p>{{ matching_rule }}</p>
   </details>
   {% if not sample %}
-  <p>This report reads titles and abstracts. <a href="#supplied">Add the full
-  text of citing works you have</a> to see where and how each cites the
+  <p>This report is based on titles and abstracts. If you have the full text of
+  any citing work, <a href="#supplied">add it</a> to see what it says about the
   resource.</p>
   {% endif %}
 </section>
@@ -231,47 +235,50 @@ the dataset than it does about a model.</p>
 {% endmacro %}
 
 <h2>Scored above zero: {{ s.ranked | length }}</h2>
-<p class="hint">Ranked by how much each reads like a benchmark or a critique.
-The order is for reading; it does not say which works are evaluations.</p>
+<p class="hint">Ranked by the benchmark and critique words in each title and
+abstract. Some of these won't be evaluations, so open the paper to check.</p>
 {{ rows_table(s.ranked) }}
 
 <h2>Scored above zero on the title alone: {{ s.title_only | length }}</h2>
-<p class="hint">OpenAlex has no abstract for these, so they are ranked apart
-rather than below everything that has one.</p>
+<p class="hint">OpenAlex has no abstract for these, so they are listed
+separately.</p>
 {{ rows_table(s.title_only) }}
 
 <h2>Scored zero or below: {{ s.zero | length }}</h2>
 <p class="hint">{{ s.zero | selectattr("has_abstract", "false") | list | length }}
-of these have no abstract and were read on the title alone. Zero means no
-evaluation words were found, not that the work is not an evaluation.</p>
+of these have no abstract and were read on the title alone. An evaluation
+that uses none of the words the score looks for is listed here too.</p>
 <details><summary>List them</summary>{{ rows_table(s.zero) }}</details>
 
-{% if not sample %}
+{% if not sample or supplied.read %}
 <section id="supplied" class="supplied">
 <h2>Read in full: {{ supplied.read | length }}</h2>
-<p class="hint">Papers you supplied, with the sentences that cite the
-resource. Ranked among themselves by how much those sentences read like a
-benchmark or a critique. The order is for reading; it does not say which works
-are evaluations. Works you did not supply keep their reading above.</p>
+<p class="hint">Citing papers added as full text, with the sentences that name
+the resource or cite its paper. They are ranked by the benchmark and critique
+words around those citations.</p>
+{% if supplied.read %}
+<p class="hint">Sentences are in page order. Some may repeat what the developers
+claimed, so check the page before taking one as the paper's own result. Results
+shown in a figure, or in a sentence without the name, are missed.</p>
+{% endif %}
 
 {% for e in supplied.read %}
 <article class="paper">
   <h3>{% if e.w %}{% if e.w.doi %}<a href="{{ e.w.doi }}" rel="noreferrer">{{ e.w.title or "(no title)" }}</a>{% else %}{{ e.w.title or "(no title)" }}{% endif %}
   {% else %}A supplied paper OpenAlex does not record as citing this resource{% endif %}</h3>
   <p class="detail">
-    full-text score <span class="num">{{ "%.2f" | format(e.ft_score) }}</span>
-    {% if e.w %} · abstract score <span class="num">{{ "%.2f" | format(e.w.score) }}</span>
-    · <span class="verdict {{ e.w.verdict }}">{{ e.w.verdict }}</span>{% if e.w.verdict != "unknown" %} {{ e.w.n_shared }}/{{ e.w.n_authors }}{% endif %}
-    · {{ e.w.year or "" }}{% else %} · author overlap <span class="verdict unknown">unknown</span>{% endif %}
-    · {{ e.pages }} page{{ "s" if e.pages != 1 }} read
+    full-text score <span class="num">{{ "%.2f" | format(e.ft_score) }}</span>{% if e.w %},
+    abstract score <span class="num">{{ "%.2f" | format(e.w.score) }}</span>,
+    <span class="verdict {{ e.w.verdict }}">{{ e.w.verdict }}</span>{% if e.w.verdict != "unknown" %} {{ e.w.n_shared }}/{{ e.w.n_authors }}{% endif %}{% if e.w.year %},
+    {{ e.w.year }}{% endif %}{% else %}, author overlap <span class="verdict unknown">unknown</span>{% endif %},
+    {{ e.pages }} page{{ "s" if e.pages != 1 }} read
   </p>
-  {% if e.match == "title" %}<p class="warn">Matched to this row by its
-  <strong>title</strong>, which is a guess. Check it is the paper you
-  supplied.</p>
+  {% if e.match == "title" %}<p class="warn">Matched to this citing work by its
+  <strong>title</strong>. Check that it is the right paper.</p>
   {% elif not e.w %}<p class="hint">{% if e.doi_found %}It shows the DOI
   {{ e.doi_found }}, which is not among the citing works OpenAlex records.
   {% else %}No DOI or title from the report was found on its first page.
-  {% endif %}OpenAlex can miss citations, so it is read all the same; its
+  {% endif %}OpenAlex can miss citations, so the paper was read anyway. Its
   author overlap is unknown.</p>{% endif %}
   {% if e.truncated %}<p class="warn">Only the first {{ max_pages }} pages were
   read.</p>{% endif %}
@@ -282,35 +289,56 @@ are evaluations. Works you did not supply keep their reading above.</p>
   {% if ref.number is defined %}as number {{ ref.number }}{% else %}by author
   and year{% if ref.surname %}, {{ ref.surname }} {{ ref.year }}{% endif %}{% endif %}.</p>
   {% elif ref.list_found %}
-  <p class="warn">The resource's paper was not found in the reference list as
-  extracted. That is unknown, not absent: extraction can garble a list.</p>
+  <p class="warn">The resource's paper was not found in the reference list.
+  Whether it is there is unknown, because extracting text from a PDF can garble
+  the list.</p>
   {% else %}
   <p class="warn">No reference list was recognised in the extracted text, so
   citations of the resource's paper could not be looked for.</p>
   {% endif %}
 
-  {% if e.n_cited or e.n_named %}
+  {% if e.sentences %}
   <p>{{ e.n_cited }} sentence{{ "s" if e.n_cited != 1 }} cite{{ "s" if e.n_cited == 1 }}
   the paper; {{ e.n_named }} more name{{ "s" if e.n_named == 1 }} the
-  resource.{% if e.sentences | length < e.n_cited + e.n_named %} The first
+  resource.{% if e.listed_pages is defined %}{% if e.n_numbered %} In
+  {{ e.n_numbered }} more the name runs into a number.{% endif %}
+  All are on page{{ "s" if e.listed_pages | length != 1 }}
+  {{ e.listed_pages | join(", ") }}.{% if e.unlisted_pages %} The first
+  {{ e.sentences | length }} are listed; the other
+  {{ e.n_cited + e.n_named + e.n_numbered - e.sentences | length }} are on
+  page{{ "s" if e.unlisted_pages | length != 1 }}
+  {{ e.unlisted_pages | join(", ") }}.{% endif %}
+  {% elif e.sentences | length < e.n_cited + e.n_named %} The first
   {{ e.sentences | length }} are shown, citations first.{% endif %}</p>
+  {% if not r.name_forms %}<p class="hint">No resource name was given to look
+  for, so only citations were.</p>
+  {% elif e.name_found is defined and not e.name_found %}<p class="hint">The name
+  was not found in the extracted text. It could be in a figure, or lost in
+  extraction, so whether the paper names the resource is unknown.</p>{% endif %}
   {% if e.scored_on == "names" %}<p class="hint">No sentence citing the paper
   was found, so the score is from the sentences naming the resource.</p>{% endif %}
   <ul class="quotes">
     {% for q in e.sentences %}
-    <li><span class="detail">p. {{ q.page }}{% if q.section %} · {{ q.section }}{% endif %}
-    · {% if q.how == "bare number" %}<span class="weak">a bare {{ ref.number }},
-    taken as a citation</span>{% elif q.how == "name" %}names it{% else %}cites it by {{ q.how }}{% endif %}</span>
-    {{ q.text }}</li>
+    <li><span class="detail">p. {{ q.page }}, {% if q.how == "bare number" %}<span class="weak">a bare {{ ref.number }},
+    taken as a citation</span>{% elif q.how == "name" %}names it{% elif q.how == "name and number" %}<span class="weak">the
+    name with a number attached: a citation, or another version</span>{% else %}cites it by {{ q.how }}{% endif %}{% if q.named and q.how not in ("name", "name and number") %},
+    names it{% endif %}{% if q.section %}, last heading seen: {{ q.section }}{% endif %}{% if q.captions %};
+    {{ q.captions | join(", ") }} seem{{ "s" if q.captions | length == 1 }} to be on this page{% endif %}</span>
+    {% if q.text is none %}<span class="hint">In numbers that look like a table,
+    so not quoted: rows and columns are lost in extraction. Read it in your
+    copy.</span>{% else %}{{ q.text | bold_name(r.name_forms) }}{% endif %}</li>
     {% endfor %}
   </ul>
   {% if e.ft_terms %}<p class="detail">words: {{ e.ft_terms | join(", ") }}</p>{% endif %}
   {% else %}
   <p class="warn">No sentence citing the paper or naming the resource was found
-  in the extracted text. That is unknown, not absent: a citation printed as a
-  superscript can be lost in extraction{% if not r.name_forms %}, and no
+  in the extracted text{% if ref.list_found %} before the reference list{% endif %}. Whether the paper does either is unknown: a citation
+  printed as a superscript can be lost in extraction{% if not r.name_forms %}, and no
   resource name was given to look for{% endif %}.</p>
   {% endif %}
+  {% if e.after_pages %}<p>The name is also on page{{ "s" if e.after_pages | length != 1 }}
+  {{ e.after_pages | join(", ") }}, after the reference list begins: in a
+  reference or an appendix, so not quoted.</p>{% endif %}
 </article>
 {% endfor %}
 
@@ -326,7 +354,7 @@ are evaluations. Works you did not supply keep their reading above.</p>
 </ul>
 {% endif %}
 
-{% if supplied.n < max_supplied %}
+{% if sample %}{% elif supplied.n < max_supplied %}
 <form method="post" action="{{ url_for('supply', job_id=job_id) }}"
       enctype="multipart/form-data">
   <label for="papers">Add papers
@@ -335,10 +363,9 @@ are evaluations. Works you did not supply keep their reading above.</p>
   all. Each is matched to a row above by its DOI or title.</span></label>
   <input id="papers" name="papers" type="file" multiple
          accept=".pdf,.txt,application/pdf,text/plain">
-  <p class="warn">The file itself is not stored: it is read in memory and
-  dropped. What is read from it, including the sentences that cite the
-  resource, is kept in this report until it is deleted, and <strong>anyone with
-  this report's link can see it</strong>. Supply only what you may share that
+  <p class="warn">The file is read in memory and never stored. What is read from it, including the sentences that name or cite the
+  resource, up to {{ max_sentences }} a paper, is kept in this report until it is
+  deleted, and <strong>anyone with this report's link can see it</strong>. Supply only what you may share that
   way.</p>
   <button type="submit">Read them</button>
 </form>

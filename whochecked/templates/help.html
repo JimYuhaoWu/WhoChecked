@@ -2,16 +2,17 @@
 {% block title %}How to read a report · WhoChecked{% endblock %}
 {% block main %}
 <h1>How to read a report</h1>
-<p>Sample reports show the output for real papers, <a href="{{ url_for('sample') }}">a
-model's</a> and <a href="{{ url_for('sample_dataset') }}">a dataset's</a>, and
-can be read alongside this page.</p>
+<p>There are sample reports for <a href="{{ url_for('sample') }}">a model</a>,
+<a href="{{ url_for('sample_dataset') }}">a dataset</a> and
+<a href="{{ url_for('sample_assay') }}">an assay</a>, and one with
+<a href="{{ url_for('sample_fulltext') }}">full texts added</a>.</p>
 
 <h2>What it does</h2>
-<p>You give the paper that introduced a resource: a model, a dataset, a tool,
-from any field. WhoChecked finds that paper in OpenAlex, reads every work
-OpenAlex records as citing it (up to 10,000), and for each one reports two
-things: how much it reads like an evaluation, and how many authors it shares
-with the original paper.</p>
+<p>You give the paper that introduced a resource: a model, dataset, assay or
+tool, from any field. WhoChecked finds that paper in OpenAlex, reads every work
+OpenAlex records as citing it (up to 10,000), and for each one reports how much
+it reads like an evaluation and how many authors it shares with the original
+paper.</p>
 
 <h2>Several papers of one resource</h2>
 <p>A resource can have more than one paper: a preprint and its journal version,
@@ -23,24 +24,26 @@ left out. If one paper cannot be found, or OpenAlex has no author list for it,
 its authors are unknown, so a work sharing nobody with the others is shown as
 <em>unknown</em> rather than <em>independent</em>.</p>
 
-<h2>What it does not do</h2>
+<h2>What you still need to check</h2>
 <ul>
-  <li><strong>It does not say whether the resource is good.</strong> It says
-  who checked it and whether they were at arm's length.</li>
-  <li><strong>It does not decide which works are evaluations.</strong> The
-  score ranks; it does not classify. A high score means evaluation words, a
-  zero means none were found. Neither is a verdict, so read the works.</li>
-  <li><strong>It cannot tell using a dataset from checking one.</strong> The
-  evaluation words describe testing methods, so a work that benchmarks methods
-  on a dataset can score as high as one that audits the data.</li>
-  <li><strong>It does not treat a gap as evidence.</strong> A missing author
-  list, a missing abstract or a paper OpenAlex lacks is shown as
-  <em>unknown</em>, never as "not independently evaluated".</li>
+  <li><strong>How good the resource is.</strong> The report finds papers that
+  may have tested it and shows whether they share authors with the original.
+  The results are in the papers.</li>
+  <li><strong>Which works are evaluations.</strong> The score counts evaluation
+  words. A paper about something else can score high, and an evaluation that
+  uses none of the words scores zero.</li>
+  <li><strong>Whether a work tested the resource or used it.</strong> A
+  benchmark of methods run on a dataset uses the same words as an audit of the
+  data, so both can score high. Software tested on an assay's data raises the
+  same problem.</li>
+  <li><strong>What <em>unknown</em> hides.</strong> A missing author list, a
+  missing abstract or a paper OpenAlex lacks is shown as <em>unknown</em>. The
+  resource may still have been independently evaluated.</li>
 </ul>
 
 <h2>The score</h2>
 <p>{{ scoring_rule }} Each row shows the score's parts and the words that
-matched, so you can see why it ranks where it does.</p>
+matched.</p>
 
 <h2>Author overlap</h2>
 <p>The share of a citing work's authors who also wrote the original paper:</p>
@@ -52,29 +55,40 @@ matched, so you can see why it ranks where it does.</p>
 </ul>
 <p>{{ matching_rule }}</p>
 <p>Measured on 74 hand-labelled name pairs: 8 of 61 matches joined two
-different people, and every one of the eight was a match marked weak. A false
-match counts as overlap, so it makes a resource look <em>less</em>
-independently evaluated than it is, not more.</p>
+different people, and all eight were marked weak. A false match counts as
+overlap, so it makes a resource look less independently evaluated than it
+is.</p>
 
 <h2>Papers you supply</h2>
-<p>A report reads titles and abstracts, which can say a work reads like an
-evaluation but not whether this resource was among the things it evaluated.
-On a finished report you can add the full text of citing works you already
-have, as PDF or plain text. WhoChecked does not fetch papers.</p>
+<p>An abstract often leaves out which resources a paper tested. If you have the
+full text of a citing work, as PDF or plain text, you can add it to a finished
+report. WhoChecked does not fetch papers.
+<a href="{{ url_for('sample_fulltext') }}">SaProt's sample report</a> has
+{{ n_sample_papers }} papers added.</p>
 <ul>
   <li><strong>What it shows.</strong> Each paper is matched to a row by a DOI
-  on its first page, or by its title, which is marked as a guess. It finds the
+  on its first page, or by its title, which the report asks you to check. It finds the
   resource's paper in the reference list and shows the sentences that cite it,
-  by number or by author and year, and those that name the resource, with page
-  and section. A paper OpenAlex does not record as citing the resource is read
-  all the same, and its author overlap is unknown.</li>
+  by number or by author and year, and those that name the resource. They are
+  quoted word for word in page order, up to {{ max_sentences }} a paper, and
+  the pages of any others are listed. After the reference list begins it gives
+  pages only, because it cannot tell an appendix there from the list.</li>
+  <li><strong>How the resource did.</strong> The report does not mark which
+  sentences are results. A paper may be repeating what the developers claimed,
+  so check the page. Numbers from a table are not quoted, because their rows and
+  columns are lost; the report gives the page and any table or figure that seems
+  to be on it. A result shown only in a figure is missed.</li>
+  <li><strong>Works OpenAlex misses.</strong> A paper OpenAlex does not
+  record as citing the resource is still read. Its author overlap is
+  unknown.</li>
   <li><strong>The full-text score</strong> counts the same evaluation words in
-  the citing sentences and their neighbours only. It ranks the papers read in
-  full among themselves; it does not classify.</li>
-  <li><strong>Gaps are unknown.</strong> A scanned PDF has no text to read.
-  A reference list can be garbled in extraction, and a citation printed as a
-  superscript becomes a bare number, which is shown as a guess. None of these
-  is shown as "does not cite".</li>
+  the citing sentences and the sentences next to them. It sets the order of the
+  papers read in full.</li>
+  <li><strong>What can go wrong.</strong> A scanned PDF has no text to read, and
+  a reference list can be garbled in extraction. The report then says that
+  whether the paper cites the resource is unknown. Text from a figure caption or
+  a neighbouring column can run into a quote. A citation printed as a
+  superscript becomes a bare number, which is marked as a guess.</li>
   <li><strong>Privacy.</strong> The file is read in memory and never written to
   disk, and its name is not kept. What is read from it, the sentences
   included, is kept in the report, deleted with it after {{ retention_days }}
@@ -100,15 +114,15 @@ into a form: nothing has read a licence file or checked it against the files.
 No licence declared, a record that cannot be found, and a request that fails
 are each shown as <em>unknown</em>.</p>
 
-<h2>What it cannot see</h2>
+<h2>What can be missing</h2>
 <p>{{ gap_rule }}</p>
-<p>So a short list of evaluations is not proof that there are no others,
+<p>If a report lists few evaluations, there may be others it missed,
 especially in fields that publish mainly as preprints or conference papers.</p>
 
 <h2>Your query</h2>
-<p>A check runs as a job with a random link. Your query is sent in the form,
-not the address, so it does not appear in the link, in server access logs, or
-in what a site you visit next is told. No cookie is set and nothing about you
+<p>A check runs as a job with a random link. Your query is sent in the form and
+never in the address, so it does not appear in the link, in server access logs,
+or in what a site you visit next is told. No cookie is set and nothing about you
 is recorded. The job, query and report included, is deleted
 {{ retention_days }} days after it was submitted. Anyone you give the link to
 can open the report until then. The citing works fetched for a paper are kept
@@ -127,12 +141,12 @@ OpenAlex, and one visitor could otherwise spend it for everyone. So:</p>
   across all visitors together, so a check of three papers uses three. A check
   over the limit is refused with the
   number of minutes until a place frees, and nothing is kept of it.</li>
-  <li><strong>The limit is shared, not per person,</strong> because a
-  per-person limit would mean recording who you are, by your network address,
-  and WhoChecked records nothing about who submits.</li>
-  <li><strong>When the daily allowance runs low, checks wait rather than
-  fail.</strong> They stay in the queue and start when OpenAlex resets it,
-  and the job's page says when that is.</li>
+  <li><strong>Everyone shares the limit.</strong> A limit per person would mean
+  recording your network address, and WhoChecked records nothing about who
+  submits.</li>
+  <li><strong>When the daily allowance runs low, checks wait in the
+  queue.</strong> They start when OpenAlex resets it, and the job's page says
+  when that is.</li>
   <li>Checks run one at a time, oldest first. A paper checked recently is
   answered from what was already fetched, which costs almost nothing.</li>
 </ul>

@@ -119,7 +119,7 @@ class Web(unittest.TestCase):
         with mock.patch.object(openalex, "resolve", return_value=(None, "doi")):
             self.store.finish(job_id, result=web.run(Path(self.tmp.name))(QUERY, []))
         text = self.client.get(loc).get_data(as_text=True)
-        self.assertIn("says nothing about whether the paper exists", text)
+        self.assertIn("does not have every paper", text)
 
     def test_a_failed_fetch_shows_its_message(self):
         loc = self.submit().headers["Location"]
@@ -386,20 +386,31 @@ class Web(unittest.TestCase):
         self.assertEqual(r.status_code, 200)
         self.assertIn("Sample report.", text)
         self.assertIn("scPerturb", text)
-        self.assertIn("A work that\nbenchmarks methods on a dataset uses the dataset", text)
+        self.assertIn("both can score high. Open the paper to see which it did", text)
         self.assertNotIn("Reading a dataset", self.client.get("/sample").get_data(as_text=True))
 
-    def test_help_and_landing_link_to_both_samples(self):
+    def test_the_assay_sample_says_using_is_not_testing(self):
+        r = self.client.get("/sample/assay")
+        text = r.get_data(as_text=True)
+        self.assertEqual(r.status_code, 200)
+        self.assertIn("Sample report.", text)
+        self.assertIn("CHANGE-seq", text)
+        self.assertIn("Reading an assay's report", text)
+        self.assertNotIn("Reading a dataset", text)
+
+    def test_help_and_landing_link_to_every_sample(self):
         for page in ("/", "/help"):
             text = self.client.get(page).get_data(as_text=True)
             self.assertIn('href="/sample"', text)
             self.assertIn('href="/sample/dataset"', text)
+            self.assertIn('href="/sample/assay"', text)
+            self.assertIn('href="/sample/full-text"', text)
 
     def test_the_landing_page_shows_an_excerpt_of_the_sample(self):
         view = web.landing_view()
         text = self.client.get("/").get_data(as_text=True)
         self.assertIn("sample report, " + view["fetched"], text)
-        self.assertIn("which is not whether they evaluate it", text)
+        self.assertIn("whether or not they\n    evaluate it", text)
 
     def test_fonts_are_served_from_here_and_nowhere_else(self):
         r = self.client.get("/static/fonts/host-grotesk-400.woff2")
@@ -462,9 +473,44 @@ class Supplied(unittest.TestCase):
         text = self.client.get(loc).get_data(as_text=True)
         self.assertIn("Read in full: 1", text)
         self.assertIn("as number 3", text)
-        self.assertIn("found it fails on low input [3]", text)
-        self.assertIn("cites it by number", text)
-        self.assertIn("anyone with\n  this report's link can see it", text)
+        self.assertIn("We compared <b>Widgetron</b> with older assays and found "
+                      "it fails on low input [3]", text)
+        self.assertIn("cites it by number,\n    names it", text)
+        self.assertIn("last heading seen: Results", text)
+        self.assertIn("after the reference list begins", text)
+        self.assertIn("Some may repeat what the developers\nclaimed", text)
+        self.assertIn("anyone with this report's link can see it", text)
+
+    def test_a_quote_and_a_name_are_escaped(self):
+        self.assertEqual(web.bold_name("<i>A&B</i> ran A&B2", ["A&B"]),
+                         "&lt;i&gt;<b>A&amp;B</b>&lt;/i&gt; ran <b>A&amp;B2</b>")
+
+    def test_the_rest_past_the_limit_are_given_by_page(self):
+        loc = self.ready()
+        with mock.patch.object(fulltext, "MAX_SENTENCES", 1):
+            self.supply(loc, (FULL_TEXT.replace(
+                "Results\n", "Results\nWidgetron ran.\n").encode(), "x.txt"))
+        text = " ".join(self.client.get(loc).get_data(as_text=True).split())
+        self.assertIn("The first 1 are listed; the other 1 are on page 1.", text)
+
+    def test_a_name_not_found_or_not_given_is_said(self):
+        for names, said in (("Gadgetron", "It could be in a figure, or lost in"),
+                            ("", "No resource name was given to look")):
+            loc = self.ready(names=names)
+            self.supply(loc, (FULL_TEXT.encode(), "x.txt"))
+            self.assertIn(said, self.client.get(loc).get_data(as_text=True))
+
+    def test_a_paper_read_before_the_full_list_still_shows(self):
+        loc = self.ready()
+        self.store.add_papers(loc.rsplit("/", 1)[-1], [{
+            "state": "read", "row": None, "match": None, "doi_found": None,
+            "pages": 3, "truncated": False, "reference": {"found": False,
+            "list_found": True}, "n_cited": 0, "n_named": 14, "scored_on": "names",
+            "ft_score": 0.5, "ft_terms": ["compare"], "sentences": [
+                {"page": 2, "section": None, "text": "Widgetron ran.", "how": "name"}]}])
+        text = " ".join(self.client.get(loc).get_data(as_text=True).split())
+        self.assertIn("The first 1 are shown, citations first.", text)
+        self.assertIn("<b>Widgetron</b> ran.", text)
 
     def test_an_upload_never_touches_the_disk_and_its_name_is_not_kept(self):
         loc = self.ready()
@@ -503,7 +549,7 @@ class Supplied(unittest.TestCase):
         self.supply(loc, (b"Benchmarking widget profiling methods across labs\n"
                           b"Nothing cites anything here.\nReferences\n1. Doe. (2001).", "x.txt"))
         text = self.client.get(loc).get_data(as_text=True)
-        self.assertIn("That is unknown, not absent: extraction can garble a list", text)
+        self.assertIn("Whether it is there is unknown", text)
 
     def test_a_second_reading_of_a_row_replaces_the_first(self):
         loc = self.ready()
@@ -536,8 +582,19 @@ class Supplied(unittest.TestCase):
         self.assertEqual(self.supply("/r/" + "a" * 22, (b"x", "x.txt")).status_code, 404)
 
     def test_the_sample_takes_no_papers(self):
-        for page in ("/sample", "/sample/dataset"):
+        for page in ("/sample", "/sample/dataset", "/sample/assay"):
             self.assertNotIn('id="supplied"', self.client.get(page).get_data(as_text=True))
+
+    def test_the_full_text_sample_quotes_its_papers_and_takes_no_more(self):
+        text = self.client.get("/sample/full-text").get_data(as_text=True)
+        supplied = json.loads(
+            web.FULLTEXT_SAMPLE.read_text(encoding="utf-8"))["supplied"]
+        self.assertTrue(supplied)
+        self.assertIn("Sample report.", text)
+        self.assertIn(f"Read in full: {len(supplied)}", text)
+        self.assertIn("CC BY 4.0", text)
+        self.assertIn("<b>SaProt</b>", text)
+        self.assertNotIn('type="file"', text)
 
     def test_help_explains_supplied_papers(self):
         text = self.client.get("/help").get_data(as_text=True)

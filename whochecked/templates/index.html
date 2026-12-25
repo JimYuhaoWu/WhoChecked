@@ -2,40 +2,41 @@
 {% block main %}
 <div class="landing">
 <div>
-<h1>Has anyone independent evaluated this resource?</h1>
-<p>Give the paper that introduced a resource. WhoChecked walks the works that
-cite it, ranks them by how much they read like an evaluation, and shows how
-many authors each shares with the original. It reports what it found and how;
-it does not decide whether the resource is good, or whether a paper is an
-evaluation.</p>
+<h1>Has anyone independently evaluated this resource?</h1>
+<p>Give the paper that introduced a model, dataset, assay or tool. WhoChecked
+finds the works that cite it, lists the ones that read most like evaluations
+first, and shows how many authors each shares with the original paper.</p>
+<p>It goes by the words in titles and abstracts, so some papers near the top
+won't be evaluations. You'll need to open them to find out, and to see how the
+resource did.</p>
 
 {% if problem %}<p class="problem">{{ problem }}</p>{% endif %}
 <form method="post" action="{{ url_for('submit') }}">
   <label for="query">DOI, arXiv id, or title
-    <span class="hint">one a line. Up to {{ max_papers }} papers of the same
-    resource, such as a preprint and its journal version, make one
-    report</span></label>
+    <span class="hint">One per line. If the resource has several papers, such as
+    a preprint and its journal version, give up to {{ max_papers }} and get one
+    report.</span></label>
   <textarea id="query" name="query" rows="3" required
             placeholder="10.1234/example or 2401.01234 or a title"></textarea>
   <label for="names">The resource's name, and other names for it
-    <span class="hint">optional, comma-separated: scored where a citing work
-    writes it</span></label>
+    <span class="hint">Optional, separated by commas. A citing work with the name
+    in its title or abstract scores higher.</span></label>
   <input id="names" name="names" placeholder="e.g. a tool's short name">
   <label for="repo">Code repository
-    <span class="hint">optional, a github.com link: the report states the
-    licence GitHub detects there</span></label>
+    <span class="hint">Optional. Give a github.com link and the report shows the
+    licence GitHub detects there.</span></label>
   <input id="repo" name="repo" placeholder="https://github.com/owner/name">
   <label for="weights">Model weights or data
-    <span class="hint">optional, a huggingface.co model link, or a Zenodo link
-    or DOI: the report states the licence declared there</span></label>
+    <span class="hint">Optional. Give a huggingface.co model link, or a Zenodo
+    link or DOI, and the report shows the licence declared there.</span></label>
   <input id="weights" name="weights"
          placeholder="https://huggingface.co/owner/name or 10.5281/zenodo.1234567">
   <button type="submit">Check</button>
 </form>
-<p class="hint">A title is a best guess, and the report says so. A DOI or an
-arXiv id is exact.</p>
-<p class="hint">Checks are rate-limited: at most {{ papers_per_hour }} papers
-an hour, shared by everyone. <a href="{{ url_for('help_page') }}#limits">How the
+<p class="hint">A DOI or an arXiv id finds the exact paper. A title search
+can find the wrong one, so check the title on the report.</p>
+<p class="hint">WhoChecked takes at most {{ papers_per_hour }} papers an hour from all
+visitors together. <a href="{{ url_for('help_page') }}#limits">How the
 limits work</a>.</p>
 
 <h2>Try an example</h2>
@@ -48,18 +49,25 @@ limits work</a>.</p>
   <button type="submit">{{ ex.label }}</button>
 </form>
 {% endfor %}
-<p>Or read a sample report without running anything:
-{% for l in landings %}<a href="{{ url_for(l.endpoint) }}">{{ l.name }}</a>, a
-{{ l.kind }}{{ " or " if not loop.last else "." }}{% endfor %}</p>
+<p>Or open a finished report:
+{% for l in landings %}{{ "or " if loop.last }}<a href="{{ url_for(l.endpoint) }}">{{ l.name }}</a>,
+{{ "an" if l.kind[0] in "aeiou" else "a" }} {{ l.kind }}{{ "; " if not loop.last else "." }}{% endfor %}</p>
+
+<h2>Read the full text</h2>
+<p>Once your report is ready, you can add PDFs of the citing papers you have.
+The report then quotes the sentences in them that cite or name the resource,
+with page numbers. <a href="{{ url_for('sample_fulltext') }}">See this for
+SaProt</a>, a protein language model, with {{ n_sample_papers }} papers
+added.</p>
 </div>
 
 <div class="panels">
 {% for l in landings %}
 <aside class="panel" aria-label="An excerpt of the {{ l.name }} sample report">
   <div class="panel-head"><a href="{{ url_for(l.endpoint) }}">{{ l.name }}</a>
-    <span class="hint">{{ l.kind }} · sample report, {{ l.fetched }}</span></div>
-  <div class="reading">{{ l.total }}<small>works cite it. Author overlap with
-    the original, which is not whether they evaluate it:</small></div>
+    <span class="hint">{{ l.kind }} sample report, {{ l.fetched }}</span></div>
+  <div class="reading">{{ l.total }}<small>works cite it, whether or not they
+    evaluate it. Grouped by shared authors:</small></div>
   <div class="ledger">
     {% for v in l.verdicts %}<b>{{ l.counts[v] }}</b>{% endfor %}
     {% for v in l.verdicts %}<span>{{ v }}</span>{% endfor %}
