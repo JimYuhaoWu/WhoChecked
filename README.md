@@ -1,30 +1,104 @@
 # WhoChecked
 
-**Has anyone independent actually evaluated this resource, and may you reuse
-it?** Give WhoChecked a research resource and the paper that introduced it. It
-walks the citation graph, finds the papers that evaluate it, works out which of
-those share authors with the original, and reports what it found.
+**Has anyone independent evaluated this resource, and may you reuse it?**
 
-It does not tell you whether the resource is good. It tells you who checked it,
-whether they were at arm's length, and on what terms the thing can be reused —
-and it shows the derivation, so you can disagree with it.
+Try it at **[whochecked.org](https://whochecked.org)**. There is nothing to
+install and no account.
 
-> **Status: a command-line tool and a server, live at
-> [whochecked.org](https://whochecked.org).** Given
-> a DOI, an arXiv id or a title, `python -m whochecked` walks the paper's citing
-> works and prints them ranked by evaluation language, each with its author
-> overlap; `python -m whochecked.web` serves the same report as a web page.
-> The name matching's error rate and OpenAlex's reference-list gaps are
-> measured. See [ROADMAP.md](ROADMAP.md).
+Papers that introduce a model, dataset, assay or tool usually report how well
+it works, and those tests were run by the people who made it. WhoChecked helps
+you find the papers where someone else tested it.
 
-## Why this exists
+## How to use it
 
-A resource's own paper reports its own evaluation. That is the weakest possible
-evidence and it is the evidence almost every catalogue records. The question
-that matters — *did anyone outside the authoring group check this?* — is
-answerable from metadata that is already public, by comparing author lists, and
-as far as a survey on 2026-10-27 (updated 2026-12-20) could establish,
-**nothing does it.**
+1. **Give the paper that introduced the resource.** A DOI or an arXiv id works
+   best. A title works too, but check that it found the right paper.
+2. **Open the report.** It lists the papers that cite the resource, with the
+   ones that read most like evaluations at the top. Each one shows how many
+   authors it shares with the original paper.
+3. **Read the top papers.** WhoChecked goes by the words in titles and
+   abstracts, so some of them won't be evaluations.
+4. **Add PDFs if you have them.** The report then quotes the sentences that
+   cite or name the resource, with page numbers. Anyone with the report's link
+   can see them.
+
+If you also give a link to the code, model weights or data, the report shows
+the licence GitHub, Hugging Face or Zenodo gives for it.
+
+## Sample reports
+
+| Resource | Type |
+|---|---|
+| [ChromBPNet](https://whochecked.org/sample) | model |
+| [scPerturb](https://whochecked.org/sample/dataset) | dataset |
+| [CHANGE-seq](https://whochecked.org/sample/assay) | assay |
+| [SaProt](https://whochecked.org/sample/full-text) | model, with PDFs added |
+
+## How to read a report
+
+Each citing paper is labelled by how many of its authors also wrote the
+original paper:
+
+| Label | Shared authors |
+|---|---|
+| independent | none |
+| partial | some, under half |
+| same-group | half or more |
+| unknown | an author list is missing |
+
+Keep these in mind:
+
+- **A citation is not a test.** *Independent* means that no authors are shared.
+  You still need to open the paper to see whether it tested the resource.
+- **The score only sets the order.** It counts evaluation words such as
+  "benchmark". An evaluation that uses none of those words scores zero.
+- **The report does not say how good the resource is.** The results are in the
+  papers it lists.
+- **Papers can be missing.** WhoChecked relies on
+  [OpenAlex](https://openalex.org), which does not have every paper or every
+  citation. Finding no evaluation does not mean that nobody has done one.
+
+[How to read a report](https://whochecked.org/help) explains the score, the
+name matching, privacy and the limits in full.
+
+## Run it yourself
+
+You need Python 3.10 or later, and an [OpenAlex](https://openalex.org) API key
+in the environment variable `OPENALEX_API_KEY`. Keep the key out of the code
+and out of any issue you open.
+
+```bash
+git clone https://github.com/JimYuhaoWu/WhoChecked.git
+cd WhoChecked
+pip install -e ".[server]"
+```
+
+Print a report in the terminal:
+
+```bash
+python -m whochecked 10.1038/s41587-020-0555-7 --name CHANGE-seq
+```
+
+Or start the website on your own computer, at http://127.0.0.1:8000:
+
+```bash
+python -m whochecked.web
+```
+
+Run the tests:
+
+```bash
+python -m unittest discover -s tests
+```
+
+## How it differs from other tools
+
+In a survey on 2026-10-27, updated on 2026-12-20, we found no other tool that
+takes any resource, in any field, and shows which of the papers evaluating it
+share authors with the people who made it.
+
+<details>
+<summary>The tools we compared</summary>
 
 | Tool | What it does | Where it stops |
 |---|---|---|
@@ -38,61 +112,8 @@ as far as a survey on 2026-10-27 (updated 2026-12-20) could establish,
 | [Curate Science](https://curatescience.org/app/replications), [ReplicationWiki](https://blog.repec.org/2020/08/04/a-replication-database-for-economics-and-social-sciences-the-replicationwiki/), FORRT Replication Database | track replications in psychology and economics | their "independence" means independent *samples*, not independent *authors*; field-specific and hand-curated |
 | [ModelGo](https://dl.acm.org/doi/10.1145/3589334.3645520), DPExplorer, [REUSE](https://github.com/fsfe/reuse-tool) | ML licence-compliance analysis | licence only; repository or workflow input, not a DOI; no evidence layer |
 
-The unoccupied combination is all five of these at once:
-
-1. **resource-level** — not author-level bibliometrics, not claim-level citation sentiment
-2. **independence derived from author overlap** between the resource's own paper and the papers that evaluate it
-3. **joined to reuse terms** — the licence of the code or weights, where one can be resolved
-4. **computed on user-submitted input**, not browsed from a fixed catalogue
-5. **field-agnostic** — author names and citation graphs carry no discipline
-
-## What it reports, and why it refuses to conclude
-
-The hard question is *which citing papers are evaluations?* A lexicon can rank
-candidates; it cannot classify them. That limit is measured, not assumed — it
-came out of [CFCR](https://github.com/JimYuhaoWu/cell_fate_control_resources),
-where a scope score retained 17 of 29 curated resources at one threshold and 9
-at another, and where inclusion stayed a human decision for exactly that
-reason.
-
-WhoChecked does not pretend otherwise. It answers with a distribution, not a
-verdict:
-
-> 47 citing works. 12 score as evaluations. 9 of those share no authors with
-> the primary paper. Here is each one, with its lexicon breakdown, its author
-> overlap as a fraction, and what is missing.
-
-So the judgement that cannot be automated becomes the *output* rather than a
-hidden step. CFCR keeps a curator in the loop because it asserts a tier on a
-card; WhoChecked asserts nothing, which is what lets it run unattended.
-
-## Relationship to CFCR
-
-[CFCR](https://cellfatecontrol.com) is a curated catalogue of cell-fate-control
-resources whose distinguishing feature is an evidence layer: `evidence_tier`
-derived from author overlap, never asserted. WhoChecked is that derivation,
-turned outward — same mechanism, any field, computed on demand for input the
-user supplies rather than for a catalogue someone curated.
-
-They are deliberately separate projects. A catalogue you browse and a server
-that computes on your data are different things, and the venue rules treat them
-as different things.
-
-**The shared derivation should become a library both import, not a copy in
-each.** CFCR's own review discipline treats "a second home" for a shared thing
-as a defect — four copies of one contact address cost it a cleanup — and this
-function is the thing both projects would claim as novel. So WhoChecked owns
-it, as `whochecked.overlap`, and CFCR imports it; see [ROADMAP.md](ROADMAP.md)
-M1.
+</details>
 
 ## Licence
 
-**MIT**, matching CFCR's code licence. That is the point rather than a
-coincidence: the independence derivation is meant to become a library both
-projects import rather than a copy in each, and two licences would be one more
-thing to reconcile when that happens.
-
-It also satisfies the constraint this section was written for — a standard
-licence, shown on the landing page, for something that may be submitted as a
-web server. CFCR licenses its *metadata* separately under CC-BY-4.0; nothing
-here is a catalogue yet, so there is nothing for a second licence to cover.
+[MIT](LICENSE)
